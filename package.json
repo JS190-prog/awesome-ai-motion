@@ -9,6 +9,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
+    "check:determinism": "node scripts/check-determinism.mjs",
     "render": "node scripts/render.mjs",
     "render:all": "node scripts/render.mjs --all",
     "serve": "python3 -m http.server 8080"

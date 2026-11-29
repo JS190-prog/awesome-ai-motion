@@ -15,6 +15,7 @@ Thanks for helping the field guide grow. Three kinds of contribution are most us
 - Start from a copy of `effects/overlapping-action/`. Keep `lib/stage.css` and `lib/stage.js`; do not add new colors (use the tokens `--paper --ink --ink2 --ink3 --rule --verm`).
 - `<body data-dur="3">` + `<main class="scene">`, then `const tl = Motion.timeline(); … Motion.ready();`. One paused timeline, nothing else drives time.
 - No `Math.random`, `Date.now`, `setTimeout` or `requestAnimationFrame` in effect code. Use `Motion.rand(seed)`.
+- Derive each frame from its seek time. Precompute seeded layout once, rebuild mutable drawing state on seek, and avoid wall clocks, independent CSS animations and frame-history accumulation.
 - Animate transforms, opacity, clip-path, filter, stroke offsets. Not width, height, top or left.
 - One vermilion focus per frame. No boxes, cards or drop shadows. Enter, hold (at least 0.5 s of finished state), exit.
 - The effect's name must be obvious in the clip. If a viewer cannot tell overlap from stagger, it is not done.
@@ -33,6 +34,8 @@ node scripts/build.mjs                      # merge into index.json, check, rege
 
 `node scripts/check.mjs` must pass with zero failures. `index.json` is the source of truth; never hand-edit generated READMEs or `site/`.
 
+Run `npm run check:determinism` separately. It compares early, middle and settled PNGs across fresh loads in opposite seek orders. Pass effect or recipe paths after `--` to check specific scenes.
+
 ### Sources and licensing
 
 Cite where the idea comes from in `sources` with a URL and license. Do not copy code from GPL, AGPL or unlicensed projects. Code from MIT or Apache-2.0 projects needs the notice in `ATTRIBUTIONS.md`.
@@ -50,6 +53,7 @@ Cite where the idea comes from in `sources` with a URL and license. Do not copy 
 - `effects/overlapping-action/`을 복사해 시작한다. `lib/stage.css`·`lib/stage.js`는 그대로, 새 색 금지(토큰 `--paper --ink --ink2 --ink3 --rule --verm`만).
 - `<body data-dur="3">` + `<main class="scene">`, 그다음 `const tl = Motion.timeline(); … Motion.ready();`. 시간은 paused 타임라인 하나만.
 - 효과 코드에 `Math.random`·`Date.now`·`setTimeout`·`requestAnimationFrame` 금지. 난수는 `Motion.rand(seed)`.
+- 각 프레임은 seek 시각에서 계산한다. 배치는 고정 시드로 미리 만들고, 그리기 상태는 seek 때 재구성한다. 벽시계, 독립 CSS 애니메이션, 이전 프레임 누적을 쓰지 않는다.
 - transform·opacity·clip-path·filter·stroke offset만 움직인다. width·height·top·left 금지.
 - 한 프레임 한 주홍 초점. 상자·카드·그림자 금지. 진입 · 홀드(완성 상태 0.5초 이상) · 퇴장.
 - 클립에서 효과 이름이 분명히 보여야 한다. 오버랩과 스태거가 구분되지 않으면 미완성.
@@ -61,6 +65,8 @@ Cite where the idea comes from in `sources` with a URL and license. Do not copy 
 ### 빌드와 검사
 
 위 English 절의 명령과 같다. `node scripts/check.mjs` 실패 0이어야 한다. 정본은 `index.json`, 생성된 README와 `site/`는 손으로 고치지 않는다.
+
+`npm run check:determinism`은 별도로 실행한다. 페이지를 새로 열어 초기·중간·완성 PNG를 반대 seek 순서로 촬영해 비교한다. `--` 뒤에 효과·레시피 경로를 주면 해당 장면만 검사한다.
 
 ### 출처와 라이선스
 

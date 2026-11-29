@@ -39,7 +39,7 @@ Example / 예:
   node scripts/render.mjs effects/mask-reveal --no-embed
 `;
 
-async function loadPlaywright() {
+export async function loadPlaywright() {
   try { return await import('playwright'); } catch {}
   const gRoot = execFileSync('npm', ['root', '-g']).toString().trim();
   return createRequire(path.join(gRoot, 'noop.js'))('playwright');
@@ -69,7 +69,7 @@ function options(argv) {
   return opts;
 }
 
-function targets(opts) {
+export function targets(opts) {
   let inputs = opts.inputs;
   if (opts.all || !inputs.length) {
     inputs = ['effects', 'recipes'].flatMap(kind => {
@@ -149,7 +149,7 @@ function servedHtml(target, opts) {
   return html;
 }
 
-async function startServer(list, opts) {
+export async function startServer(list, opts) {
   const html = list.map(t => servedHtml(t, opts));
   const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg' };
   const server = createServer((req, res) => {
@@ -176,11 +176,7 @@ async function startServer(list, opts) {
 
 function ff(args) { execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...args], { stdio: 'inherit' }); }
 
-async function renderOne(browser, target, url) {
-  const { out } = target;
-  const cacheRoot = path.join(ROOT, '.cache', 'frames');
-  fs.mkdirSync(cacheRoot, { recursive: true });
-  const cache = fs.mkdtempSync(path.join(cacheRoot, 'render-'));
+export async function openScene(browser, target, url) {
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
   const errors = [];
   page.on('pageerror', e => errors.push(String(e)));
@@ -193,8 +189,24 @@ async function renderOne(browser, target, url) {
     if (errors.length) throw new Error(errors.join(' | '));
     const { dur, size, poster } = await page.evaluate(() => ({ dur: window.__dur, size: window.__size || [1280, 720], poster: window.__poster }));
     const [vw, vh] = size;
-    if (!Number.isFinite(dur) || dur <= 0 || !size.every(v => Number.isInteger(v) && v > 0)) throw new Error('잘못된 duration/size');
+    if (!Number.isFinite(dur) || dur <= 0 || size.length !== 2 || !size.every(v => Number.isInteger(v) && v > 0)) throw new Error('잘못된 duration/size');
     if (vw !== 1280 || vh !== 720) await page.setViewportSize({ width: vw, height: vh });
+    return { page, dur, size, poster, errors };
+  } catch (error) {
+    await page.close();
+    throw error;
+  }
+}
+
+async function renderOne(browser, target, url) {
+  const { out } = target;
+  const cacheRoot = path.join(ROOT, '.cache', 'frames');
+  fs.mkdirSync(cacheRoot, { recursive: true });
+  const cache = fs.mkdtempSync(path.join(cacheRoot, 'render-'));
+  let scene;
+  try {
+    scene = await openScene(browser, target, url);
+    const { page, dur, size: [vw, vh], poster, errors } = scene;
     fs.mkdirSync(out, { recursive: true });
     const n = Math.round(dur * FPS);
     for (let f = 0; f < n; f++) {
@@ -210,7 +222,7 @@ async function renderOne(browser, target, url) {
     if (kb('preview.gif') > 800) ff([...inp, '-vf', `fps=10,scale=${vw >= vh ? '400:-1' : '-1:400'}:flags=lanczos,split[a][b];[a]palettegen=max_colors=32:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=5`, path.join(out, 'preview.gif')]);
     return { frames: n, mp4: kb('clip.mp4'), gif: kb('preview.gif'), errors };
   } finally {
-    await page.close();
+    await scene?.page.close();
     fs.rmSync(cache, { recursive: true, force: true });
   }
 }
@@ -247,4 +259,6 @@ async function main() {
   if (fail) process.exitCode = 1;
 }
 
-main().catch(e => { console.error(e.message); process.exitCode = 1; });
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(e => { console.error(e.message); process.exitCode = 1; });
+}
