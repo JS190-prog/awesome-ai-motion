@@ -35,6 +35,12 @@ Changes size proportionally from an anchor so growth direction and amount read c
 | 원점 | 50% 50% | 방향에 따라 지정 | 막대는 50% 100% |
 | 이징 | power3.out | power2~power4.out | 도착이 부드럽게 |
 
+## 원리 · How it works
+
+- 표식과 외곽선을 묶고 도형 중앙에 배율의 원점을 둔다. / Group the mark and outline around a single scale origin.
+- 초기 배율을 먼저 적용하고 타임라인 한 개로 0.35에서 1까지 진행한다. / Initialize the scale before the timeline interpolates from 0.35 to 1.
+- 중심·배율·1.25초 완급을 조정한다. 한 SVG 그룹 변환으로 끝나며 큰 배율은 시야를 좁힌다. / Tune the origin, ratio and 1.25 s ease. One SVG group transform suffices. Large scaling reduces surrounding context.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

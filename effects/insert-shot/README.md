@@ -37,6 +37,12 @@ A close-up of a hand or object briefly cuts in between wide action.
 
 이징 / Ease: `none`
 
+## 원리 · How it works
+
+- 밸브 조작에 필요한 계기판 눈금을 가까이 보여 준 뒤 복귀한다. / Cut in to the gauge reading needed for the valve adjustment and return.
+- 0.85초와 1.85초에 두 고정 구도를 맞바꾼다. / Swap the prepared shots at 0.85 s and 1.85 s.
+- 확대 정도와 1초 홀드를 조정한다. 상세 도판 하나가 더 필요하며 숫자와 단위를 잘리지 않게 둔다. / Tune magnification and the 1 s hold. Prepare one detail shot and keep its value and unit inside the frame.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

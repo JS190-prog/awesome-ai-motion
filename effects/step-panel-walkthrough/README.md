@@ -33,6 +33,12 @@ The active step moves through a list as a neighboring code panel updates.
 | 패널 전환 | 650ms | 350~800ms | 활성 표시와 패널 키를 함께 바꾼다 |
 | 이징 | power2.out | none \| power2.out \| power2.inOut | 주파수 변화는 선형으로 두고 위치 변화는 완만하게 연결한다. |
 
+## 원리 · How it works
+
+- 각 설치 단계마다 왼쪽 표시와 오른쪽 도해가 함께 바뀐다. / Update the step marker and installation diagram together.
+- 단계마다 고정 큐 하나를 써서 가시성과 주홍 표식을 같은 프레임에서 바꾼다. / Use one cue per step so visibility and the active marker change in the same frame.
+- 큐 간격과 단계별 읽기 시간을 조정한다. 단계 수만큼 도해가 필요하며 긴 절차는 별도 장면으로 나눈다. / Tune cue spacing and reading time. Each step needs a diagram, so divide long procedures across scenes.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

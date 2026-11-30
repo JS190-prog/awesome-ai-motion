@@ -163,7 +163,9 @@ function detail(e) {
 <div><table class="ptbl"><thead><tr><th>${L('항목', 'PARAM')}</th><th>${L('기본', 'DEFAULT')}</th><th>${L('범위', 'RANGE')}</th><th>${L('메모', 'NOTE')}</th></tr></thead><tbody>${params}</tbody></table>
 ${e.snippet ? `<div style="margin-top:28px"><div class="prompt"><div class="h"><b>GSAP</b><button class="copy" type="button" data-target="#snip">${L('복사', 'COPY')}</button></div><pre id="snip"><code>${esc(e.snippet)}</code></pre></div></div>` : ''}
 <div class="links" style="margin-top:18px">${e.files && e.files.html ? `<a href="${u}../${e.files.html}">${L('라이브 소스 열기', 'Open live source')}</a><a href="${REPO}/blob/main/${e.files.html}">${L('소스 코드', 'Source')}</a>` : ''}<a href="${REPO}/tree/main/effects/${e.slug}">README</a></div></div></section>
-<section class="sec"><div class="lab"><div class="dd">${sn()}</div><h2>${L('에이전트 프롬프트', 'Agent prompts')}</h2><p>${L('그대로 붙여 넣는다', 'Paste as is')}</p></div>
+${e.principles?.length ? `<section class="sec"><div class="lab"><div class="dd">${sn()}</div><h2>${L('원리', 'How it works')}</h2></div>
+<div><ul lang="ko">${li(e.principles.map(p => p.ko))}</ul><ul lang="en">${li(e.principles.map(p => p.en))}</ul></div></section>
+` : ''}<section class="sec"><div class="lab"><div class="dd">${sn()}</div><h2>${L('에이전트 프롬프트', 'Agent prompts')}</h2><p>${L('그대로 붙여 넣는다', 'Paste as is')}</p></div>
 <div>${promptBlock('pc', 'Claude Code', pr.claude, prE.claude)}${promptBlock('px', 'Codex', pr.codex, prE.codex)}</div></section>
 ${eng.hyperframes || eng.reelforge || eng.scrolline ? `<section class="sec"><div class="lab"><div class="dd">${sn()}</div><h2>${L('도구별로 쓰기', 'In your tools')}</h2><p>HyperFrames · ReelForge · Scrolline</p></div>
 <div class="rows">

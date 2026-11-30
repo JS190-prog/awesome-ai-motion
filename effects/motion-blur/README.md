@@ -37,6 +37,12 @@ Multiple samples along the direction of motion are blended to add blur to fast-m
 
 이징 / Ease: `expo.out`
 
+## 원리 · How it works
+
+- 수평 이동이 빠른 구간에만 가로 방향 가우시안 블러를 건다. / Apply horizontal Gaussian blur during the fast portion of travel.
+- 위치와 필터 크기를 같은 타임라인의 고정 곡선으로 구한다. / Use fixed curves on a shared timeline for position and filter radius.
+- 최대 표준편차 23과 필터 여백을 조정한다. 필터는 프레임마다 처리되므로 이동 물체에만 적용한다. / Tune the peak standard deviation of 23 and filter padding. The filter runs per frame; keep it local to the moving object.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

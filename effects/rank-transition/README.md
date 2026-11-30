@@ -34,6 +34,12 @@ Items move to new ranked positions while retaining their identity and encoding.
 | 행 간격 | 28px | 28~64px | 라벨 높이를 고려한다. |
 | 이징 | power2.inOut | none \| power2.out \| power2.inOut | 끝점을 넘지 않는 이징을 쓴다. |
 
+## 원리 · How it works
+
+- 팀마다 점과 이름을 한 그룹으로 묶어 순위 행 사이에서 이동한다. / Move each team marker and label together between rank rows.
+- 고정 팀 ID와 전후 행 좌표가 seek 결과를 정한다. / Fixed team IDs and start/end row positions determine every seek.
+- 행 간격은 90 SVG 단위, 전환은 1.2초다. 팀 수만큼 변환하고 교차 중 라벨 여유를 확보한다. / Rows are 90 SVG units apart and move over 1.2 s. Work scales with team count. Leave labels room to cross.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

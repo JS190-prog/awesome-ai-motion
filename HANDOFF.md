@@ -8,4 +8,5 @@
 - Batch 2 contains action-sequence, state-tween, color-transition, word-relay, cutaway and montage.
 - Batch 3 contains time-compression, screen-shake, motion-blur, hard-cut, insert-shot and jump-cut.
 - Batch 4 contains chart-filter-fade, aggregate-split-merge, unit-aggregate-transition, caption-page-swap, step-panel-walkthrough and step-recap.
-- Next: generate principle notes, run final checks and open the fork PR.
+- Added three bilingual principle lines to all 24 cards and their site pages. Build and static check passed for 637 effects, 152 rendered effects and 11 recipes, with 22 baseline warnings.
+- Next: finish the full screenshot and embed checks, remove this checkpoint from the branch, then open the fork PR.

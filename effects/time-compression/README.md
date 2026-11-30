@@ -37,6 +37,12 @@ A long wait or repeated action is sped up or cut out so the piece jumps to the r
 
 이징 / Ease: `none`
 
+## 원리 · How it works
+
+- 같은 건조대의 도포·완료 상태를 대기 구간 없이 연결한다. / Cut from coating to dry result on the same stand, skipping the wait.
+- 가시성은 1.12초 한 경계에서 바뀌고 경과 시간은 고정 라벨로 표시한다. / Switch visibility at one 1.12 s boundary and label elapsed time explicitly.
+- 보존할 행동과 건너뛸 구간을 정한다. 두 상태만 그리며 핵심 증거는 컷 밖으로 잘라내지 않는다. / Choose which actions stay and which interval is omitted. Draw two states and preserve essential evidence.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

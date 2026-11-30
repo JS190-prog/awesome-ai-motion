@@ -36,6 +36,12 @@ One or two lines of caption swap wholesale in a fixed bottom slot, timed to each
 
 이징 / Ease: `linear`
 
+## 원리 · How it works
+
+- 의미 단위 두 개가 동일한 자막 영역에서 교체된다. / Swap two complete semantic cues in a shared caption area.
+- 가시성 경계 1.36초를 고정하고 가려진 문구도 같은 격자 자리를 유지한다. / Fix the swap at 1.36 s and leave both cues in the same grid position.
+- 큐 시작·줄 길이·읽기 시간이 중요하다. 자막 두 줄을 배치하고 본 영상이나 UI를 가리지 않게 한다. / Tune cue timing, line length and reading time. Layout covers two cues. Keep them clear of video evidence or UI.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

@@ -37,6 +37,12 @@ The main action is interrupted by a brief related shot or reaction, then it retu
 
 이징 / Ease: `none`
 
+## 원리 · How it works
+
+- 작업대 구도에서 균열 상세로 벗어났다가 원래 구도로 돌아온다. / Leave the workbench for a contextual crack detail, then return.
+- 0.75초와 1.88초에 고정된 가시성 상태를 적용한다. / Apply fixed visibility states at 0.75 s and 1.88 s.
+- 상세 홀드와 복귀 시점이 핵심이다. 도판 두 개가 필요하며 복귀의 공간적 연속성을 지킨다. / Tune detail hold and return time. The two prepared compositions should preserve spatial continuity on return.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

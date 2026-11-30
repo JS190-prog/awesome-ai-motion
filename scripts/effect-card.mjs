@@ -25,6 +25,9 @@ export function effectCard(e, index) {
     L.push('## 파라미터 / Parameters', '', '| Parameter | Default | Range | Note |', '|---|---|---|---|', ...e.params.map(p => `| ${cell(p.name)} | ${cell(p.default)} | ${cell(p.range)} | ${cell(p.note)} |`), '');
     if (e.ease && !e.params.some(p => /이징|ease|easing/i.test(p.name) && p.default === e.ease)) L.push(`이징 / Ease: \`${e.ease}\``, '');
   }
+  if (e.principles?.length) {
+    L.push('## 원리 · How it works', '', ...e.principles.map(({ ko, en }) => `- ${ko} / ${en}`), '');
+  }
   if (e.snippet) L.push('## 구현 / Implementation (GSAP)', '', '```js', e.snippet, '```', '');
   L.push('## 프롬프트 / Prompts', '');
   for (const [label, p] of [['한국어', e.prompts], ['English', e.promptsEn]]) {

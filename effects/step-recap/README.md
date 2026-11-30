@@ -33,6 +33,12 @@ Small illustrations of completed steps gather into a single recap flow.
 | 단계 간격 | 100ms | 60~180ms | 앞 단계가 도착한 뒤 연결선을 드러낸다 |
 | 이징 | power2.out | none \| power2.out \| power2.inOut | 주파수 변화는 선형으로 두고 위치 변화는 완만하게 연결한다. |
 
+## 원리 · How it works
+
+- 흩어진 채취·측정·기록 표식을 하나의 시간선으로 모은다. / Collect the sampling, measurement and logging marks on one timeline.
+- 고정 좌표와 0.17초 시차로 각 단계의 위치를 구한다. / Use fixed coordinates and 0.17 s spacing to resolve each stage on seek.
+- 정리 순서와 행 간격을 맞춘다. 단계당 그룹 변환 하나이며 앞에서 보여 준 단계만 요약한다. / Tune order and spacing. Each step costs one group transform. Summarize steps already introduced.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

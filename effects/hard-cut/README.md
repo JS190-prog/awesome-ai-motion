@@ -37,6 +37,12 @@ Switches straight to the next picture with no overlap.
 
 이징 / Ease: `none`
 
+## 원리 · How it works
+
+- 현장과 보고서를 하나의 의미 경계에서 즉시 바꾼다. / Cut straight from the site to the report at a semantic boundary.
+- 1.15초 전후의 두 상태 중 하나를 seek에서 선택한다. / Select one of two states on either side of the 1.15 s cue.
+- 큐와 다음 구도의 읽기 시간이 중요하다. 구도 두 개가 필요하며 컷 직전 정보의 판독을 확보한다. / Set the cue and reading time for the next shot. Prepare two shots and give the first time to read.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

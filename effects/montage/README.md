@@ -35,6 +35,12 @@ Several short images cut in succession, compressing a long process or theme.
 
 이징 / Ease: `none`
 
+## 원리 · How it works
+
+- 장소, 장비, 기록이라는 세 구도를 목적 하나로 엮는다. / Connect three distinct shots around one goal: site, setup and record.
+- 미리 그린 구도를 0.78초와 1.56초 큐에서 한 번씩 바꾼다. / Switch the prepared shots at the 0.78 s and 1.56 s cues.
+- 컷 간격과 정보 밀도를 맞춘다. 구도 수만큼 자산이 필요하므로 각 컷에 한 가지 행동만 둔다. / Balance cut spacing against information density. Each cut needs its own asset, so give each shot one action.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

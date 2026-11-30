@@ -34,6 +34,12 @@ An element's color blends smoothly from its current color to the next.
 | 전 색 | #2f6bff | 브랜드 토큰 | 시작 |
 | 후 색 | #ffc83d | 브랜드 토큰 | 도착 |
 
+## 원리 · How it works
+
+- 경고 표시의 기하를 유지하고 채움색만 먹색에서 주홍색으로 보간한다. / Keep the warning mark in place and interpolate its fill from ink to vermilion.
+- 고정 팔레트 값과 seek 위치로 채움색을 정한다. / Resolve fill from the fixed palette and the seek position.
+- 시작색·끝색·1.25초가 핵심이다. 작은 도형만 다시 칠하고 실제 경고는 색 외 단서도 둔다. / Tune endpoint colors and the 1.25 s interval. Only a small mark repaints. Pair real alerts with a non-color cue.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

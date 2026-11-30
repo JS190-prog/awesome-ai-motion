@@ -34,6 +34,12 @@ One action finishes and the next begins, showing steps in order.
 | 단계 수 | 3 | 2~5 | 한 장면 기준 |
 | 이징 | power2.out | power2~power3.out | 도착이 분명 |
 
+## 원리 · How it works
+
+- 차단기가 열린 뒤에만 수레를 움직여 동작의 인과를 보여 준다. / Raise the barrier before moving the trolley to show the dependency.
+- 회전축과 두 동작의 시작 시각을 고정해 상태를 seek로 정한다. / Fix the pivot and both cue times so seek reconstructs the state.
+- 열림 각도와 0.88초 출발 큐가 중요하다. 변환 두 개이며 차단기와 수레의 여유를 확인한다. / Tune opening angle and the 0.88 s departure cue. Two transforms suffice. Leave clearance between the trolley and barrier.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

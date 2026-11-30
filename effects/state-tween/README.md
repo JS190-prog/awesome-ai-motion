@@ -35,6 +35,12 @@ Position, size, rotation and color change together toward a saved next state.
 | 목표 상태 | x, scale, rotation, color | 속성 2~4개 | 한 번에 너무 많이 바꾸지 않는다 |
 | 홀드 | 0.6s | 0.4~1.0s | 도착 뒤 정지 |
 
+## 원리 · How it works
+
+- 같은 수조 안의 수면을 바닥 기준 세로 배율로 보간한다. / Interpolate the water level as a bottom-anchored vertical scale in the same tank.
+- 30%와 70%를 고정하고 타임라인에서 중간 상태를 계산한다. / Fix the 30% and 70% endpoints and calculate the intermediate state on the timeline.
+- 기준면·전후 값·1.35초가 핵심이다. 변환 하나이며 보간값은 관측값과 구분한다. / Tune the baseline, endpoints and 1.35 s interval. One transform suffices. Distinguish interpolation from observations.
+
 ## 구현 / Implementation (GSAP)
 
 ```js

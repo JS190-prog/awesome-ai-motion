@@ -1893,7 +1893,21 @@
     "gif": "effects/action-sequence/preview.gif",
     "poster": "effects/action-sequence/poster.jpg"
    },
-   "no": "013"
+   "no": "013",
+   "principles": [
+    {
+     "ko": "차단기가 열린 뒤에만 수레를 움직여 동작의 인과를 보여 준다.",
+     "en": "Raise the barrier before moving the trolley to show the dependency."
+    },
+    {
+     "ko": "회전축과 두 동작의 시작 시각을 고정해 상태를 seek로 정한다.",
+     "en": "Fix the pivot and both cue times so seek reconstructs the state."
+    },
+    {
+     "ko": "열림 각도와 0.88초 출발 큐가 중요하다. 변환 두 개이며 차단기와 수레의 여유를 확인한다.",
+     "en": "Tune opening angle and the 0.88 s departure cue. Two transforms suffice. Leave clearance between the trolley and barrier."
+    }
+   ]
   },
   {
    "slug": "additive-motion",
@@ -2607,7 +2621,21 @@
     "gif": "effects/group-motion/preview.gif",
     "poster": "effects/group-motion/poster.jpg"
    },
-   "no": "019"
+   "no": "019",
+   "principles": [
+    {
+     "ko": "세 표식을 하나의 SVG 그룹으로 옮겨 상대 간격을 유지한다.",
+     "en": "Move the three markers as one SVG group so their spacing is preserved."
+    },
+    {
+     "ko": "고정 출발 좌표와 공통 이동량만으로 seek 상태를 복원한다.",
+     "en": "Recover the pose from fixed starting coordinates and shared displacement."
+    },
+    {
+     "ko": "365 SVG 단위와 1.25초를 조정한다. 변환은 한 개이며 개별 표식 차이를 설명할 때는 따로 움직인다.",
+     "en": "Tune the 365-unit displacement and 1.25 s interval. The group uses one transform. Move marks separately to explain individual differences."
+    }
+   ]
   },
   {
    "slug": "inertial-glide",
@@ -3053,7 +3081,21 @@
     "gif": "effects/scale/preview.gif",
     "poster": "effects/scale/poster.jpg"
    },
-   "no": "023"
+   "no": "023",
+   "principles": [
+    {
+     "ko": "표식과 외곽선을 묶고 도형 중앙에 배율의 원점을 둔다.",
+     "en": "Group the mark and outline around a single scale origin."
+    },
+    {
+     "ko": "초기 배율을 먼저 적용하고 타임라인 한 개로 0.35에서 1까지 진행한다.",
+     "en": "Initialize the scale before the timeline interpolates from 0.35 to 1."
+    },
+    {
+     "ko": "중심·배율·1.25초 완급을 조정한다. 한 SVG 그룹 변환으로 끝나며 큰 배율은 시야를 좁힌다.",
+     "en": "Tune the origin, ratio and 1.25 s ease. One SVG group transform suffices. Large scaling reduces surrounding context."
+    }
+   ]
   },
   {
    "slug": "state-tween",
@@ -3170,7 +3212,21 @@
     "gif": "effects/state-tween/preview.gif",
     "poster": "effects/state-tween/poster.jpg"
    },
-   "no": "024"
+   "no": "024",
+   "principles": [
+    {
+     "ko": "같은 수조 안의 수면을 바닥 기준 세로 배율로 보간한다.",
+     "en": "Interpolate the water level as a bottom-anchored vertical scale in the same tank."
+    },
+    {
+     "ko": "30%와 70%를 고정하고 타임라인에서 중간 상태를 계산한다.",
+     "en": "Fix the 30% and 70% endpoints and calculate the intermediate state on the timeline."
+    },
+    {
+     "ko": "기준면·전후 값·1.35초가 핵심이다. 변환 하나이며 보간값은 관측값과 구분한다.",
+     "en": "Tune the baseline, endpoints and 1.35 s interval. One transform suffices. Distinguish interpolation from observations."
+    }
+   ]
   },
   {
    "slug": "stepped-motion",
@@ -4902,7 +4958,21 @@
     "gif": "effects/fade/preview.gif",
     "poster": "effects/fade/poster.jpg"
    },
-   "no": "039"
+   "no": "039",
+   "principles": [
+    {
+     "ko": "별의 위치와 윤곽은 고정하고 한 그룹의 알파만 바꾼다.",
+     "en": "Keep the star geometry fixed and change only group alpha."
+    },
+    {
+     "ko": "투명도를 0으로 초기화하고 seek에서 선형 보간한다.",
+     "en": "Initialize alpha at zero and interpolate it linearly on seek."
+    },
+    {
+     "ko": "1.35초와 시작 알파를 조정한다. 알파 합성 범위는 별 하나이며 낮은 투명도에서는 배경 대비를 확인한다.",
+     "en": "Tune the 1.35 s interval and starting alpha. Blending covers one star. Check contrast at low alpha."
+    }
+   ]
   },
   {
    "slug": "flicker-reveal",
@@ -6664,7 +6734,21 @@
     "gif": "effects/slide/preview.gif",
     "poster": "effects/slide/poster.jpg"
    },
-   "no": "054"
+   "no": "054",
+   "principles": [
+    {
+     "ko": "부표 전체를 수평으로 움직이고 수면과 정박 기준선을 고정한다.",
+     "en": "Translate the buoy horizontally against a fixed waterline and mooring guide."
+    },
+    {
+     "ko": "초기 좌표와 410 SVG 단위의 변위에서 seek의 위치를 구한다.",
+     "en": "Evaluate position from the initial geometry and a 410-unit SVG displacement."
+    },
+    {
+     "ko": "이동 거리와 1.35초 이징을 조정한다. 그룹 변환 하나이며 프레임 안에 깃발까지 들어와야 한다.",
+     "en": "Tune distance and the 1.35 s ease. One group transform suffices. Keep the flag inside the frame."
+    }
+   ]
   },
   {
    "slug": "swap-entrance",
@@ -9194,7 +9278,21 @@
     "gif": "effects/color-transition/preview.gif",
     "poster": "effects/color-transition/poster.jpg"
    },
-   "no": "077"
+   "no": "077",
+   "principles": [
+    {
+     "ko": "경고 표시의 기하를 유지하고 채움색만 먹색에서 주홍색으로 보간한다.",
+     "en": "Keep the warning mark in place and interpolate its fill from ink to vermilion."
+    },
+    {
+     "ko": "고정 팔레트 값과 seek 위치로 채움색을 정한다.",
+     "en": "Resolve fill from the fixed palette and the seek position."
+    },
+    {
+     "ko": "시작색·끝색·1.25초가 핵심이다. 작은 도형만 다시 칠하고 실제 경고는 색 외 단서도 둔다.",
+     "en": "Tune endpoint colors and the 1.25 s interval. Only a small mark repaints. Pair real alerts with a non-color cue."
+    }
+   ]
   },
   {
    "slug": "focus-contraction",
@@ -14104,7 +14202,21 @@
     "gif": "effects/word-relay/preview.gif",
     "poster": "effects/word-relay/poster.jpg"
    },
-   "no": "117"
+   "no": "117",
+   "principles": [
+    {
+     "ko": "단어가 오른쪽에서 들어와 중앙에 머문 뒤 왼쪽으로 나가며 다음 단어에 자리를 넘긴다.",
+     "en": "Bring each word in from the right, hold it in the middle and move it left to make way for the next."
+    },
+    {
+     "ko": "단어 순서와 시작 간격이 고정되어 seek마다 같은 단어가 열린다.",
+     "en": "Fixed word order and cue spacing select the same words on each seek."
+    },
+    {
+     "ko": "간격 0.73초와 이동 310px을 조정한다. 단어당 transform과 opacity를 쓰며 긴 단어는 교대 시 겹침을 점검한다.",
+     "en": "Tune the 0.73 s spacing and 310 px travel. Each word uses transform and opacity. Check overlap for long words."
+    }
+   ]
   },
   {
    "slug": "word-rise-fade",
@@ -18753,7 +18865,21 @@
     "gif": "effects/cutaway/preview.gif",
     "poster": "effects/cutaway/poster.jpg"
    },
-   "no": "154"
+   "no": "154",
+   "principles": [
+    {
+     "ko": "작업대 구도에서 균열 상세로 벗어났다가 원래 구도로 돌아온다.",
+     "en": "Leave the workbench for a contextual crack detail, then return."
+    },
+    {
+     "ko": "0.75초와 1.88초에 고정된 가시성 상태를 적용한다.",
+     "en": "Apply fixed visibility states at 0.75 s and 1.88 s."
+    },
+    {
+     "ko": "상세 홀드와 복귀 시점이 핵심이다. 도판 두 개가 필요하며 복귀의 공간적 연속성을 지킨다.",
+     "en": "Tune detail hold and return time. The two prepared compositions should preserve spatial continuity on return."
+    }
+   ]
   },
   {
    "slug": "datamosh-transition",
@@ -20196,7 +20322,21 @@
     "gif": "effects/hard-cut/preview.gif",
     "poster": "effects/hard-cut/poster.jpg"
    },
-   "no": "167"
+   "no": "167",
+   "principles": [
+    {
+     "ko": "현장과 보고서를 하나의 의미 경계에서 즉시 바꾼다.",
+     "en": "Cut straight from the site to the report at a semantic boundary."
+    },
+    {
+     "ko": "1.15초 전후의 두 상태 중 하나를 seek에서 선택한다.",
+     "en": "Select one of two states on either side of the 1.15 s cue."
+    },
+    {
+     "ko": "큐와 다음 구도의 읽기 시간이 중요하다. 구도 두 개가 필요하며 컷 직전 정보의 판독을 확보한다.",
+     "en": "Set the cue and reading time for the next shot. Prepare two shots and give the first time to read."
+    }
+   ]
   },
   {
    "slug": "held-scene-overlap",
@@ -20520,7 +20660,21 @@
     "gif": "effects/insert-shot/preview.gif",
     "poster": "effects/insert-shot/poster.jpg"
    },
-   "no": "170"
+   "no": "170",
+   "principles": [
+    {
+     "ko": "밸브 조작에 필요한 계기판 눈금을 가까이 보여 준 뒤 복귀한다.",
+     "en": "Cut in to the gauge reading needed for the valve adjustment and return."
+    },
+    {
+     "ko": "0.85초와 1.85초에 두 고정 구도를 맞바꾼다.",
+     "en": "Swap the prepared shots at 0.85 s and 1.85 s."
+    },
+    {
+     "ko": "확대 정도와 1초 홀드를 조정한다. 상세 도판 하나가 더 필요하며 숫자와 단위를 잘리지 않게 둔다.",
+     "en": "Tune magnification and the 1 s hold. Prepare one detail shot and keep its value and unit inside the frame."
+    }
+   ]
   },
   {
    "slug": "jump-cut",
@@ -20632,7 +20786,21 @@
     "gif": "effects/jump-cut/preview.gif",
     "poster": "effects/jump-cut/poster.jpg"
    },
-   "no": "171"
+   "no": "171",
+   "principles": [
+    {
+     "ko": "같은 시점과 눈금 위에서 주행체의 중간 위치를 생략한다.",
+     "en": "Skip the traveler’s intermediate position against a fixed viewpoint and scale."
+    },
+    {
+     "ko": "0.94초에서 수평 이동값을 즉시 바꾸고 이어지는 구간의 시작점으로 쓴다.",
+     "en": "At 0.94 s jump to a fixed offset, which becomes the next segment’s starting position."
+    },
+    {
+     "ko": "도약 거리와 방향 연속성이 중요하다. 변환 한 개이며 필수 과정의 생략에는 설명을 붙인다.",
+     "en": "Tune jump distance and preserve direction. One transform suffices. Label omissions when the skipped action is important."
+    }
+   ]
   },
   {
    "slug": "kaleidoscope-transition",
@@ -21621,7 +21789,21 @@
     "gif": "effects/montage/preview.gif",
     "poster": "effects/montage/poster.jpg"
    },
-   "no": "180"
+   "no": "180",
+   "principles": [
+    {
+     "ko": "장소, 장비, 기록이라는 세 구도를 목적 하나로 엮는다.",
+     "en": "Connect three distinct shots around one goal: site, setup and record."
+    },
+    {
+     "ko": "미리 그린 구도를 0.78초와 1.56초 큐에서 한 번씩 바꾼다.",
+     "en": "Switch the prepared shots at the 0.78 s and 1.56 s cues."
+    },
+    {
+     "ko": "컷 간격과 정보 밀도를 맞춘다. 구도 수만큼 자산이 필요하므로 각 컷에 한 가지 행동만 둔다.",
+     "en": "Balance cut spacing against information density. Each cut needs its own asset, so give each shot one action."
+    }
+   ]
   },
   {
    "slug": "morph-match-cut",
@@ -23488,7 +23670,21 @@
     "gif": "effects/smash-cut/preview.gif",
     "poster": "effects/smash-cut/poster.jpg"
    },
-   "no": "197"
+   "no": "197",
+   "principles": [
+    {
+     "ko": "차분한 수평 구도와 날카로운 파형을 맞붙여 대비를 만든다.",
+     "en": "Juxtapose a calm horizon with an angular waveform."
+    },
+    {
+     "ko": "1.15초를 경계로 두 그룹의 가시성을 동시에 전환한다.",
+     "en": "Switch both groups at the same 1.15 s boundary."
+    },
+    {
+     "ko": "컷 시점과 앞뒤 대비가 핵심이다. 두 구도를 합성하며 순간 대비가 강하므로 연속 사용을 줄인다.",
+     "en": "Choose the cut time and contrast between shots. The two prepared groups switch together. Use strong contrasts sparingly."
+    }
+   ]
   },
   {
    "slug": "solarized-dissolve",
@@ -24237,7 +24433,21 @@
     "gif": "effects/time-compression/preview.gif",
     "poster": "effects/time-compression/poster.jpg"
    },
-   "no": "204"
+   "no": "204",
+   "principles": [
+    {
+     "ko": "같은 건조대의 도포·완료 상태를 대기 구간 없이 연결한다.",
+     "en": "Cut from coating to dry result on the same stand, skipping the wait."
+    },
+    {
+     "ko": "가시성은 1.12초 한 경계에서 바뀌고 경과 시간은 고정 라벨로 표시한다.",
+     "en": "Switch visibility at one 1.12 s boundary and label elapsed time explicitly."
+    },
+    {
+     "ko": "보존할 행동과 건너뛸 구간을 정한다. 두 상태만 그리며 핵심 증거는 컷 밖으로 잘라내지 않는다.",
+     "en": "Choose which actions stay and which interval is omitted. Draw two states and preserve essential evidence."
+    }
+   ]
   },
   {
    "slug": "tinted-burn-dissolve",
@@ -28188,7 +28398,21 @@
     "gif": "effects/screen-shake/preview.gif",
     "poster": "effects/screen-shake/poster.jpg"
    },
-   "no": "237"
+   "no": "237",
+   "principles": [
+    {
+     "ko": "충격점 주변의 구도 전체를 번갈아 밀고 진폭을 줄인다.",
+     "en": "Offset the shot in alternating directions and decay the amplitude."
+    },
+    {
+     "ko": "고정 오프셋 여섯 개를 타임라인 큐로 보간한다.",
+     "en": "Interpolate six fixed offsets on the timeline."
+    },
+    {
+     "ko": "최대 16 SVG 단위, 박자당 75ms를 조정한다. 변환 하나지만 클리핑과 멀미를 고려한다.",
+     "en": "Tune the 16-unit peak and 75 ms beats. One transform suffices, but check clipping and motion sensitivity."
+    }
+   ]
   },
   {
    "slug": "scroll-scrub-cinema",
@@ -29429,7 +29653,21 @@
     "gif": "effects/aggregate-split-merge/preview.gif",
     "poster": "effects/aggregate-split-merge/poster.jpg"
    },
-   "no": "246"
+   "no": "246",
+   "principles": [
+    {
+     "ko": "관측소 두 곳의 점을 합계 행으로 옮기면서 개별 표본을 유지한다.",
+     "en": "Move both sites into a total row while preserving each observation."
+    },
+    {
+     "ko": "각 점에 고정 출발점과 도착 칸을 지정해 seek 순서와 무관하게 이동한다.",
+     "en": "Assign each point a fixed origin and destination so movement is independent of seek order."
+    },
+    {
+     "ko": "그룹 수·도착 간격·합계 보임 시점을 조정한다. 표본만큼 변환되므로 큰 표본은 그룹화한다.",
+     "en": "Tune group count, spacing and the total label cue. Transform cost scales with sample count, so group large samples."
+    }
+   ]
   },
   {
    "slug": "audio-spectrum",
@@ -30731,7 +30969,21 @@
     "gif": "effects/chart-filter-fade/preview.gif",
     "poster": "effects/chart-filter-fade/poster.jpg"
    },
-   "no": "258"
+   "no": "258",
+   "principles": [
+    {
+     "ko": "축과 점 좌표는 유지하고 조건에서 빠진 점만 흐리게 한다.",
+     "en": "Keep axes and positions fixed while fading marks excluded by the filter."
+    },
+    {
+     "ko": "포함 여부를 먼저 정하고 제외 그룹의 알파를 seek에서 보간한다.",
+     "en": "Preclassify membership and interpolate the excluded group’s alpha by seek time."
+    },
+    {
+     "ko": "최종 알파 18%와 남은 표본 수를 조정한다. 그룹 합성 하나이며 매우 큰 점 집합은 그리기 비용이 커진다.",
+     "en": "Tune the 18% endpoint and label the remaining count. One group blend suffices; very large point sets still cost more to draw."
+    }
+   ]
   },
   {
    "slug": "chart-path-morph",
@@ -33887,7 +34139,21 @@
     "gif": "effects/rank-transition/preview.gif",
     "poster": "effects/rank-transition/poster.jpg"
    },
-   "no": "287"
+   "no": "287",
+   "principles": [
+    {
+     "ko": "팀마다 점과 이름을 한 그룹으로 묶어 순위 행 사이에서 이동한다.",
+     "en": "Move each team marker and label together between rank rows."
+    },
+    {
+     "ko": "고정 팀 ID와 전후 행 좌표가 seek 결과를 정한다.",
+     "en": "Fixed team IDs and start/end row positions determine every seek."
+    },
+    {
+     "ko": "행 간격은 90 SVG 단위, 전환은 1.2초다. 팀 수만큼 변환하고 교차 중 라벨 여유를 확보한다.",
+     "en": "Rows are 90 SVG units apart and move over 1.2 s. Work scales with team count. Leave labels room to cross."
+    }
+   ]
   },
   {
    "slug": "ribbon-particle-transition",
@@ -35738,7 +36004,21 @@
     "gif": "effects/unit-aggregate-transition/preview.gif",
     "poster": "effects/unit-aggregate-transition/poster.jpg"
    },
-   "no": "304"
+   "no": "304",
+   "principles": [
+    {
+     "ko": "같은 크기 칸 여덟 개를 간격 없이 붙여 막대 면적으로 집계한다.",
+     "en": "Join eight equal-area cells edge to edge to form an aggregate bar."
+    },
+    {
+     "ko": "모든 칸에 최종 위치를 미리 할당하고 타임라인에서 좌표를 보간한다.",
+     "en": "Assign terminal coordinates ahead of time and interpolate them on the timeline."
+    },
+    {
+     "ko": "단위 면적과 도착 간격이 핵심이다. 칸마다 한 번 변환하며 축척이 바뀌면 단위를 다시 표시한다.",
+     "en": "Preserve unit area and terminal pitch. Work scales with cell count. Relabel units whenever the scale changes."
+    }
+   ]
   },
   {
    "slug": "waterfall-accumulation",
@@ -46283,7 +46563,21 @@
     "gif": "effects/step-panel-walkthrough/preview.gif",
     "poster": "effects/step-panel-walkthrough/poster.jpg"
    },
-   "no": "399"
+   "no": "399",
+   "principles": [
+    {
+     "ko": "각 설치 단계마다 왼쪽 표시와 오른쪽 도해가 함께 바뀐다.",
+     "en": "Update the step marker and installation diagram together."
+    },
+    {
+     "ko": "단계마다 고정 큐 하나를 써서 가시성과 주홍 표식을 같은 프레임에서 바꾼다.",
+     "en": "Use one cue per step so visibility and the active marker change in the same frame."
+    },
+    {
+     "ko": "큐 간격과 단계별 읽기 시간을 조정한다. 단계 수만큼 도해가 필요하며 긴 절차는 별도 장면으로 나눈다.",
+     "en": "Tune cue spacing and reading time. Each step needs a diagram, so divide long procedures across scenes."
+    }
+   ]
   },
   {
    "slug": "step-recap",
@@ -46380,7 +46674,21 @@
     "gif": "effects/step-recap/preview.gif",
     "poster": "effects/step-recap/poster.jpg"
    },
-   "no": "400"
+   "no": "400",
+   "principles": [
+    {
+     "ko": "흩어진 채취·측정·기록 표식을 하나의 시간선으로 모은다.",
+     "en": "Collect the sampling, measurement and logging marks on one timeline."
+    },
+    {
+     "ko": "고정 좌표와 0.17초 시차로 각 단계의 위치를 구한다.",
+     "en": "Use fixed coordinates and 0.17 s spacing to resolve each stage on seek."
+    },
+    {
+     "ko": "정리 순서와 행 간격을 맞춘다. 단계당 그룹 변환 하나이며 앞에서 보여 준 단계만 요약한다.",
+     "en": "Tune order and spacing. Each step costs one group transform. Summarize steps already introduced."
+    }
+   ]
   },
   {
    "slug": "timeline-scrub",
@@ -55197,7 +55505,21 @@
     "gif": "effects/motion-blur/preview.gif",
     "poster": "effects/motion-blur/poster.jpg"
    },
-   "no": "477"
+   "no": "477",
+   "principles": [
+    {
+     "ko": "수평 이동이 빠른 구간에만 가로 방향 가우시안 블러를 건다.",
+     "en": "Apply horizontal Gaussian blur during the fast portion of travel."
+    },
+    {
+     "ko": "위치와 필터 크기를 같은 타임라인의 고정 곡선으로 구한다.",
+     "en": "Use fixed curves on a shared timeline for position and filter radius."
+    },
+    {
+     "ko": "최대 표준편차 23과 필터 여백을 조정한다. 필터는 프레임마다 처리되므로 이동 물체에만 적용한다.",
+     "en": "Tune the peak standard deviation of 23 and filter padding. The filter runs per frame; keep it local to the moving object."
+    }
+   ]
   },
   {
    "slug": "moving-light",
@@ -72223,7 +72545,21 @@
     "gif": "effects/caption-page-swap/preview.gif",
     "poster": "effects/caption-page-swap/poster.jpg"
    },
-   "no": "625"
+   "no": "625",
+   "principles": [
+    {
+     "ko": "의미 단위 두 개가 동일한 자막 영역에서 교체된다.",
+     "en": "Swap two complete semantic cues in a shared caption area."
+    },
+    {
+     "ko": "가시성 경계 1.36초를 고정하고 가려진 문구도 같은 격자 자리를 유지한다.",
+     "en": "Fix the swap at 1.36 s and leave both cues in the same grid position."
+    },
+    {
+     "ko": "큐 시작·줄 길이·읽기 시간이 중요하다. 자막 두 줄을 배치하고 본 영상이나 UI를 가리지 않게 한다.",
+     "en": "Tune cue timing, line length and reading time. Layout covers two cues. Keep them clear of video evidence or UI."
+    }
+   ]
   },
   {
    "slug": "caption-takeover",
