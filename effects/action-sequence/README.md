@@ -1,6 +1,8 @@
 # Nº 013 순차 동작 · Action Sequence
 
-> 클립 렌더 예정 / Clip rendering planned.
+![순차 동작 · Action Sequence](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결**
 

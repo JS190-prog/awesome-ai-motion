@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>색 전환 · Color Transition</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="077" data-cat="강조·주의 · EMPHASIS" data-ko="색 전환" data-en="Color Transition" data-meta="같은 모양과 위치 · 먹색 → 주홍색" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">열을 알리는 표시</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><path class="outline" d="M390 146V98a70 70 0 0 1 140 0v48l25 47H365Z"/><circle id="lamp" class="ink" cx="460" cy="242" r="25"/><line class="rule" x1="310" y1="302" x2="610" y2="302"/><text x="460" y="330">온도 경고</text></svg>
+    <div class="note lab">같은 모양과 위치 · 먹색 → 주홍색</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+tl.to('#lamp',{fill:'var(--verm)',duration:1.25,ease:'none'},.35);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

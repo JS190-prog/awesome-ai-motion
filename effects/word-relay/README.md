@@ -1,6 +1,8 @@
 # Nº 117 단어 릴레이 · Word Relay
 
-> 클립 렌더 예정 / Clip rendering planned.
+![단어 릴레이 · Word Relay](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이**
 

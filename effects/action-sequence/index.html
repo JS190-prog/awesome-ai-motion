@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>순차 동작 · Action Sequence</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="013" data-cat="기본기 · PRINCIPLES" data-ko="순차 동작" data-en="Action Sequence" data-meta="차단기 열림 → 수레 이동 → 정지" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">열려야 출발한다</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="105" y1="250" x2="815" y2="250"/><path class="outline" d="M458 58V112"/><g id="gate"><path class="outline" d="M458 112V237"/><circle class="verm" cx="458" cy="112" r="9"/></g><g id="trolley"><path class="ink" d="M160 196H260L251 224H169Z"/><circle class="ink" cx="181" cy="241" r="9"/><circle class="ink" cx="239" cy="241" r="9"/></g></svg>
+    <div class="note lab">차단기 열림 → 수레 이동 → 정지</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+gsap.set('#gate', {svgOrigin:'458 112'});
+tl.to('#gate',{rotation:-90,duration:.55},.3).to('#trolley',{x:487,duration:1.05,ease:'power2.inOut'},.88);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

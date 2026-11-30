@@ -1,6 +1,8 @@
 # Nº 180 몽타주 · Montage
 
-> 클립 렌더 예정 / Clip rendering planned.
+![몽타주 · Montage](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다**
 

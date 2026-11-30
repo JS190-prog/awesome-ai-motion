@@ -1,6 +1,8 @@
 # Nº 077 색 전환 · Color Transition
 
-> 클립 렌더 예정 / Clip rendering planned.
+![색 전환 · Color Transition](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환**
 

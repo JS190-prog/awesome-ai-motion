@@ -1,6 +1,8 @@
 # Nº 024 상태 보간 · State Tween
 
-> 클립 렌더 예정 / Clip rendering planned.
+![상태 보간 · State Tween](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간**
 

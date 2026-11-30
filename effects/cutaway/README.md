@@ -1,6 +1,8 @@
 # Nº 154 컷어웨이 · Cutaway
 
-> 클립 렌더 예정 / Clip rendering planned.
+![컷어웨이 · Cutaway](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다**
 

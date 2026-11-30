@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컷어웨이 · Cutaway</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="154" data-cat="전환·컷 · TRANSITIONS" data-ko="컷어웨이" data-en="Cutaway" data-meta="작업대 → 갈라진 육각 너트 → 작업대로 복귀" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">수선이 필요한 이유</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><g id="wide"><path class="outline" d="M192 150H728V224H192Z M280 224V292M640 224V292"/><path class="outline" d="M418 150L440 116H480L502 150"/><text x="460" y="328">작업대</text></g><g id="detail"><path class="outline" d="M460 35L575 104V235L460 304L345 235V104Z"/><circle class="paper" cx="460" cy="170" r="58"/><path class="accent" d="M540 74L506 130L544 184L517 213"/><text x="460" y="330">균열</text></g></svg>
+    <div class="note lab">작업대 → 갈라진 육각 너트 → 작업대로 복귀</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+gsap.set('#detail',{opacity:0}); tl.set('#wide',{opacity:0},.75).set('#detail',{opacity:1},.75).set('#wide',{opacity:1},1.88).set('#detail',{opacity:0},1.88);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

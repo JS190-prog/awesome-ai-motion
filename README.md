@@ -6,7 +6,7 @@
 
 <p align="center"><b>A motion field guide your AI agent can read.</b></p>
 
-<p align="center">637 techniques · 134 reference clips · 11 recipes · 7 design routes</p>
+<p align="center">637 techniques · 140 reference clips · 11 recipes · 7 design routes</p>
 
 <p align="center">
 <a href="README.ko.md">한국어</a> · <a href="https://gongnyang.github.io/awesome-ai-motion/">Website</a> · <a href="SKILL.md">Agent skill</a> · <a href="docs/catalog.md">Full catalog</a>

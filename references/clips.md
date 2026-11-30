@@ -19,8 +19,10 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [아크 · Arcs](../effects/arc-motion/README.md) | [MP4](../effects/arc-motion/clip.mp4) | [GIF](../effects/arc-motion/preview.gif) | [HTML](../effects/arc-motion/index.html) |
 | [팔로스루 · Follow-through](../effects/follow-through/README.md) | [MP4](../effects/follow-through/clip.mp4) | [GIF](../effects/follow-through/preview.gif) | [HTML](../effects/follow-through/index.html) |
 | [모션 위계 · Motion Hierarchy](../effects/motion-hierarchy/README.md) | [MP4](../effects/motion-hierarchy/clip.mp4) | [GIF](../effects/motion-hierarchy/preview.gif) | [HTML](../effects/motion-hierarchy/index.html) |
+| [순차 동작 · Action Sequence](../effects/action-sequence/README.md) | [MP4](../effects/action-sequence/clip.mp4) | [GIF](../effects/action-sequence/preview.gif) | [HTML](../effects/action-sequence/index.html) |
 | [그룹 이동 · Group Motion](../effects/group-motion/README.md) | [MP4](../effects/group-motion/clip.mp4) | [GIF](../effects/group-motion/preview.gif) | [HTML](../effects/group-motion/index.html) |
 | [스케일 · Scale](../effects/scale/README.md) | [MP4](../effects/scale/clip.mp4) | [GIF](../effects/scale/preview.gif) | [HTML](../effects/scale/index.html) |
+| [상태 보간 · State Tween](../effects/state-tween/README.md) | [MP4](../effects/state-tween/clip.mp4) | [GIF](../effects/state-tween/preview.gif) | [HTML](../effects/state-tween/index.html) |
 | [블라인드 리빌 · Blinds Reveal](../effects/blinds-reveal/README.md) | [MP4](../effects/blinds-reveal/clip.mp4) | [GIF](../effects/blinds-reveal/preview.gif) | [HTML](../effects/blinds-reveal/index.html) |
 | [블러 리빌 · Blur Reveal](../effects/blur-reveal/README.md) | [MP4](../effects/blur-reveal/clip.mp4) | [GIF](../effects/blur-reveal/preview.gif) | [HTML](../effects/blur-reveal/index.html) |
 | [페이드 슬라이드 · Fade Slide](../effects/fade-slide/README.md) | [MP4](../effects/fade-slide/clip.mp4) | [GIF](../effects/fade-slide/preview.gif) | [HTML](../effects/fade-slide/index.html) |
@@ -30,6 +32,7 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [슬라이드 · Slide](../effects/slide/README.md) | [MP4](../effects/slide/clip.mp4) | [GIF](../effects/slide/preview.gif) | [HTML](../effects/slide/index.html) |
 | [펄스 · Pulse](../effects/pulse/README.md) | [MP4](../effects/pulse/clip.mp4) | [GIF](../effects/pulse/preview.gif) | [HTML](../effects/pulse/index.html) |
 | [둘레선 강조 · Circumscribe](../effects/circumscribe/README.md) | [MP4](../effects/circumscribe/clip.mp4) | [GIF](../effects/circumscribe/preview.gif) | [HTML](../effects/circumscribe/index.html) |
+| [색 전환 · Color Transition](../effects/color-transition/README.md) | [MP4](../effects/color-transition/clip.mp4) | [GIF](../effects/color-transition/preview.gif) | [HTML](../effects/color-transition/index.html) |
 | [강조점 순회 · Focus Handoff](../effects/focus-handoff/README.md) | [MP4](../effects/focus-handoff/clip.mp4) | [GIF](../effects/focus-handoff/preview.gif) | [HTML](../effects/focus-handoff/index.html) |
 | [셰이크 · Shake](../effects/shake/README.md) | [MP4](../effects/shake/clip.mp4) | [GIF](../effects/shake/preview.gif) | [HTML](../effects/shake/index.html) |
 | [글자별 스태거 · Per-character Rise](../effects/char-stagger/README.md) | [MP4](../effects/char-stagger/clip.mp4) | [GIF](../effects/char-stagger/preview.gif) | [HTML](../effects/char-stagger/index.html) |
@@ -41,6 +44,7 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [밑줄 드로우 · Underline Draw](../effects/underline-draw/README.md) | [MP4](../effects/underline-draw/clip.mp4) | [GIF](../effects/underline-draw/preview.gif) | [HTML](../effects/underline-draw/index.html) |
 | [단어 강조 · Word Emphasis](../effects/word-emphasis/README.md) | [MP4](../effects/word-emphasis/clip.mp4) | [GIF](../effects/word-emphasis/preview.gif) | [HTML](../effects/word-emphasis/index.html) |
 | [대형 키네틱 타이포 스윕 · Kinetic Type Sweep](../effects/kinetic-type-sweep/README.md) | [MP4](../effects/kinetic-type-sweep/clip.mp4) | [GIF](../effects/kinetic-type-sweep/preview.gif) | [HTML](../effects/kinetic-type-sweep/index.html) |
+| [단어 릴레이 · Word Relay](../effects/word-relay/README.md) | [MP4](../effects/word-relay/clip.mp4) | [GIF](../effects/word-relay/preview.gif) | [HTML](../effects/word-relay/index.html) |
 | [크로스페이드 · Crossfade](../effects/crossfade/README.md) | [MP4](../effects/crossfade/clip.mp4) | [GIF](../effects/crossfade/preview.gif) | [HTML](../effects/crossfade/index.html) |
 | [푸시 전환 · Push](../effects/push-transition/README.md) | [MP4](../effects/push-transition/clip.mp4) | [GIF](../effects/push-transition/preview.gif) | [HTML](../effects/push-transition/index.html) |
 | [와이프 · Wipe](../effects/wipe/README.md) | [MP4](../effects/wipe/clip.mp4) | [GIF](../effects/wipe/preview.gif) | [HTML](../effects/wipe/index.html) |
@@ -56,8 +60,10 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [스플릿 슬라이드 · Split Slide](../effects/split-slide/README.md) | [MP4](../effects/split-slide/clip.mp4) | [GIF](../effects/split-slide/preview.gif) | [HTML](../effects/split-slide/index.html) |
 | [밴드 슬라이드 · Band Slide](../effects/band-slide/README.md) | [MP4](../effects/band-slide/clip.mp4) | [GIF](../effects/band-slide/preview.gif) | [HTML](../effects/band-slide/index.html) |
 | [챕터 인터스티셜 · Chapter Interstitial](../effects/chapter-interstitial/README.md) | [MP4](../effects/chapter-interstitial/clip.mp4) | [GIF](../effects/chapter-interstitial/preview.gif) | [HTML](../effects/chapter-interstitial/index.html) |
+| [컷어웨이 · Cutaway](../effects/cutaway/README.md) | [MP4](../effects/cutaway/clip.mp4) | [GIF](../effects/cutaway/preview.gif) | [HTML](../effects/cutaway/index.html) |
 | [글리치 전환 · Glitch Transition](../effects/glitch-transition/README.md) | [MP4](../effects/glitch-transition/clip.mp4) | [GIF](../effects/glitch-transition/preview.gif) | [HTML](../effects/glitch-transition/index.html) |
 | [그리드 플립 · Grid Flip](../effects/grid-flip/README.md) | [MP4](../effects/grid-flip/clip.mp4) | [GIF](../effects/grid-flip/preview.gif) | [HTML](../effects/grid-flip/index.html) |
+| [몽타주 · Montage](../effects/montage/README.md) | [MP4](../effects/montage/clip.mp4) | [GIF](../effects/montage/preview.gif) | [HTML](../effects/montage/index.html) |
 | [매치컷 모프 · Morph Match Cut](../effects/morph-match-cut/README.md) | [MP4](../effects/morph-match-cut/clip.mp4) | [GIF](../effects/morph-match-cut/preview.gif) | [HTML](../effects/morph-match-cut/index.html) |
 | [노이즈 디졸브 전환 · Noise Dissolve Transition](../effects/noise-dissolve/README.md) | [MP4](../effects/noise-dissolve/clip.mp4) | [GIF](../effects/noise-dissolve/preview.gif) | [HTML](../effects/noise-dissolve/index.html) |
 | [셰이더 와이프 · Shader Directional Warp Wipe](../effects/shader-wipe/README.md) | [MP4](../effects/shader-wipe/clip.mp4) | [GIF](../effects/shader-wipe/preview.gif) | [HTML](../effects/shader-wipe/index.html) |

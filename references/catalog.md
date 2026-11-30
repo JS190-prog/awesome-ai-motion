@@ -1,6 +1,6 @@
 # 모션 기법 모음집
 
-효과 637개(클립 134개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
+효과 637개(클립 140개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
 
 ## 차례
 
@@ -38,7 +38,7 @@
 | 010 | [타이밍과 간격 · Timing & Spacing](../effects/timing-spacing/) | 같은 이동 시간 안에서 프레임 사이 위치 간격으로 속도 변화를 드러내는 움직임 | 예정 |
 | 011 | [모션 블렌드 · Motion Blending](../effects/motion-blend/) | 두 동작을 가중치로 섞어 한 동작에서 다음 동작으로 끊김 없이 넘어가는 전환 | 예정 |
 | 012 | [스미어 프레임 · Smear Frame](../effects/smear-frame/) | 빠른 이동 중 대상이 이동 방향으로 길게 늘어나거나 여러 윤곽으로 퍼졌다 돌아오는 표현 | 예정 |
-| 013 | [순차 동작 · Action Sequence](../effects/action-sequence/) | 한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결 | 예정 |
+| 013 | [순차 동작 · Action Sequence](../effects/action-sequence/) | 한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결 | 있음 |
 | 014 | [가산 모션 · Additive Motion](../effects/additive-motion/) | 큰 경로를 따라 움직이는 대상에 작은 흔들림이나 회전이 동시에 더해진다 | 예정 |
 | 015 | [비트 싱크 · Beat Synchronization](../effects/beat-sync/) | 요소의 도착, 크기 변화, 화면 컷이 음악의 특정 박자에 정확히 맞아떨어진다 | 예정 |
 | 016 | [바운스 착지 · Bounce Landing](../effects/bounce-landing/) | 물체가 아래로 가속해 떨어진 뒤 점점 낮게 튀며 멈춘다 | 예정 |
@@ -49,7 +49,7 @@
 | 021 | [진행 중 목표 변경 · Motion Retargeting](../effects/retarget-motion/) | 이동 도중 목표가 바뀌어도 현재 위치에서 새 방향으로 자연스럽게 가감속한다 | 예정 |
 | 022 | [회전 · Rotation](../effects/rotate/) | 중심점 둘레로 방향을 바꾸는 기본 회전 | 예정 |
 | 023 | [스케일 · Scale](../effects/scale/) | 기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | 있음 |
-| 024 | [상태 보간 · State Tween](../effects/state-tween/) | 위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간 | 예정 |
+| 024 | [상태 보간 · State Tween](../effects/state-tween/) | 위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간 | 있음 |
 | 025 | [계단식 모션 · Stepped Motion](../effects/stepped-motion/) | 값이나 자세가 중간 보간 없이 한 단계씩 순간적으로 바뀐다 | 예정 |
 | 026 | [동작 중첩 · Temporal Overlap](../effects/temporal-overlap/) | 첫 요소가 멈추기 전에 다음 요소의 움직임이 시작되어 동작이 물결처럼 이어지는 순서 | 예정 |
 
@@ -1084,6 +1084,8 @@ Codex
 
 ### Nº 013 순차 동작 · Action Sequence
 
+[클립](../effects/action-sequence/preview.gif) · [README](../effects/action-sequence/)
+
 **한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -1957,6 +1959,8 @@ Codex
 
 
 ### Nº 024 상태 보간 · State Tween
+
+[클립](../effects/state-tween/preview.gif) · [README](../effects/state-tween/)
 
 **위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간**
 
@@ -5283,7 +5287,7 @@ Codex
 | 074 | [점멸 · Blink](../effects/blink/) | 요소의 밝기나 투명도가 켜지고 꺼지며 반복된다 | 예정 |
 | 075 | [통통 튀기 · Bounce Attention](../effects/bounce-attention/) | 요소가 제자리에서 위아래로 튀다가 원래 위치로 돌아온다 | 예정 |
 | 076 | [둘레선 강조 · Circumscribe](../effects/circumscribe/) | 대상 바깥에 원이나 사각 테두리가 그려졌다가 지워지는 임시 강조 | 있음 |
-| 077 | [색 전환 · Color Transition](../effects/color-transition/) | 대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환 | 예정 |
+| 077 | [색 전환 · Color Transition](../effects/color-transition/) | 대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환 | 있음 |
 | 078 | [초점 원판 축소 · Focus Contraction](../effects/focus-contraction/) | 넓고 반투명한 원판이 목표 위치로 줄어들며 사라져 정확한 지점을 알려 주는 신호 | 예정 |
 | 079 | [강조점 순회 · Focus Handoff](../effects/focus-handoff/) | 이미 배치된 여러 항목 중 하나씩 색이나 빛이 켜졌다가 다음 항목으로 옮겨 간다 | 있음 |
 | 080 | [윤곽 펄스 · Outline Pulse](../effects/outline-pulse/) | 이미지나 물체의 경계선이 나타나고 두께와 밝기가 잠깐 커졌다 줄어드는 맥동 | 예정 |
@@ -6253,6 +6257,8 @@ Codex
 
 ### Nº 077 색 전환 · Color Transition
 
+[클립](../effects/color-transition/preview.gif) · [README](../effects/color-transition/)
+
 **대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -7093,7 +7099,7 @@ Codex
 | 114 | [자간 공개 · Tracking Reveal](../effects/tracking-reveal/) | 넓게 벌어져 있던 글자 사이 간격이 줄어들며 제목이 한 덩어리로 정돈되는 효과 | 예정 |
 | 115 | [가변 글꼴 축 변형 · Variable Font Axis Morph](../effects/variable-font-axis-morph/) | 한 단어의 굵기와 너비가 연속으로 변하며 강도와 성격을 바꾸는 가변 폰트 변형 | 예정 |
 | 116 | [가변 글꼴 두께 파동 · Variable Font Weight Wave](../effects/variable-font-weight-wave/) | 굵기와 기울기의 봉우리가 글자를 차례로 지나가는 가변 폰트 파동 | 예정 |
-| 117 | [단어 릴레이 · Word Relay](../effects/word-relay/) | 큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이 | 예정 |
+| 117 | [단어 릴레이 · Word Relay](../effects/word-relay/) | 큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이 | 있음 |
 | 118 | [단어 떠오르기 · Word Rise Fade](../effects/word-rise-fade/) | 단어가 흐림을 벗으며 조금씩 위로 올라와 제자리에 자리 잡는 순차 공개 | 예정 |
 | 119 | [고정 슬롯 단어 순환 · Word Slot Cycle](../effects/word-slot-cycle/) | 문장의 고정 부분은 그대로 두고 한 단어 자리만 다른 단어로 순환해 바뀌는 효과 | 예정 |
 
@@ -9600,6 +9606,8 @@ Codex
 
 ### Nº 117 단어 릴레이 · Word Relay
 
+[클립](../effects/word-relay/preview.gif) · [README](../effects/word-relay/)
+
 **큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -9888,7 +9896,7 @@ Codex
 | 151 | [타일 월 와이프 · Clone Wall Wipe](../effects/clone-wall-wipe/) | 같은 단어의 타일 벽이 화면을 채우고 반전된 뒤 걷히는 전환 | 예정 |
 | 152 | [색차 디졸브 · Color Distance Dissolve](../effects/color-distance-dissolve/) | 두 장면의 색 차이가 큰 부분과 작은 부분이 서로 다른 속도로 교체되는 전환 | 예정 |
 | 153 | [교차 편집 · Cross Cutting](../effects/cross-cutting/) | 두 장소나 두 행동의 장면을 번갈아 보여준다 | 예정 |
-| 154 | [컷어웨이 · Cutaway](../effects/cutaway/) | 주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다 | 예정 |
+| 154 | [컷어웨이 · Cutaway](../effects/cutaway/) | 주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다 | 있음 |
 | 155 | [데이터모시 전환 · Datamosh Transition](../effects/datamosh-transition/) | 가로 띠와 세로 틈이 찢기고 이전 영상 잔해가 늘어 붙으며 다음 화면으로 바뀐다 | 예정 |
 | 156 | [윤곽 추출 스타일 전환 · Edge Trace Stylization](../effects/edge-trace-transition/) | 사진의 면이 사라지고 경계선만 남은 선화로 바뀌는 윤곽 추출 전환 | 예정 |
 | 157 | [퇴장 후 등장 · Exit Before Enter](../effects/exit-before-enter/) | 이전 요소가 완전히 사라진 다음에야 새 요소가 나타나는 순차 교체 | 예정 |
@@ -9914,7 +9922,7 @@ Codex
 | 177 | [루미넌스 멜트 · Luminance Melt](../effects/luminance-melt/) | 장면의 밝기와 노이즈를 따라 영역이 위나 아래로 녹아내리듯 새 장면으로 바뀌는 전환 | 예정 |
 | 178 | [동작 연결 컷 · Match on Action](../effects/match-on-action/) | 컷 앞뒤의 물체나 카메라가 같은 화면 방향과 속도 흐름으로 이어져, 다른 장면이 하나의 동작처럼 보인다 | 예정 |
 | 179 | [미러 전환 · Mirror Transition](../effects/mirror-transition/) | 영상이 대칭 반사되거나 복제되어 중앙으로 접힌 뒤 다음 영상으로 풀린다 | 예정 |
-| 180 | [몽타주 · Montage](../effects/montage/) | 여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다 | 예정 |
+| 180 | [몽타주 · Montage](../effects/montage/) | 여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다 | 있음 |
 | 181 | [매치컷 모프 · Morph Match Cut](../effects/morph-match-cut/) | 주홍 원이 같은 자리·같은 크기의 글자 O로 한 프레임에 컷되고, 그 O가 도넛 차트로 모프된다. | 있음 |
 | 182 | [모자이크 이동 전환 · Mosaic Traversal](../effects/mosaic-traverse/) | 영상이 여러 복제 타일로 펼쳐지고 타일 좌표를 따라 이동하며 새 장면으로 들어가는 전환 | 예정 |
 | 183 | [멀티플라이 디졸브 · Multiply Dissolve](../effects/multiply-dissolve/) | 두 장면이 중간에서 곱셈 합성으로 어두워졌다가 다음 장면의 밝기로 돌아오는 전환 | 예정 |
@@ -12757,6 +12765,8 @@ Codex
 
 ### Nº 154 컷어웨이 · Cutaway
 
+[클립](../effects/cutaway/preview.gif) · [README](../effects/cutaway/)
+
 **주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -14840,6 +14850,8 @@ Codex
 
 
 ### Nº 180 몽타주 · Montage
+
+[클립](../effects/montage/preview.gif) · [README](../effects/montage/)
 
 **여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다**
 

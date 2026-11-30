@@ -5,4 +5,5 @@
 - Baseline: 140 HTML scenes, 18 mismatches. Shared fixes stabilize 2D GSAP transforms and Chromium rasterization. Seven scenes also received targeted state or raster fixes. Post-fix check: 146 scenes, zero failures, including the first six new examples.
 - Portrait: the native `shorts-hook` recipe rendered 720×1280 at 30 fps for 150 frames.
 - Coverage: 15 planned cards had direct links or catalogued recipe/route references. Nine route prose recommendations complete the shortlist. Batch 1 contains scale, fade, slide, rank-transition, smash-cut and group-motion.
+- Batch 2 contains action-sequence, state-tween, color-transition, word-relay, cutaway and montage.
 - Next: finish full verification and the remaining three coverage batches, generate principle notes, then open the fork PR.
