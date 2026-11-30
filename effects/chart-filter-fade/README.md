@@ -1,6 +1,8 @@
 # Nº 258 차트 필터 페이드 · Chart Filter Fade
 
-> 클립 렌더 예정 / Clip rendering planned.
+![차트 필터 페이드 · Chart Filter Fade](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다.**
 

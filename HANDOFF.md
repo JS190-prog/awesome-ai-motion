@@ -7,4 +7,5 @@
 - Coverage: 15 planned cards had direct links or catalogued recipe/route references. Nine route prose recommendations complete the shortlist. Batch 1 contains scale, fade, slide, rank-transition, smash-cut and group-motion.
 - Batch 2 contains action-sequence, state-tween, color-transition, word-relay, cutaway and montage.
 - Batch 3 contains time-compression, screen-shake, motion-blur, hard-cut, insert-shot and jump-cut.
-- Next: finish full verification and the remaining three coverage batches, generate principle notes, then open the fork PR.
+- Batch 4 contains chart-filter-fade, aggregate-split-merge, unit-aggregate-transition, caption-page-swap, step-panel-walkthrough and step-recap.
+- Next: generate principle notes, run final checks and open the fork PR.

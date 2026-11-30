@@ -1,6 +1,8 @@
 # Nº 625 자막 페이지 교체 · Caption Page Swap
 
-> 클립 렌더 예정 / Clip rendering planned.
+![자막 페이지 교체 · Caption Page Swap](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식**
 

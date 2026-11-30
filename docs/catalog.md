@@ -1,6 +1,6 @@
 # Motion catalog · 모션 전체 목록
 
-Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본에서 생성한 전체 목록이다.
+Generated from [index.json](../index.json): 637 techniques · 152 clips. 정본에서 생성한 전체 목록이다.
 
 [English entrance](../README.md) · [한국어 입구](../README.ko.md) · [Docs contents · 문서 목차](README.md)
 
@@ -315,7 +315,7 @@ Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본�
 | 243 | [Dot Regroup · 점 재배치](../effects/dot-regroup/) | An animation that moves scattered dots into orderly groups by category.<br>흩어진 점이 분류별 규칙적인 무리로 이동하는 표현 | [MP4](../effects/dot-regroup/clip.mp4) |
 | 244 | [Line Draw · 선 그리기](../effects/line-draw/) | An animation that progressively reveals a path from start to finish.<br>선의 시작부터 끝까지 경로를 순서대로 드러내는 표현 | [MP4](../effects/line-draw/clip.mp4) |
 | 245 | [Unit Grid Fill · 단위 격자](../effects/unit-grid/) | An animation that fills a specified number of cells in sequence within a grid representing the whole.<br>전체를 나타내는 격자에서 해당 개수만 순서대로 채우는 표현 | [MP4](../effects/unit-grid/clip.mp4) |
-| 246 | [Aggregate Split and Merge · 집계 분할과 합치기](../effects/aggregate-split-merge/) | An aggregate mark splits into detailed marks, or detailed marks merge into one aggregate.<br>하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다. | Pending · 준비 중 |
+| 246 | [Aggregate Split and Merge · 집계 분할과 합치기](../effects/aggregate-split-merge/) | An aggregate mark splits into detailed marks, or detailed marks merge into one aggregate.<br>하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다. | [MP4](../effects/aggregate-split-merge/clip.mp4) |
 | 247 | [Audio Spectrum Visualizer · 오디오 스펙트럼](../effects/audio-spectrum/) | Bars or radial lines change length using precomputed audio band samples.<br>주파수 대역의 막대 또는 방사선 길이가 소리 세기에 따라 변화한다. | Pending · 준비 중 |
 | 248 | [Audio Waveform · 오디오 파형](../effects/audio-waveform/) | A line changes over time to display the amplitude of an audio signal.<br>소리의 진폭을 나타내는 선이 시간에 따라 변한다. | Pending · 준비 중 |
 | 249 | [Axis Rescaling · 축 범위 전환](../effects/axis-rescale/) | Ticks and gridlines move to a new scale as marks update with them.<br>눈금과 격자선이 새 범위의 위치로 이동하고 필요한 눈금이 나타나거나 사라진다. | Pending · 준비 중 |
@@ -327,7 +327,7 @@ Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본�
 | 255 | [Bump Chart Reveal · 순위 곡선 전개](../effects/bump-rank-reveal/) | Rank trajectories unfold over time, crossing as items exchange positions.<br>항목들의 순위 선이 시간에 따라 위아래로 교차하며 새로운 구간이 드러난다. | Pending · 준비 중 |
 | 256 | [Cartogram Transition · 카토그램 재배열](../effects/cartogram-transition/) | Regions move from geographic positions into a grid or value-sized layout.<br>지역들이 지리적 위치에서 격자나 수치 면적의 위치로 이동하며 동일 지역의 색과 이름이 남는다. | Pending · 준비 중 |
 | 257 | [Connected Change Arrows · 변화 방향 화살표](../effects/change-arrows/) | An arrow extends from a fixed previous position toward the updated position.<br>기준 위치에 남은 점에서 새 위치로 선이 늘어나고 화살촉이 끝을 따라 움직인다. | Pending · 준비 중 |
-| 258 | [Chart Filter Fade · 차트 필터 페이드](../effects/chart-filter-fade/) | Marks outside a filter fade away while marks matching the new condition appear.<br>조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다. | Pending · 준비 중 |
+| 258 | [Chart Filter Fade · 차트 필터 페이드](../effects/chart-filter-fade/) | Marks outside a filter fade away while marks matching the new condition appear.<br>조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다. | [MP4](../effects/chart-filter-fade/clip.mp4) |
 | 259 | [Chart Path Morph · 차트 경로 모프](../effects/chart-path-morph/) | A chart line or area continuously reshapes to match a new dataset.<br>같은 그래프의 선이나 면이 새로운 데이터 모양으로 부드럽게 변한다. | Pending · 준비 중 |
 | 260 | [Chart Scrub · 차트 스크럽](../effects/chart-scrub/) | A cursor and linked readout travel across a completed chart.<br>이미 그려진 차트 위를 추적선과 점이 이동하고 현재 위치의 날짜와 값이 함께 바뀐다. | Pending · 준비 중 |
 | 261 | [Choropleth Transition · 코로플레스 색상 전환](../effects/choropleth-transition/) | Map regions transition to colors encoded from data values.<br>지도 구역의 색이 데이터 값에 따라 순서대로 채워지거나 시점별 색으로 바뀐다. | Pending · 준비 중 |
@@ -373,7 +373,7 @@ Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본�
 | 301 | [Tree Re-rooting · 트리 루트 재배치](../effects/tree-reroot/) | A selected node becomes the root while connected branches move into a new layout.<br>선택한 노드가 중심으로 이동하고 연결된 가지들이 새 방향과 위치로 펼쳐진다. | Pending · 준비 중 |
 | 302 | [Treemap Resizing · 트리맵 면적 갱신](../effects/treemap-resize/) | Treemap rectangles resize while preserving their neighborhood where possible.<br>직사각형들이 가급적 이웃 관계를 유지하면서 면적을 늘리거나 줄인다. | Pending · 준비 중 |
 | 303 | [Uncertainty Needle Motion · 불확실성 바늘 움직임](../effects/uncertainty-needle/) | A forecast needle moves among sampled positions around a central estimate.<br>예측 바늘이 중심값 주변의 서로 다른 위치로 반복 움직인다. | Pending · 준비 중 |
-| 304 | [Unit-to-aggregate Transition · 개별 단위와 집계 면 전환](../effects/unit-aggregate-transition/) | Individual units gather into bins and form the outline of an aggregate bar or area.<br>개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다. | Pending · 준비 중 |
+| 304 | [Unit-to-aggregate Transition · 개별 단위와 집계 면 전환](../effects/unit-aggregate-transition/) | Individual units gather into bins and form the outline of an aggregate bar or area.<br>개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다. | [MP4](../effects/unit-aggregate-transition/clip.mp4) |
 | 305 | [Waterfall Accumulation · 워터폴 순차 누적](../effects/waterfall-accumulation/) | Change bars appear from the preceding cumulative endpoint until a total bar is reached.<br>증감 막대가 앞선 누적 끝점에서 차례로 생겨 합계 막대에 도달한다. | [MP4](../effects/waterfall-accumulation/clip.mp4) |
 | 306 | [Object-constant Update · 객체 유지 갱신](../effects/object-constant-update/) | The same items keep their color and name while position and size move from the old state to the new one.<br>같은 항목이 색과 이름을 유지한 채 이전 위치에서 새 위치로 움직이는 갱신 | Pending · 준비 중 |
 | 307 | [Facet-to-single Transition · 패널 통합 전환](../effects/facet-single-transition/) | Data marks from several small chart panels move onto one shared axis, or one chart splits into several panels.<br>여러 작은 차트 패널의 데이터 마크가 한 공통 축으로 이동하거나 한 차트에서 여러 패널로 갈라진다 | Pending · 준비 중 |
@@ -482,8 +482,8 @@ Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본�
 | 396 | [Source-to-result Mapping · 원본과 변환 결과 연결](../effects/source-result-mapping/) | The source remains visible as transformed code appears with linked corresponding tokens.<br>원본 코드가 유지된 채 반대편에 변환된 코드가 나타나고 대응 부분이 연결된다. | [MP4](../effects/source-result-mapping/clip.mp4) |
 | 397 | [Speech Bubble Reveal · 말풍선 생성과 접힘](../effects/speech-bubble-reveal/) | A speech bubble opens beside a character, reveals text, then collapses.<br>말풍선이 캐릭터 옆에서 커지고 문장이 나타난 뒤 말풍선과 문장이 함께 사라진다. | Pending · 준비 중 |
 | 398 | [State Transition Walk · 상태 전이 순회](../effects/state-transition-walk/) | A signal moves to the next node, which becomes the active state.<br>현재 노드가 켜지고 연결선을 따라 신호나 강조가 다음 노드로 이동한다. 도착한 노드가 새 활성 상태가 된다. | [MP4](../effects/state-transition-walk/clip.mp4) |
-| 399 | [Step-panel Walkthrough · 단계와 패널 동기 진행](../effects/step-panel-walkthrough/) | The active step moves through a list as a neighboring code panel updates.<br>단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다. | Pending · 준비 중 |
-| 400 | [Step Recap Reconstruction · 단계 요약 재구성](../effects/step-recap/) | Small illustrations of completed steps gather into a single recap flow.<br>과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다. | Pending · 준비 중 |
+| 399 | [Step-panel Walkthrough · 단계와 패널 동기 진행](../effects/step-panel-walkthrough/) | The active step moves through a list as a neighboring code panel updates.<br>단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다. | [MP4](../effects/step-panel-walkthrough/clip.mp4) |
+| 400 | [Step Recap Reconstruction · 단계 요약 재구성](../effects/step-recap/) | Small illustrations of completed steps gather into a single recap flow.<br>과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다. | [MP4](../effects/step-recap/clip.mp4) |
 | 401 | [Timeline Scrub · 타임라인 사건 전개](../effects/timeline-scrub/) | A playhead moves along a time axis and reveals the event or map state at each date.<br>시간축의 재생 표시가 이동하고 해당 시점의 사건 카드나 지도 상태가 나타난다. | Pending · 준비 중 |
 | 402 | [Vector Field Alignment · 벡터장 방향 정렬](../effects/vector-field-alignment/) | Short bars in a grid turn toward a moving reference point.<br>격자의 작은 막대들이 이동하는 기준점을 향해 방향을 돌린다. | Pending · 준비 중 |
 | 403 | [Vector Tip-to-tail Construction · 벡터 끝잇기](../effects/vector-tip-to-tail/) | Component vectors extend in sequence, then join tip to tail to form a resultant.<br>두 성분 벡터를 차례로 늘리고 두 번째를 첫 번째의 끝으로 옮겨 합벡터를 만든다. | [MP4](../effects/vector-tip-to-tail/clip.mp4) |
@@ -750,7 +750,7 @@ Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본�
 | Nº | Effect · 효과 | Definition · 정의 | Clip · 클립 |
 |---|---|---|---|
 | 624 | [Analog Medium Text · 분필과 붓 글자](../effects/analog-medium-text/) | Chalk letters are written, then an eraser band passes over leaving a faint smudge.<br>분필로 글자가 그려진 뒤 지우개 띠가 지나가며 흐린 흔적을 남기는 칠판 효과 | Pending · 준비 중 |
-| 625 | [Caption Page Swap · 자막 페이지 교체](../effects/caption-page-swap/) | One or two lines of caption swap wholesale in a fixed bottom slot, timed to each utterance.<br>한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식 | Pending · 준비 중 |
+| 625 | [Caption Page Swap · 자막 페이지 교체](../effects/caption-page-swap/) | One or two lines of caption swap wholesale in a fixed bottom slot, timed to each utterance.<br>한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식 | [MP4](../effects/caption-page-swap/clip.mp4) |
 | 626 | [Caption Takeover · 자막 화면 점유](../effects/caption-takeover/) | The usual caption line swaps for a huge full-frame title for one beat, then returns to the reading rail.<br>평소 하단 자막이 한 순간 화면 전체를 채우는 큰 타이틀로 바뀌었다가 원래 자막으로 돌아오는 효과 | [MP4](../effects/caption-takeover/clip.mp4) |
 | 627 | [Crosshair Caption · 조준선 자막](../effects/crosshair-caption/) | Two thin lines converge on the center of a word, then the letters appear instantly.<br>가는 수평선과 수직선이 단어의 중심으로 모인 뒤 글자가 순간적으로 나타나는 조준형 자막 | Pending · 준비 중 |
 | 628 | [Hologram Text Boot · 홀로그램 부팅](../effects/hologram-text-boot/) | A projection cone ignites from a glowing point and a scanning light builds a text panel upward.<br>아래 발광점에서 투영 광원이 켜지고 위로 훑는 빛이 글자판을 만들어 내는 홀로그램 부팅 | Pending · 준비 중 |

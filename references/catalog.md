@@ -1,6 +1,6 @@
 # 모션 기법 모음집
 
-효과 637개(클립 146개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
+효과 637개(클립 152개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
 
 ## 차례
 
@@ -19794,7 +19794,7 @@ Codex
 | 243 | [점 재배치 · Dot Regroup](../effects/dot-regroup/) | 흩어진 점이 분류별 규칙적인 무리로 이동하는 표현 | 있음 |
 | 244 | [선 그리기 · Line Draw](../effects/line-draw/) | 선의 시작부터 끝까지 경로를 순서대로 드러내는 표현 | 있음 |
 | 245 | [단위 격자 · Unit Grid Fill](../effects/unit-grid/) | 전체를 나타내는 격자에서 해당 개수만 순서대로 채우는 표현 | 있음 |
-| 246 | [집계 분할과 합치기 · Aggregate Split and Merge](../effects/aggregate-split-merge/) | 하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다. | 예정 |
+| 246 | [집계 분할과 합치기 · Aggregate Split and Merge](../effects/aggregate-split-merge/) | 하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다. | 있음 |
 | 247 | [오디오 스펙트럼 · Audio Spectrum Visualizer](../effects/audio-spectrum/) | 주파수 대역의 막대 또는 방사선 길이가 소리 세기에 따라 변화한다. | 예정 |
 | 248 | [오디오 파형 · Audio Waveform](../effects/audio-waveform/) | 소리의 진폭을 나타내는 선이 시간에 따라 변한다. | 예정 |
 | 249 | [축 범위 전환 · Axis Rescaling](../effects/axis-rescale/) | 눈금과 격자선이 새 범위의 위치로 이동하고 필요한 눈금이 나타나거나 사라진다. | 예정 |
@@ -19806,7 +19806,7 @@ Codex
 | 255 | [순위 곡선 전개 · Bump Chart Reveal](../effects/bump-rank-reveal/) | 항목들의 순위 선이 시간에 따라 위아래로 교차하며 새로운 구간이 드러난다. | 예정 |
 | 256 | [카토그램 재배열 · Cartogram Transition](../effects/cartogram-transition/) | 지역들이 지리적 위치에서 격자나 수치 면적의 위치로 이동하며 동일 지역의 색과 이름이 남는다. | 예정 |
 | 257 | [변화 방향 화살표 · Connected Change Arrows](../effects/change-arrows/) | 기준 위치에 남은 점에서 새 위치로 선이 늘어나고 화살촉이 끝을 따라 움직인다. | 예정 |
-| 258 | [차트 필터 페이드 · Chart Filter Fade](../effects/chart-filter-fade/) | 조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다. | 예정 |
+| 258 | [차트 필터 페이드 · Chart Filter Fade](../effects/chart-filter-fade/) | 조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다. | 있음 |
 | 259 | [차트 경로 모프 · Chart Path Morph](../effects/chart-path-morph/) | 같은 그래프의 선이나 면이 새로운 데이터 모양으로 부드럽게 변한다. | 예정 |
 | 260 | [차트 스크럽 · Chart Scrub](../effects/chart-scrub/) | 이미 그려진 차트 위를 추적선과 점이 이동하고 현재 위치의 날짜와 값이 함께 바뀐다. | 예정 |
 | 261 | [코로플레스 색상 전환 · Choropleth Transition](../effects/choropleth-transition/) | 지도 구역의 색이 데이터 값에 따라 순서대로 채워지거나 시점별 색으로 바뀐다. | 예정 |
@@ -19852,7 +19852,7 @@ Codex
 | 301 | [트리 루트 재배치 · Tree Re-rooting](../effects/tree-reroot/) | 선택한 노드가 중심으로 이동하고 연결된 가지들이 새 방향과 위치로 펼쳐진다. | 예정 |
 | 302 | [트리맵 면적 갱신 · Treemap Resizing](../effects/treemap-resize/) | 직사각형들이 가급적 이웃 관계를 유지하면서 면적을 늘리거나 줄인다. | 예정 |
 | 303 | [불확실성 바늘 움직임 · Uncertainty Needle Motion](../effects/uncertainty-needle/) | 예측 바늘이 중심값 주변의 서로 다른 위치로 반복 움직인다. | 예정 |
-| 304 | [개별 단위와 집계 면 전환 · Unit-to-aggregate Transition](../effects/unit-aggregate-transition/) | 개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다. | 예정 |
+| 304 | [개별 단위와 집계 면 전환 · Unit-to-aggregate Transition](../effects/unit-aggregate-transition/) | 개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다. | 있음 |
 | 305 | [워터폴 순차 누적 · Waterfall Accumulation](../effects/waterfall-accumulation/) | 증감 막대가 앞선 누적 끝점에서 차례로 생겨 합계 막대에 도달한다. | 있음 |
 | 306 | [객체 유지 갱신 · Object-constant Update](../effects/object-constant-update/) | 같은 항목이 색과 이름을 유지한 채 이전 위치에서 새 위치로 움직이는 갱신 | 예정 |
 | 307 | [패널 통합 전환 · Facet-to-single Transition](../effects/facet-single-transition/) | 여러 작은 차트 패널의 데이터 마크가 한 공통 축으로 이동하거나 한 차트에서 여러 패널로 갈라진다 | 예정 |
@@ -20380,6 +20380,8 @@ Codex
 
 
 ### Nº 246 집계 분할과 합치기 · Aggregate Split and Merge
+
+[클립](../effects/aggregate-split-merge/preview.gif) · [README](../effects/aggregate-split-merge/)
 
 **하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다.**
 
@@ -21350,6 +21352,8 @@ Codex
 
 
 ### Nº 258 차트 필터 페이드 · Chart Filter Fade
+
+[클립](../effects/chart-filter-fade/preview.gif) · [README](../effects/chart-filter-fade/)
 
 **조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다.**
 
@@ -25070,6 +25074,8 @@ Codex
 
 
 ### Nº 304 개별 단위와 집계 면 전환 · Unit-to-aggregate Transition
+
+[클립](../effects/unit-aggregate-transition/preview.gif) · [README](../effects/unit-aggregate-transition/)
 
 **개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다.**
 
@@ -29793,8 +29799,8 @@ Codex
 | 396 | [원본과 변환 결과 연결 · Source-to-result Mapping](../effects/source-result-mapping/) | 원본 코드가 유지된 채 반대편에 변환된 코드가 나타나고 대응 부분이 연결된다. | 있음 |
 | 397 | [말풍선 생성과 접힘 · Speech Bubble Reveal](../effects/speech-bubble-reveal/) | 말풍선이 캐릭터 옆에서 커지고 문장이 나타난 뒤 말풍선과 문장이 함께 사라진다. | 예정 |
 | 398 | [상태 전이 순회 · State Transition Walk](../effects/state-transition-walk/) | 현재 노드가 켜지고 연결선을 따라 신호나 강조가 다음 노드로 이동한다. 도착한 노드가 새 활성 상태가 된다. | 있음 |
-| 399 | [단계와 패널 동기 진행 · Step-panel Walkthrough](../effects/step-panel-walkthrough/) | 단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다. | 예정 |
-| 400 | [단계 요약 재구성 · Step Recap Reconstruction](../effects/step-recap/) | 과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다. | 예정 |
+| 399 | [단계와 패널 동기 진행 · Step-panel Walkthrough](../effects/step-panel-walkthrough/) | 단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다. | 있음 |
+| 400 | [단계 요약 재구성 · Step Recap Reconstruction](../effects/step-recap/) | 과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다. | 있음 |
 | 401 | [타임라인 사건 전개 · Timeline Scrub](../effects/timeline-scrub/) | 시간축의 재생 표시가 이동하고 해당 시점의 사건 카드나 지도 상태가 나타난다. | 예정 |
 | 402 | [벡터장 방향 정렬 · Vector Field Alignment](../effects/vector-field-alignment/) | 격자의 작은 막대들이 이동하는 기준점을 향해 방향을 돌린다. | 예정 |
 | 403 | [벡터 끝잇기 · Vector Tip-to-tail Construction](../effects/vector-tip-to-tail/) | 두 성분 벡터를 차례로 늘리고 두 번째를 첫 번째의 끝으로 옮겨 합벡터를 만든다. | 있음 |
@@ -32886,6 +32892,8 @@ Codex
 
 ### Nº 399 단계와 패널 동기 진행 · Step-panel Walkthrough
 
+[클립](../effects/step-panel-walkthrough/preview.gif) · [README](../effects/step-panel-walkthrough/)
+
 **단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다.**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -32964,6 +32972,8 @@ Codex
 
 
 ### Nº 400 단계 요약 재구성 · Step Recap Reconstruction
+
+[클립](../effects/step-recap/preview.gif) · [README](../effects/step-recap/)
 
 **과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다.**
 
@@ -51437,7 +51447,7 @@ Codex
 | Nº | 효과 | 한 줄 정의 | 클립 |
 |---|---|---|---|
 | 624 | [분필과 붓 글자 · Analog Medium Text](../effects/analog-medium-text/) | 분필로 글자가 그려진 뒤 지우개 띠가 지나가며 흐린 흔적을 남기는 칠판 효과 | 예정 |
-| 625 | [자막 페이지 교체 · Caption Page Swap](../effects/caption-page-swap/) | 한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식 | 예정 |
+| 625 | [자막 페이지 교체 · Caption Page Swap](../effects/caption-page-swap/) | 한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식 | 있음 |
 | 626 | [자막 화면 점유 · Caption Takeover](../effects/caption-takeover/) | 평소 하단 자막이 한 순간 화면 전체를 채우는 큰 타이틀로 바뀌었다가 원래 자막으로 돌아오는 효과 | 있음 |
 | 627 | [조준선 자막 · Crosshair Caption](../effects/crosshair-caption/) | 가는 수평선과 수직선이 단어의 중심으로 모인 뒤 글자가 순간적으로 나타나는 조준형 자막 | 예정 |
 | 628 | [홀로그램 부팅 · Hologram Text Boot](../effects/hologram-text-boot/) | 아래 발광점에서 투영 광원이 켜지고 위로 훑는 빛이 글자판을 만들어 내는 홀로그램 부팅 | 예정 |
@@ -51530,6 +51540,8 @@ Codex
 
 
 ### Nº 625 자막 페이지 교체 · Caption Page Swap
+
+[클립](../effects/caption-page-swap/preview.gif) · [README](../effects/caption-page-swap/)
 
 **한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식**
 

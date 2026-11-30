@@ -123,7 +123,7 @@
  ],
  "counts": {
   "effects": 637,
-  "rendered": 146,
+  "rendered": 152,
   "recipes": 11
  },
  "effects": [
@@ -29422,8 +29422,13 @@
     "claude": "Apply Aggregate Split and Merge to <target>. Use a 1s transition with power2.inOut easing and preserve item IDs, colors, and chart scales. Implement the geometry renderer used in the snippet with explicit before and after data; use a single paused GSAP core timeline and derive every frame from its playhead. An aggregate mark splits into detailed marks, or detailed marks merge into one aggregate.",
     "codex": "Apply Aggregate Split and Merge in the chart update section of <file>. Use the card parameter defaults, a 1s transition, and power2.inOut easing; implement the snippet geometry helpers from fixed input data. Capture at 0.25s, 0.5s, and 1s to verify item correspondence, the intermediate geometry, and final values. Seek backward and forward to confirm identical output at identical times."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/aggregate-split-merge/index.html",
+    "mp4": "effects/aggregate-split-merge/clip.mp4",
+    "gif": "effects/aggregate-split-merge/preview.gif",
+    "poster": "effects/aggregate-split-merge/poster.jpg"
+   },
    "no": "246"
   },
   {
@@ -30719,8 +30724,13 @@
     "claude": "Apply Chart Filter Fade to <target>. Use a 0.35s transition with none easing and preserve item IDs, colors, and chart scales. Implement the geometry renderer used in the snippet with explicit before and after data; use a single paused GSAP core timeline and derive every frame from its playhead. Marks outside a filter fade away while marks matching the new condition appear.",
     "codex": "Apply Chart Filter Fade in the chart update section of <file>. Use the card parameter defaults, a 0.35s transition, and none easing; implement the snippet geometry helpers from fixed input data. Capture at 0.0875s, 0.175s, and 0.35s to verify item correspondence, the intermediate geometry, and final values. Seek backward and forward to confirm identical output at identical times."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/chart-filter-fade/index.html",
+    "mp4": "effects/chart-filter-fade/clip.mp4",
+    "gif": "effects/chart-filter-fade/preview.gif",
+    "poster": "effects/chart-filter-fade/poster.jpg"
+   },
    "no": "258"
   },
   {
@@ -35721,8 +35731,13 @@
     "claude": "Apply Unit-to-aggregate Transition to <target>. Use a 1.3s transition with power2.inOut easing and preserve item IDs, colors, and chart scales. Implement the geometry renderer used in the snippet with explicit before and after data; use a single paused GSAP core timeline and derive every frame from its playhead. Individual units gather into bins and form the outline of an aggregate bar or area.",
     "codex": "Apply Unit-to-aggregate Transition in the chart update section of <file>. Use the card parameter defaults, a 1.3s transition, and power2.inOut easing; implement the snippet geometry helpers from fixed input data. Capture at 0.325s, 0.65s, and 1.3s to verify item correspondence, the intermediate geometry, and final values. Seek backward and forward to confirm identical output at identical times."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/unit-aggregate-transition/index.html",
+    "mp4": "effects/unit-aggregate-transition/clip.mp4",
+    "gif": "effects/unit-aggregate-transition/preview.gif",
+    "poster": "effects/unit-aggregate-transition/poster.jpg"
+   },
    "no": "304"
   },
   {
@@ -46261,8 +46276,13 @@
     "claude": "Apply Step-panel Walkthrough to <target> in <file>. The active step moves through a list as a neighboring code panel updates. Use a base duration of 2s and power2.out; use 2000ms steps, 300ms indicator travel, and 650ms panel transitions and preserve semantic correspondence. Build one paused GSAP timeline and recompute geometry and visibility when seeking.",
     "codex": "Implement Step-panel Walkthrough in the explanatory scene of <file> for <target>, using 2s and power2.out with 2000ms steps, 300ms indicator travel, and 650ms panel transitions. Capture at 0, 1, and 2 seconds to check the initial state, intermediate correspondence, and completion of the first motion. Verify matching source and result elements and readable labels."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/step-panel-walkthrough/index.html",
+    "mp4": "effects/step-panel-walkthrough/clip.mp4",
+    "gif": "effects/step-panel-walkthrough/preview.gif",
+    "poster": "effects/step-panel-walkthrough/poster.jpg"
+   },
    "no": "399"
   },
   {
@@ -46353,8 +46373,13 @@
     "claude": "Apply Step Recap Reconstruction to <target> in <file>. Small illustrations of completed steps gather into a single recap flow. Use a base duration of 0.45s and power2.out; use 450ms step travel with 100ms gaps and a final 2000ms hold and preserve semantic correspondence. Build one paused GSAP timeline and recompute geometry and visibility when seeking.",
     "codex": "Implement Step Recap Reconstruction in the explanatory scene of <file> for <target>, using 0.45s and power2.out with 450ms step travel with 100ms gaps and a final 2000ms hold. Capture at 0, 0.225, and 0.45 seconds to check the initial state, intermediate correspondence, and completion of the first motion. Verify matching source and result elements and readable labels."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/step-recap/index.html",
+    "mp4": "effects/step-recap/clip.mp4",
+    "gif": "effects/step-recap/preview.gif",
+    "poster": "effects/step-recap/poster.jpg"
+   },
    "no": "400"
   },
   {
@@ -72191,8 +72216,13 @@
     "claude": "Add page-swap captions to the video in <target>. Break each cue (<cues>) into at most 2 lines of 16 characters on word boundaries, in a fixed slot at 8% bottom margin. Fade in 80ms at utterance start and out 80ms before its end. Minimum on-screen 1.0s, reading speed at most 8 syllables per second.",
     "codex": "Apply caption page swap in <file>. Pre-build one .page element per cue and animate opacity 0 to 1 (0.08s) at start and 1 to 0 at end-0.08. Fix line breaks with \\n in advance. Capture mid-cue and just before/after each boundary to verify no two pages overlap and text stays inside the 8% bottom safe zone."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/caption-page-swap/index.html",
+    "mp4": "effects/caption-page-swap/clip.mp4",
+    "gif": "effects/caption-page-swap/preview.gif",
+    "poster": "effects/caption-page-swap/poster.jpg"
+   },
    "no": "625"
   },
   {

@@ -1,6 +1,8 @@
 # Nº 246 집계 분할과 합치기 · Aggregate Split and Merge
 
-> 클립 렌더 예정 / Clip rendering planned.
+![집계 분할과 합치기 · Aggregate Split and Merge](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다.**
 

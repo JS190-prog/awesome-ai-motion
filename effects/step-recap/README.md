@@ -1,6 +1,8 @@
 # Nº 400 단계 요약 재구성 · Step Recap Reconstruction
 
-> 클립 렌더 예정 / Clip rendering planned.
+![단계 요약 재구성 · Step Recap Reconstruction](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다.**
 

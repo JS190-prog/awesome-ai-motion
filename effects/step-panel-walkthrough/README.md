@@ -1,6 +1,8 @@
 # Nº 399 단계와 패널 동기 진행 · Step-panel Walkthrough
 
-> 클립 렌더 예정 / Clip rendering planned.
+![단계와 패널 동기 진행 · Step-panel Walkthrough](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다.**
 

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>차트 필터 페이드 · Chart Filter Fade</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="258" data-cat="데이터 · DATA" data-ko="차트 필터 페이드" data-en="Chart Filter Fade" data-meta="축과 좌표 보존 · 제외 점을 18%로 낮춤" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">맑은 날의 풍속만 보기</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><path class="outline" d="M185 54V267H747"/><text x="464" y="301">관측 순서</text><g id="excluded"><circle class="ink" cx="263" cy="160" r="16"/><circle class="ink" cx="454" cy="95" r="16"/><circle class="ink" cx="654" cy="145" r="16"/></g><g id="retained"><circle class="verm" cx="343" cy="210" r="16"/><circle class="verm" cx="539" cy="186" r="16"/><circle class="verm" cx="710" cy="207" r="16"/></g><text x="460" y="333">맑음 · n = 3</text></svg>
+    <div class="note lab">축과 좌표 보존 · 제외 점을 18%로 낮춤</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+tl.to('#excluded',{opacity:.18,duration:.75,ease:'power1.inOut'},.55);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

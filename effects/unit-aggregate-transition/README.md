@@ -1,6 +1,8 @@
 # Nº 304 개별 단위와 집계 면 전환 · Unit-to-aggregate Transition
 
-> 클립 렌더 예정 / Clip rendering planned.
+![개별 단위와 집계 면 전환 · Unit-to-aggregate Transition](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다.**
 
