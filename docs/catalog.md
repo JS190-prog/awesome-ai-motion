@@ -1,6 +1,6 @@
 # Motion catalog · 모션 전체 목록
 
-Generated from [index.json](../index.json): 637 techniques · 140 clips. 정본에서 생성한 전체 목록이다.
+Generated from [index.json](../index.json): 637 techniques · 146 clips. 정본에서 생성한 전체 목록이다.
 
 [English entrance](../README.md) · [한국어 입구](../README.ko.md) · [Docs contents · 문서 목차](README.md)
 
@@ -222,11 +222,11 @@ Generated from [index.json](../index.json): 637 techniques · 140 clips. 정본�
 | 164 | [Gravitational Lens Transition · 중력 렌즈 전환](../effects/gravitational-lens/) | The frame bends around the center, light gathers into a ring, and it resolves into the new frame.<br>중심 주변 화면이 휘고 빛이 고리로 모였다 새 화면으로 풀리는 전환 | Pending · 준비 중 |
 | 165 | [Grayscale Dissolve · 흑백 디졸브](../effects/grayscale-dissolve/) | Saturation drains from both scenes mid-transition, they blend in black and white, then color returns on the new scene.<br>두 장면의 채도가 중간에 사라져 흑백으로 섞인 뒤 새 장면의 색이 돌아오는 전환 | Pending · 준비 중 |
 | 166 | [Grid Flip · 그리드 플립](../effects/grid-flip/) | Rectangular tiles cut from the scene flip in sequence to reveal the next scene on their backs.<br>장면을 나눈 사각 타일이 순차로 뒤집혀 뒷면의 다음 장면을 보여주는 전환 | [MP4](../effects/grid-flip/clip.mp4) |
-| 167 | [Hard Cut · 하드컷](../effects/hard-cut/) | Switches straight to the next picture with no overlap.<br>겹침 없이 바로 다음 화면으로 바꾸는 편집 | Pending · 준비 중 |
+| 167 | [Hard Cut · 하드컷](../effects/hard-cut/) | Switches straight to the next picture with no overlap.<br>겹침 없이 바로 다음 화면으로 바꾸는 편집 | [MP4](../effects/hard-cut/clip.mp4) |
 | 168 | [Held Scene Overlap · 이전 장면 유지 전환](../effects/held-scene-overlap/) | While the next scene starts, the previous scene's motion is held briefly, and the new scene is revealed at the end of the delay.<br>다음 장면이 시작되는 동안 이전 장면의 움직임을 잠시 유지하고 지연 구간 끝에서 새 장면을 공개한다 | Pending · 준비 중 |
 | 169 | [HSV Dissolve · HSV 디졸브](../effects/hsv-dissolve/) | Hue travels along the color wheel while scenes mix, with saturation and brightness shifting together.<br>장면을 섞는 동안 색상이 색상환을 따라 변하고 채도와 밝기가 함께 바뀌는 전환 | Pending · 준비 중 |
-| 170 | [Insert Shot · 인서트 컷](../effects/insert-shot/) | A close-up of a hand or object briefly cuts in between wide action.<br>전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다 | Pending · 준비 중 |
-| 171 | [Jump Cut · 점프 컷](../effects/jump-cut/) | The person or state jumps instantly within the same framing.<br>같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다 | Pending · 준비 중 |
+| 170 | [Insert Shot · 인서트 컷](../effects/insert-shot/) | A close-up of a hand or object briefly cuts in between wide action.<br>전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다 | [MP4](../effects/insert-shot/clip.mp4) |
+| 171 | [Jump Cut · 점프 컷](../effects/jump-cut/) | The person or state jumps instantly within the same framing.<br>같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다 | [MP4](../effects/jump-cut/clip.mp4) |
 | 172 | [Kaleidoscope Transition · 칼레이도스코프 전환](../effects/kaleidoscope-transition/) | The picture folds into symmetric fragments, rotates, blends into the next scene, and unfolds back to a normal frame.<br>영상이 대칭 조각으로 접히고 회전하며 다음 장면으로 섞인 뒤 원래 화면으로 돌아오는 전환 | Pending · 준비 중 |
 | 173 | [Lens Flare Transition · 렌즈 플레어 전환](../effects/lens-flare-transition/) | A strong light point and optical rings cross the frame, cover the cut, and fade away.<br>강한 광점과 광학 링이 화면을 가로질러 컷을 덮은 뒤 사라진다 | Pending · 준비 중 |
 | 174 | [Light Leak Transition · 라이트 리크 전환](../effects/light-leak-transition/) | A wide, irregular patch of colored light blooms across the frame, hides the cut, and fades.<br>넓고 불규칙한 유색 빛 얼룩이 화면에 번져 컷을 가리고 사라지는 전환 | Pending · 준비 중 |
@@ -259,7 +259,7 @@ Generated from [index.json](../index.json): 637 techniques · 140 clips. 정본�
 | 201 | [Split Panel Handoff · 분할 패널 전환](../effects/split-panel-handoff/) | The title splits apart vertically and a panel grows from the opening to take over the screen.<br>제목이 위아래로 갈라져 나가고 생긴 빈 공간에서 패널이 커져 화면을 차지하는 전환 | Pending · 준비 중 |
 | 202 | [Static Band Wipe · 노이즈 띠 와이프](../effects/static-band-wipe/) | A horizontal noise band sweeps up or down, and everything behind it becomes the next scene.<br>가로 잡음 띠가 위아래로 지나가며 띠 뒤쪽이 다음 장면으로 바뀐다 | Pending · 준비 중 |
 | 203 | [Swirl Transition · 스월 전환](../effects/swirl-transition/) | The frame twists into a whirlpool around one point, then untwists on the next scene.<br>화면이 한 지점을 중심으로 소용돌이처럼 비틀려 들어가고 다음 장면에서 풀리는 전환 | Pending · 준비 중 |
-| 204 | [Time Compression · 시간 압축](../effects/time-compression/) | A long wait or repeated action is sped up or cut out so the piece jumps to the result, with a speed or ellipsis marker.<br>긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현 | Pending · 준비 중 |
+| 204 | [Time Compression · 시간 압축](../effects/time-compression/) | A long wait or repeated action is sped up or cut out so the piece jumps to the result, with a speed or ellipsis marker.<br>긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현 | [MP4](../effects/time-compression/clip.mp4) |
 | 205 | [Tinted Burn Dissolve · 색조 번 디졸브](../effects/tinted-burn-dissolve/) | The previous scene's color shifts to a hot tint as it blends into the next scene.<br>이전 장면의 색이 뜨거운 색조로 바뀌면서 다음 장면으로 섞이는 전환 | Pending · 준비 중 |
 | 206 | [Translate Fade · 이동 교차 페이드](../effects/translate-fade/) | The old element moves off to the next position while fading, and the new one sharpens in the same travel zone.<br>이전 대상이 다음 위치로 이동하며 옅어지고 같은 이동 영역에서 새 대상이 선명해진다 | Pending · 준비 중 |
 | 207 | [TV Static Transition · TV 노이즈 전환](../effects/tv-static-transition/) | Gray noise covers the screen briefly or blends with the scene before the next one appears.<br>무채색 잡음이 화면을 잠깐 덮거나 장면과 섞인 뒤 다음 장면이 나타난다 | Pending · 준비 중 |
@@ -299,7 +299,7 @@ Generated from [index.json](../index.json): 637 techniques · 140 clips. 정본�
 | 234 | [Infinite Zoom · 무한 줌 스루](../effects/infinite-zoom/) | Dive into a scarlet dot three times as nested plates expand through a continuous 2,744× zoom.<br>작은 주홍 점 속의 다음 도판으로 세 번 연속 파고들며 2744배 확대한다 | [MP4](../effects/infinite-zoom/clip.mp4) |
 | 235 | [Lens Distortion Zoom · 렌즈 왜곡 줌](../effects/lens-distortion-zoom/) | Zoom toward the center while radial lens distortion rises and returns to zero.<br>화면 중심이 확대되는 동안 주변 직선이 휘어졌다가 원래 모양으로 돌아온다. | Pending · 준비 중 |
 | 236 | [Perspective Tilt Reveal · 3D 원근 틸트 리빌](../effects/perspective-tilt/) | An editorial page tilts back by 55 degrees to reveal its grid before returning to one frontal figure.<br>편집 지면을 55도로 눕혀 전체 격자를 드러내고 한 도판으로 돌아오는 카메라 이동 | [MP4](../effects/perspective-tilt/clip.mp4) |
-| 237 | [Screen Shake · 화면 흔들림](../effects/screen-shake/) | The screen or a word trembles side to side briefly and quickly settles.<br>화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다 | Pending · 준비 중 |
+| 237 | [Screen Shake · 화면 흔들림](../effects/screen-shake/) | The screen or a word trembles side to side briefly and quickly settles.<br>화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다 | [MP4](../effects/screen-shake/clip.mp4) |
 | 238 | [Scroll-scrub Cinema Scene · 스크롤 스크럽 시네마](../effects/scroll-scrub-cinema/) | In one pinned scene, a single scroll progress value p drives a title mask reveal, an assembling diagram, and a parallaxing background number together.<br>고정된 장면 하나에서 스크롤 진행률 p 하나가 제목 마스크, 도해 조립, 배경 숫자 패럴랙스를 함께 움직인다. | [MP4](../effects/scroll-scrub-cinema/clip.mp4) |
 | 239 | [Vanishing Point Shift · 소실점 이동](../effects/vanishing-point-shift/) | Shift the vanishing point to change the viewpoint without moving the layout substantially.<br>입체 요소의 소실점이 움직여 화면 중심이나 크기를 크게 바꾸지 않고도 바라보는 위치가 달라진다. | Pending · 준비 중 |
 
@@ -574,7 +574,7 @@ Generated from [index.json](../index.json): 637 techniques · 140 clips. 정본�
 | 474 | [Lens Flare · 렌즈 플레어](../effects/lens-flare/) | A long blue-violet horizontal streak extends from a bright point, with small reflection circles trailing.<br>밝은 점에서 가로로 긴 청보라 빛줄기가 뻗고 작은 반사 원이 뒤따르는 렌즈 플레어 | Pending · 준비 중 |
 | 475 | [Light Sweep · 라이트 스윕](../effects/light-sweep/) | A tilted band of light passes once through a giant number and title, only inside the glyphs, like a metallic print sheen.<br>기울어진 빛 띠가 큰 숫자와 제목 글자 안쪽만 한 번 훑고 지나가 인쇄된 금속 광택처럼 보이게 한다. | [MP4](../effects/light-sweep/clip.mp4) |
 | 476 | [Line Boil · 라인 보일](../effects/line-boil/) | Hand-drawn lines jitter slightly at a low frame rate so they look alive.<br>손그림 선이 낮은 프레임 레이트로 미세하게 떨려 살아 있는 듯 보이는 효과 | Pending · 준비 중 |
-| 477 | [Motion Blur · 모션 블러](../effects/motion-blur/) | Multiple samples along the direction of motion are blended to add blur to fast-moving objects.<br>빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과 | Pending · 준비 중 |
+| 477 | [Motion Blur · 모션 블러](../effects/motion-blur/) | Multiple samples along the direction of motion are blended to add blur to fast-moving objects.<br>빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과 | [MP4](../effects/motion-blur/clip.mp4) |
 | 478 | [Moving Light · 이동 광원](../effects/moving-light/) | A light source moves, changing the bright side of an object and the shadow direction together.<br>광원 위치가 이동하며 물체의 밝은 면과 그림자 방향이 함께 바뀌는 효과 | Pending · 준비 중 |
 | 479 | [Negative Space Inversion · 네거티브 스페이스 반전](../effects/negative-space-invert/) | The silhouette stays the same while the bright shape and dark space swap roles.<br>실루엣은 유지되고 밝은 면과 어두운 여백의 역할이 뒤바뀌는 전환 | Pending · 준비 중 |
 | 480 | [Particle Painting Advection · 입자 붓질](../effects/particle-painting/) | Short brush marks carrying the image's colors move along a flow field and scatter the picture like a painting.<br>이미지 색을 가진 짧은 붓 자국들이 흐름장을 따라 이동하며 그림을 회화처럼 흐트러뜨림 | Pending · 준비 중 |

@@ -123,7 +123,7 @@
  ],
  "counts": {
   "effects": 637,
-  "rendered": 140,
+  "rendered": 146,
   "recipes": 11
  },
  "effects": [
@@ -20189,8 +20189,13 @@
     "claude": "Add a hard cut from scene A to B in <target> with GSAP. At 3.0s use tl.set to set A to autoAlpha 0 and B to autoAlpha 1 in the same frame, with no transition. Hold B for at least 3 seconds. Paused timeline.",
     "codex": "Apply hard-cut to <target> in <file>. tl.set(A, autoAlpha 0, 3.0) and tl.set(B, autoAlpha 1, 3.0). Capture frames at 2.96s, 3.0s and 3.04s and check there are 0 frames where both are visible and 0 frames where both are empty."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/hard-cut/index.html",
+    "mp4": "effects/hard-cut/clip.mp4",
+    "gif": "effects/hard-cut/preview.gif",
+    "poster": "effects/hard-cut/poster.jpg"
+   },
    "no": "167"
   },
   {
@@ -20508,8 +20513,13 @@
     "claude": "Add an Insert Shot to <target>. At 2.0s hide .wide and show the detail layer .detail for 1.0s, then return to the wide shot at 3.0s and hold 0.7s more. Both layers play on the same time flow. Use tl.set only, no transition tweens.",
     "codex": "Implement Insert Shot in <file>. At 2.0s show .detail and hide .wide; at 3.0s reverse, all via tl.set. Capture at 1.9s, 2.5s, 3.1s, and 3.8s to confirm the detail is visible at 2.5s, the wide shot is back at 3.1s, and that action progress is continuous across both layers."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/insert-shot/index.html",
+    "mp4": "effects/insert-shot/clip.mp4",
+    "gif": "effects/insert-shot/preview.gif",
+    "poster": "effects/insert-shot/poster.jpg"
+   },
    "no": "170"
   },
   {
@@ -20615,8 +20625,13 @@
     "claude": "Add Jump Cuts to <target>. Set cut times to 0, 0.5, 1.1, and 1.6s; alternate between scale 1, x 0 and scale 1.08, x -40px using tl.set so changes are instant. No transition tweens, and keep the audio continuous. Make it seekable on a paused timeline.",
     "codex": "Implement Jump Cut in <file>. cuts=[0,0.5,1.1,1.6]; odd cuts scale 1.08 x -40, even cuts scale 1 x 0, all via tl.set. Capture at 0.25s, 0.75s, and 1.3s to confirm scale matches the expected value at each point and that no in-between state appears on cut boundary frames."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/jump-cut/index.html",
+    "mp4": "effects/jump-cut/clip.mp4",
+    "gif": "effects/jump-cut/preview.gif",
+    "poster": "effects/jump-cut/poster.jpg"
+   },
    "no": "171"
   },
   {
@@ -24215,8 +24230,13 @@
     "claude": "Compress the wait in the <target> progress video to 4x with GSAP. From 1.0s over 10s raise the video currentTime from 0 to 40 linearly, and at the same time show a 4x badge from opacity 0, scale 0.9 over 0.15s, hold 1.5s and fade over 0.15s. Then hold the result screen at least 1.5s. Paused timeline.",
     "codex": "Apply time-compression to <target> in <file>. Tween video currentTime 0 to 40 over 10s, ease none, position 1.0. Badge .badge-4x from {opacity 0, scale 0.9} (0.15s, position 1.0) and fade out at 2.5. Capture at 1.0s, 1.3s, 6.0s and 11.5s and check the badge shows, the video time advances at 4x and the result screen is visible."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/time-compression/index.html",
+    "mp4": "effects/time-compression/clip.mp4",
+    "gif": "effects/time-compression/preview.gif",
+    "poster": "effects/time-compression/poster.jpg"
+   },
    "no": "204"
   },
   {
@@ -28161,8 +28181,13 @@
     "claude": "Add a screen shake to the whole stage (.stage) in <target>. At 1.2 seconds, over 0.25 seconds, step x amplitudes 9, -5.4, 3.2, -1.9, 0px at 0.05s each with ease none, adding only y of plus or minus 2px. It must return exactly to its rest position.",
     "codex": "Add screen shake to <file>: start 1.2s, five 0.05s segments, x 9, -5.4, 3.2, -1.9, 0, y plus or minus 2, ease none, no randomness. Capture at 1.2s, 1.3s and 1.5s and verify the tremble decays and x and y are exactly 0 at 1.5s."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/screen-shake/index.html",
+    "mp4": "effects/screen-shake/clip.mp4",
+    "gif": "effects/screen-shake/preview.gif",
+    "poster": "effects/screen-shake/poster.jpg"
+   },
    "no": "237"
   },
   {
@@ -55140,8 +55165,13 @@
     "claude": "Add motion blur to <target> as it enters from the left over 1400px. Move over 0.35s with expo.out and apply blur only along the motion direction, proportional to speed up to 20px, and 0 at rest. Compute speed from the ease derivative or a small time delta so seeking a paused timeline gives identical results.",
     "codex": "Apply motion-blur to the entrance of <target> in <file>: move 350ms expo.out over 1400px, max blur 20px, about a 180-degree shutter. Capture at 0.05s, 0.15s, and 0.4s to verify blur peaks at high speed and is 0 at the 0.4s rest frame with crisp text."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/motion-blur/index.html",
+    "mp4": "effects/motion-blur/clip.mp4",
+    "gif": "effects/motion-blur/preview.gif",
+    "poster": "effects/motion-blur/poster.jpg"
+   },
    "no": "477"
   },
   {

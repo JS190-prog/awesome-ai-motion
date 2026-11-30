@@ -1,6 +1,8 @@
 # Nº 477 모션 블러 · Motion Blur
 
-> 클립 렌더 예정 / Clip rendering planned.
+![모션 블러 · Motion Blur](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과**
 

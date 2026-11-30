@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인서트 컷 · Insert Shot</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="170" data-cat="전환·컷 · TRANSITIONS" data-ko="인서트 컷" data-en="Insert Shot" data-meta="하던 행동 속에 핵심 눈금 삽입 · 이후 복귀" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">계기의 눈금 확인</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><g id="bench"><path class="outline" d="M205 210H715M265 210V274M655 210V274"/><g id="wrench"><path class="outline" d="M340 165H485L520 130L548 158L513 193H340Z"/></g><text x="460" y="319">밸브 조절</text></g><g id="gauge"><path class="outline" d="M292 246A168 168 0 1 1 628 246 M325 245H360 M570 245H605M460 83V118"/><path class="accent" d="M460 245L544 139"/><circle class="ink" cx="460" cy="245" r="14"/><text x="460" y="319">압력 7 bar</text></g></svg>
+    <div class="note lab">하던 행동 속에 핵심 눈금 삽입 · 이후 복귀</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+gsap.set('#gauge',{opacity:0}); tl.to('#wrench',{x:45,duration:.55},.2).set('#bench',{opacity:0},.85).set('#gauge',{opacity:1},.85).set('#bench',{opacity:1},1.85).set('#gauge',{opacity:0},1.85);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

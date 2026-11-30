@@ -1,6 +1,8 @@
 # Nº 170 인서트 컷 · Insert Shot
 
-> 클립 렌더 예정 / Clip rendering planned.
+![인서트 컷 · Insert Shot](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다**
 

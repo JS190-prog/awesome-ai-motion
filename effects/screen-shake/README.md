@@ -1,6 +1,8 @@
 # Nº 237 화면 흔들림 · Screen Shake
 
-> 클립 렌더 예정 / Clip rendering planned.
+![화면 흔들림 · Screen Shake](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다**
 

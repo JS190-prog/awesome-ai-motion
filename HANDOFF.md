@@ -6,4 +6,5 @@
 - Portrait: the native `shorts-hook` recipe rendered 720×1280 at 30 fps for 150 frames.
 - Coverage: 15 planned cards had direct links or catalogued recipe/route references. Nine route prose recommendations complete the shortlist. Batch 1 contains scale, fade, slide, rank-transition, smash-cut and group-motion.
 - Batch 2 contains action-sequence, state-tween, color-transition, word-relay, cutaway and montage.
+- Batch 3 contains time-compression, screen-shake, motion-blur, hard-cut, insert-shot and jump-cut.
 - Next: finish full verification and the remaining three coverage batches, generate principle notes, then open the fork PR.

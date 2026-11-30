@@ -1,6 +1,8 @@
 # Nº 171 점프 컷 · Jump Cut
 
-> 클립 렌더 예정 / Clip rendering planned.
+![점프 컷 · Jump Cut](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다**
 

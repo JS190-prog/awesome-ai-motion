@@ -63,11 +63,15 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [컷어웨이 · Cutaway](../effects/cutaway/README.md) | [MP4](../effects/cutaway/clip.mp4) | [GIF](../effects/cutaway/preview.gif) | [HTML](../effects/cutaway/index.html) |
 | [글리치 전환 · Glitch Transition](../effects/glitch-transition/README.md) | [MP4](../effects/glitch-transition/clip.mp4) | [GIF](../effects/glitch-transition/preview.gif) | [HTML](../effects/glitch-transition/index.html) |
 | [그리드 플립 · Grid Flip](../effects/grid-flip/README.md) | [MP4](../effects/grid-flip/clip.mp4) | [GIF](../effects/grid-flip/preview.gif) | [HTML](../effects/grid-flip/index.html) |
+| [하드컷 · Hard Cut](../effects/hard-cut/README.md) | [MP4](../effects/hard-cut/clip.mp4) | [GIF](../effects/hard-cut/preview.gif) | [HTML](../effects/hard-cut/index.html) |
+| [인서트 컷 · Insert Shot](../effects/insert-shot/README.md) | [MP4](../effects/insert-shot/clip.mp4) | [GIF](../effects/insert-shot/preview.gif) | [HTML](../effects/insert-shot/index.html) |
+| [점프 컷 · Jump Cut](../effects/jump-cut/README.md) | [MP4](../effects/jump-cut/clip.mp4) | [GIF](../effects/jump-cut/preview.gif) | [HTML](../effects/jump-cut/index.html) |
 | [몽타주 · Montage](../effects/montage/README.md) | [MP4](../effects/montage/clip.mp4) | [GIF](../effects/montage/preview.gif) | [HTML](../effects/montage/index.html) |
 | [매치컷 모프 · Morph Match Cut](../effects/morph-match-cut/README.md) | [MP4](../effects/morph-match-cut/clip.mp4) | [GIF](../effects/morph-match-cut/preview.gif) | [HTML](../effects/morph-match-cut/index.html) |
 | [노이즈 디졸브 전환 · Noise Dissolve Transition](../effects/noise-dissolve/README.md) | [MP4](../effects/noise-dissolve/clip.mp4) | [GIF](../effects/noise-dissolve/preview.gif) | [HTML](../effects/noise-dissolve/index.html) |
 | [셰이더 와이프 · Shader Directional Warp Wipe](../effects/shader-wipe/README.md) | [MP4](../effects/shader-wipe/clip.mp4) | [GIF](../effects/shader-wipe/preview.gif) | [HTML](../effects/shader-wipe/index.html) |
 | [스매시 컷 · Smash Cut](../effects/smash-cut/README.md) | [MP4](../effects/smash-cut/clip.mp4) | [GIF](../effects/smash-cut/preview.gif) | [HTML](../effects/smash-cut/index.html) |
+| [시간 압축 · Time Compression](../effects/time-compression/README.md) | [MP4](../effects/time-compression/clip.mp4) | [GIF](../effects/time-compression/preview.gif) | [HTML](../effects/time-compression/index.html) |
 | [줌 와이프 · Zoom Wipe](../effects/zoom-wipe/README.md) | [MP4](../effects/zoom-wipe/clip.mp4) | [GIF](../effects/zoom-wipe/preview.gif) | [HTML](../effects/zoom-wipe/index.html) |
 | [켄 번스 · Ken Burns](../effects/ken-burns/README.md) | [MP4](../effects/ken-burns/clip.mp4) | [GIF](../effects/ken-burns/preview.gif) | [HTML](../effects/ken-burns/index.html) |
 | [팬 · Pan](../effects/pan/README.md) | [MP4](../effects/pan/clip.mp4) | [GIF](../effects/pan/preview.gif) | [HTML](../effects/pan/index.html) |
@@ -79,6 +83,7 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [무한 캔버스 팬 · Infinite Canvas Pan](../effects/infinite-pan/README.md) | [MP4](../effects/infinite-pan/clip.mp4) | [GIF](../effects/infinite-pan/preview.gif) | [HTML](../effects/infinite-pan/index.html) |
 | [무한 줌 스루 · Infinite Zoom](../effects/infinite-zoom/README.md) | [MP4](../effects/infinite-zoom/clip.mp4) | [GIF](../effects/infinite-zoom/preview.gif) | [HTML](../effects/infinite-zoom/index.html) |
 | [3D 원근 틸트 리빌 · Perspective Tilt Reveal](../effects/perspective-tilt/README.md) | [MP4](../effects/perspective-tilt/clip.mp4) | [GIF](../effects/perspective-tilt/preview.gif) | [HTML](../effects/perspective-tilt/index.html) |
+| [화면 흔들림 · Screen Shake](../effects/screen-shake/README.md) | [MP4](../effects/screen-shake/clip.mp4) | [GIF](../effects/screen-shake/preview.gif) | [HTML](../effects/screen-shake/index.html) |
 | [스크롤 스크럽 시네마 · Scroll-scrub Cinema Scene](../effects/scroll-scrub-cinema/README.md) | [MP4](../effects/scroll-scrub-cinema/clip.mp4) | [GIF](../effects/scroll-scrub-cinema/preview.gif) | [HTML](../effects/scroll-scrub-cinema/index.html) |
 | [주석 등장 · Annotation Callout](../effects/annotation-callout/README.md) | [MP4](../effects/annotation-callout/clip.mp4) | [GIF](../effects/annotation-callout/preview.gif) | [HTML](../effects/annotation-callout/index.html) |
 | [막대 성장 · Bar Grow](../effects/bar-grow/README.md) | [MP4](../effects/bar-grow/clip.mp4) | [GIF](../effects/bar-grow/preview.gif) | [HTML](../effects/bar-grow/index.html) |
@@ -127,6 +132,7 @@ Only completed effects and recipes are listed. Update the source and rebuild to 
 | [골 유리 · Fluted Glass Drift](../effects/fluted-glass/README.md) | [MP4](../effects/fluted-glass/clip.mp4) | [GIF](../effects/fluted-glass/preview.gif) | [HTML](../effects/fluted-glass/index.html) |
 | [잉크 번짐 · Ink Bleed](../effects/ink-bleed/README.md) | [MP4](../effects/ink-bleed/clip.mp4) | [GIF](../effects/ink-bleed/preview.gif) | [HTML](../effects/ink-bleed/index.html) |
 | [라이트 스윕 · Light Sweep](../effects/light-sweep/README.md) | [MP4](../effects/light-sweep/clip.mp4) | [GIF](../effects/light-sweep/preview.gif) | [HTML](../effects/light-sweep/index.html) |
+| [모션 블러 · Motion Blur](../effects/motion-blur/README.md) | [MP4](../effects/motion-blur/clip.mp4) | [GIF](../effects/motion-blur/preview.gif) | [HTML](../effects/motion-blur/index.html) |
 | [글자 복제 잔상 · Text Echo Trail](../effects/text-echo-trail/README.md) | [MP4](../effects/text-echo-trail/clip.mp4) | [GIF](../effects/text-echo-trail/preview.gif) | [HTML](../effects/text-echo-trail/index.html) |
 | [입자 버스트 · Particle Burst](../effects/particle-burst/README.md) | [MP4](../effects/particle-burst/clip.mp4) | [GIF](../effects/particle-burst/preview.gif) | [HTML](../effects/particle-burst/index.html) |
 | [입자 이미지 공개 · Particle image reveal](../effects/particle-image-reveal/README.md) | [MP4](../effects/particle-image-reveal/clip.mp4) | [GIF](../effects/particle-image-reveal/preview.gif) | [HTML](../effects/particle-image-reveal/index.html) |

@@ -1,6 +1,8 @@
 # Nº 204 시간 압축 · Time Compression
 
-> 클립 렌더 예정 / Clip rendering planned.
+![시간 압축 · Time Compression](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현**
 

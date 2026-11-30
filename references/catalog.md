@@ -1,6 +1,6 @@
 # 모션 기법 모음집
 
-효과 637개(클립 140개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
+효과 637개(클립 146개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
 
 ## 차례
 
@@ -9909,11 +9909,11 @@ Codex
 | 164 | [중력 렌즈 전환 · Gravitational Lens Transition](../effects/gravitational-lens/) | 중심 주변 화면이 휘고 빛이 고리로 모였다 새 화면으로 풀리는 전환 | 예정 |
 | 165 | [흑백 디졸브 · Grayscale Dissolve](../effects/grayscale-dissolve/) | 두 장면의 채도가 중간에 사라져 흑백으로 섞인 뒤 새 장면의 색이 돌아오는 전환 | 예정 |
 | 166 | [그리드 플립 · Grid Flip](../effects/grid-flip/) | 장면을 나눈 사각 타일이 순차로 뒤집혀 뒷면의 다음 장면을 보여주는 전환 | 있음 |
-| 167 | [하드컷 · Hard Cut](../effects/hard-cut/) | 겹침 없이 바로 다음 화면으로 바꾸는 편집 | 예정 |
+| 167 | [하드컷 · Hard Cut](../effects/hard-cut/) | 겹침 없이 바로 다음 화면으로 바꾸는 편집 | 있음 |
 | 168 | [이전 장면 유지 전환 · Held Scene Overlap](../effects/held-scene-overlap/) | 다음 장면이 시작되는 동안 이전 장면의 움직임을 잠시 유지하고 지연 구간 끝에서 새 장면을 공개한다 | 예정 |
 | 169 | [HSV 디졸브 · HSV Dissolve](../effects/hsv-dissolve/) | 장면을 섞는 동안 색상이 색상환을 따라 변하고 채도와 밝기가 함께 바뀌는 전환 | 예정 |
-| 170 | [인서트 컷 · Insert Shot](../effects/insert-shot/) | 전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다 | 예정 |
-| 171 | [점프 컷 · Jump Cut](../effects/jump-cut/) | 같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다 | 예정 |
+| 170 | [인서트 컷 · Insert Shot](../effects/insert-shot/) | 전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다 | 있음 |
+| 171 | [점프 컷 · Jump Cut](../effects/jump-cut/) | 같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다 | 있음 |
 | 172 | [칼레이도스코프 전환 · Kaleidoscope Transition](../effects/kaleidoscope-transition/) | 영상이 대칭 조각으로 접히고 회전하며 다음 장면으로 섞인 뒤 원래 화면으로 돌아오는 전환 | 예정 |
 | 173 | [렌즈 플레어 전환 · Lens Flare Transition](../effects/lens-flare-transition/) | 강한 광점과 광학 링이 화면을 가로질러 컷을 덮은 뒤 사라진다 | 예정 |
 | 174 | [라이트 리크 전환 · Light Leak Transition](../effects/light-leak-transition/) | 넓고 불규칙한 유색 빛 얼룩이 화면에 번져 컷을 가리고 사라지는 전환 | 예정 |
@@ -9946,7 +9946,7 @@ Codex
 | 201 | [분할 패널 전환 · Split Panel Handoff](../effects/split-panel-handoff/) | 제목이 위아래로 갈라져 나가고 생긴 빈 공간에서 패널이 커져 화면을 차지하는 전환 | 예정 |
 | 202 | [노이즈 띠 와이프 · Static Band Wipe](../effects/static-band-wipe/) | 가로 잡음 띠가 위아래로 지나가며 띠 뒤쪽이 다음 장면으로 바뀐다 | 예정 |
 | 203 | [스월 전환 · Swirl Transition](../effects/swirl-transition/) | 화면이 한 지점을 중심으로 소용돌이처럼 비틀려 들어가고 다음 장면에서 풀리는 전환 | 예정 |
-| 204 | [시간 압축 · Time Compression](../effects/time-compression/) | 긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현 | 예정 |
+| 204 | [시간 압축 · Time Compression](../effects/time-compression/) | 긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현 | 있음 |
 | 205 | [색조 번 디졸브 · Tinted Burn Dissolve](../effects/tinted-burn-dissolve/) | 이전 장면의 색이 뜨거운 색조로 바뀌면서 다음 장면으로 섞이는 전환 | 예정 |
 | 206 | [이동 교차 페이드 · Translate Fade](../effects/translate-fade/) | 이전 대상이 다음 위치로 이동하며 옅어지고 같은 이동 영역에서 새 대상이 선명해진다 | 예정 |
 | 207 | [TV 노이즈 전환 · TV Static Transition](../effects/tv-static-transition/) | 무채색 잡음이 화면을 잠깐 덮거나 장면과 섞인 뒤 다음 장면이 나타난다 | 예정 |
@@ -13815,6 +13815,8 @@ Codex
 
 ### Nº 167 하드컷 · Hard Cut
 
+[클립](../effects/hard-cut/preview.gif) · [README](../effects/hard-cut/)
+
 **겹침 없이 바로 다음 화면으로 바꾸는 편집**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -14050,6 +14052,8 @@ Codex
 
 ### Nº 170 인서트 컷 · Insert Shot
 
+[클립](../effects/insert-shot/preview.gif) · [README](../effects/insert-shot/)
+
 **전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -14130,6 +14134,8 @@ Codex
 
 
 ### Nº 171 점프 컷 · Jump Cut
+
+[클립](../effects/jump-cut/preview.gif) · [README](../effects/jump-cut/)
 
 **같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다**
 
@@ -16794,6 +16800,8 @@ Codex
 
 ### Nº 204 시간 압축 · Time Compression
 
+[클립](../effects/time-compression/preview.gif) · [README](../effects/time-compression/)
+
 **긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -17947,7 +17955,7 @@ Codex
 | 234 | [무한 줌 스루 · Infinite Zoom](../effects/infinite-zoom/) | 작은 주홍 점 속의 다음 도판으로 세 번 연속 파고들며 2744배 확대한다 | 있음 |
 | 235 | [렌즈 왜곡 줌 · Lens Distortion Zoom](../effects/lens-distortion-zoom/) | 화면 중심이 확대되는 동안 주변 직선이 휘어졌다가 원래 모양으로 돌아온다. | 예정 |
 | 236 | [3D 원근 틸트 리빌 · Perspective Tilt Reveal](../effects/perspective-tilt/) | 편집 지면을 55도로 눕혀 전체 격자를 드러내고 한 도판으로 돌아오는 카메라 이동 | 있음 |
-| 237 | [화면 흔들림 · Screen Shake](../effects/screen-shake/) | 화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다 | 예정 |
+| 237 | [화면 흔들림 · Screen Shake](../effects/screen-shake/) | 화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다 | 있음 |
 | 238 | [스크롤 스크럽 시네마 · Scroll-scrub Cinema Scene](../effects/scroll-scrub-cinema/) | 고정된 장면 하나에서 스크롤 진행률 p 하나가 제목 마스크, 도해 조립, 배경 숫자 패럴랙스를 함께 움직인다. | 있음 |
 | 239 | [소실점 이동 · Vanishing Point Shift](../effects/vanishing-point-shift/) | 입체 요소의 소실점이 움직여 화면 중심이나 크기를 크게 바꾸지 않고도 바라보는 위치가 달라진다. | 예정 |
 
@@ -19525,6 +19533,8 @@ Codex
 
 
 ### Nº 237 화면 흔들림 · Screen Shake
+
+[클립](../effects/screen-shake/preview.gif) · [README](../effects/screen-shake/)
 
 **화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다**
 
@@ -36359,7 +36369,7 @@ Codex
 | 474 | [렌즈 플레어 · Lens Flare](../effects/lens-flare/) | 밝은 점에서 가로로 긴 청보라 빛줄기가 뻗고 작은 반사 원이 뒤따르는 렌즈 플레어 | 예정 |
 | 475 | [라이트 스윕 · Light Sweep](../effects/light-sweep/) | 기울어진 빛 띠가 큰 숫자와 제목 글자 안쪽만 한 번 훑고 지나가 인쇄된 금속 광택처럼 보이게 한다. | 있음 |
 | 476 | [라인 보일 · Line Boil](../effects/line-boil/) | 손그림 선이 낮은 프레임 레이트로 미세하게 떨려 살아 있는 듯 보이는 효과 | 예정 |
-| 477 | [모션 블러 · Motion Blur](../effects/motion-blur/) | 빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과 | 예정 |
+| 477 | [모션 블러 · Motion Blur](../effects/motion-blur/) | 빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과 | 있음 |
 | 478 | [이동 광원 · Moving Light](../effects/moving-light/) | 광원 위치가 이동하며 물체의 밝은 면과 그림자 방향이 함께 바뀌는 효과 | 예정 |
 | 479 | [네거티브 스페이스 반전 · Negative Space Inversion](../effects/negative-space-invert/) | 실루엣은 유지되고 밝은 면과 어두운 여백의 역할이 뒤바뀌는 전환 | 예정 |
 | 480 | [입자 붓질 · Particle Painting Advection](../effects/particle-painting/) | 이미지 색을 가진 짧은 붓 자국들이 흐름장을 따라 이동하며 그림을 회화처럼 흐트러뜨림 | 예정 |
@@ -39303,6 +39313,8 @@ Codex
 
 
 ### Nº 477 모션 블러 · Motion Blur
+
+[클립](../effects/motion-blur/preview.gif) · [README](../effects/motion-blur/)
 
 **빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과**
 

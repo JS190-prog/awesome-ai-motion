@@ -1,6 +1,8 @@
 # Nº 167 하드컷 · Hard Cut
 
-> 클립 렌더 예정 / Clip rendering planned.
+![하드컷 · Hard Cut](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **겹침 없이 바로 다음 화면으로 바꾸는 편집**
 

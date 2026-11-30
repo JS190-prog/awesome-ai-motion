@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모션 블러 · Motion Blur</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="477" data-cat="질감·스타일 · TEXTURE &amp; STYLE" data-ko="모션 블러" data-en="Motion Blur" data-meta="이동 중 가로 블러 · 정지하면 선명" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">움직이는 셔터의 잔상</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="100" y1="222" x2="820" y2="222"/><defs><filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur id="kernel" stdDeviation="0 0"/></filter></defs><g id="shuttle" filter="url(#blur)"><path class="verm" d="M180 140H286L316 171L286 202H180Z"/><circle class="paper" cx="207" cy="171" r="9"/></g></svg>
+    <div class="note lab">이동 중 가로 블러 · 정지하면 선명</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+tl.to('#shuttle',{x:420,duration:1.3,ease:'power2.inOut'},.35).to('#kernel',{attr:{stdDeviation:'23 0'},duration:.65,ease:'power2.in'},.35).to('#kernel',{attr:{stdDeviation:'0 0'},duration:.65,ease:'power2.out'},1);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>
