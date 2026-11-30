@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { loadPlaywright, openScene, startServer, targets } from './render.mjs';
+import { launchChromium, loadPlaywright, openScene, startServer, targets } from './render.mjs';
 
 async function capture(browser, target, url, reverse) {
   const { page, dur, errors } = await openScene(browser, target, url);
@@ -30,7 +30,7 @@ async function main() {
   let browser;
   let failures = 0;
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await launchChromium(chromium);
     for (const [id, target] of list.entries()) {
       try {
         const source = `${url}/inputs/${id}/index.html`;

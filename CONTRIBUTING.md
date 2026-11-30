@@ -19,6 +19,7 @@ Thanks for helping the field guide grow. Three kinds of contribution are most us
 - Animate transforms, opacity, clip-path, filter, stroke offsets. Not width, height, top or left.
 - One vermilion focus per frame. No boxes, cards or drop shadows. Enter, hold (at least 0.5 s of finished state), exit.
 - The effect's name must be obvious in the clip. If a viewer cannot tell overlap from stagger, it is not done.
+- For a portrait scene, set `data-size="720x1280"` and design within the portrait stage. The renderer reads that size automatically. See `recipes/shorts-hook/index.html`.
 
 ### Meta file
 
@@ -57,6 +58,7 @@ Cite where the idea comes from in `sources` with a URL and license. Do not copy 
 - transform·opacity·clip-path·filter·stroke offset만 움직인다. width·height·top·left 금지.
 - 한 프레임 한 주홍 초점. 상자·카드·그림자 금지. 진입 · 홀드(완성 상태 0.5초 이상) · 퇴장.
 - 클립에서 효과 이름이 분명히 보여야 한다. 오버랩과 스태거가 구분되지 않으면 미완성.
+- 세로 장면은 `data-size="720x1280"`을 지정하고 세로 무대에 맞춰 배치한다. 렌더러는 이 크기를 자동으로 읽는다. `recipes/shorts-hook/index.html` 참고.
 
 ### 메타 파일
 

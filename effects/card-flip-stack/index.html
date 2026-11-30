@@ -20,7 +20,7 @@ for(let i=0;i<4;i++){
   tl.to('#card'+i,{rotationX:-115,y:-145,z:90,duration:.65,ease:'power2.inOut'},start);
   tl.to('#card'+i,{rotationX:-22,y:-115-i*16,z:-420-i*55,duration:.75,ease:'power2.out'},start+.65);
 }
-tl.fromTo('#card4',{rotationX:-42},{rotationX:0,y:0,z:0,duration:1.1,ease:'power3.out'},1.1);
+tl.to('#card4',{rotationX:0,y:0,z:0,duration:1.1,ease:'power3.out'},1.1);
 tl.to('.stack',{x:0,rotationY:-5,duration:1.4,ease:'sine.inOut'},.3);
 tl.to('.stack',{rotationY:0,duration:.65,ease:'sine.inOut'},2.4);
 tl.to('.note',{opacity:1,duration:.2},3.1);

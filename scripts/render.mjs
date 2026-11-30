@@ -45,6 +45,11 @@ export async function loadPlaywright() {
   return createRequire(path.join(gRoot, 'noop.js'))('playwright');
 }
 
+export function launchChromium(chromium) {
+  // Repaint entire tiles without GPU layer reuse across seeks.
+  return chromium.launch({ headless: true, args: ['--disable-partial-raster', '--disable-gpu-compositing'] });
+}
+
 function within(base, file) {
   const rel = path.relative(base, file);
   return rel === '' || (!rel.startsWith(`..${path.sep}`) && rel !== '..' && !path.isAbsolute(rel));
@@ -238,7 +243,7 @@ async function main() {
   let browser;
   let i = 0, fail = 0;
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await launchChromium(chromium);
     async function worker() {
       while (i < list.length) {
         const id = i++;
