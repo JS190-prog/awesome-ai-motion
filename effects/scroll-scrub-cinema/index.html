@@ -82,7 +82,7 @@ const T1 = 0.30, T2 = 0.75;
 function draw(p) {
   // 월드: 홀드 동안 5% 밀고 들어갔다가 퇴장에서 풀린다
   const s = 1 + 0.05 * io2(seg(p, T1, T2)) - 0.05 * io2(seg(p, T2, 1));
-  $('world').style.transform = `scale(${s})`;
+  $('world').style.transform = `translateZ(0) scale(${s})`;
   // 배경 숫자: 스크롤 전 구간 0.35배속 패럴랙스
   $('bg').style.transform = `translate(${-70 * p}px, ${130 - 170 * p}px)`;
   // 제목: 입장에서 마스크로 올라오고, 퇴장에서 위로 빠진다

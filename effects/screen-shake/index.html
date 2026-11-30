@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>화면 흔들림 · Screen Shake</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="237" data-cat="가상 카메라 · CAMERA" data-ko="화면 흔들림" data-en="Screen Shake" data-meta="충격점에서 화면 전체가 짧게 감쇠 진동" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">충격이 전해지는 순간</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><g id="view"><path class="outline" d="M280 65H640V263H280Z M304 263H616"/><line class="rule" x1="315" y1="219" x2="605" y2="219"/><circle class="verm" cx="460" cy="174" r="30"/><path class="rule" d="M270 95V55H310 M610 55H650V95 M270 236V274H310 M610 274H650V236"/></g></svg>
+    <div class="note lab">충격점에서 화면 전체가 짧게 감쇠 진동</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+[[16,-8],[-12,5],[8,-4],[-5,2],[2,0],[0,0]].forEach(([x,y],i)=>tl.to('#view',{x,y,duration:.075,ease:'none'},.9+i*.075));
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

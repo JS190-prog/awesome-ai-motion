@@ -1,6 +1,8 @@
 # Nº 258 차트 필터 페이드 · Chart Filter Fade
 
-> 클립 렌더 예정 / Clip rendering planned.
+![차트 필터 페이드 · Chart Filter Fade](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다.**
 
@@ -31,6 +33,12 @@ Marks outside a filter fade away while marks matching the new condition appear.
 | 제외 항목 불투명도 | 0 | 0~0.15 | 0이면 읽기와 클릭에서 제외 |
 | 유지 항목 불투명도 | 1 | 0.8~1 | 축과 좌표 유지 |
 | 이징 | none | none | none은 선형 진행 |
+
+## 원리 · How it works
+
+- 축과 점 좌표는 유지하고 조건에서 빠진 점만 흐리게 한다. / Keep axes and positions fixed while fading marks excluded by the filter.
+- 포함 여부를 먼저 정하고 제외 그룹의 알파를 seek에서 보간한다. / Preclassify membership and interpolate the excluded group’s alpha by seek time.
+- 최종 알파 18%와 남은 표본 수를 조정한다. 그룹 합성 하나이며 매우 큰 점 집합은 그리기 비용이 커진다. / Tune the 18% endpoint and label the remaining count. One group blend suffices; very large point sets still cost more to draw.
 
 ## 구현 / Implementation (GSAP)
 

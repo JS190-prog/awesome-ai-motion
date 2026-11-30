@@ -1,6 +1,8 @@
 # Nº 237 화면 흔들림 · Screen Shake
 
-> 클립 렌더 예정 / Clip rendering planned.
+![화면 흔들림 · Screen Shake](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다**
 
@@ -31,6 +33,12 @@ The screen or a word trembles side to side briefly and quickly settles.
 | 진폭 | 9px | 6~12px | 1920x1080 기준 |
 | 왕복 | 4회 | 3~5회 | 진폭은 매번 0.6배 |
 | 이징 | none |  | 진폭 감쇠로 자연스러움 |
+
+## 원리 · How it works
+
+- 충격점 주변의 구도 전체를 번갈아 밀고 진폭을 줄인다. / Offset the shot in alternating directions and decay the amplitude.
+- 고정 오프셋 여섯 개를 타임라인 큐로 보간한다. / Interpolate six fixed offsets on the timeline.
+- 최대 16 SVG 단위, 박자당 75ms를 조정한다. 변환 하나지만 클리핑과 멀미를 고려한다. / Tune the 16-unit peak and 75 ms beats. One transform suffices, but check clipping and motion sensitivity.
 
 ## 구현 / Implementation (GSAP)
 

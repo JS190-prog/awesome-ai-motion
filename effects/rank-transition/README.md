@@ -1,6 +1,8 @@
 # Nº 287 순위 재배치 · Rank Transition
 
-> 클립 렌더 예정 / Clip rendering planned.
+![순위 재배치 · Rank Transition](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다.**
 
@@ -31,6 +33,12 @@ Items move to new ranked positions while retaining their identity and encoding.
 | 행 지연 | 25ms | 0~50ms | 움직임 시작만 조금 늦춘다. |
 | 행 간격 | 28px | 28~64px | 라벨 높이를 고려한다. |
 | 이징 | power2.inOut | none \| power2.out \| power2.inOut | 끝점을 넘지 않는 이징을 쓴다. |
+
+## 원리 · How it works
+
+- 팀마다 점과 이름을 한 그룹으로 묶어 순위 행 사이에서 이동한다. / Move each team marker and label together between rank rows.
+- 고정 팀 ID와 전후 행 좌표가 seek 결과를 정한다. / Fixed team IDs and start/end row positions determine every seek.
+- 행 간격은 90 SVG 단위, 전환은 1.2초다. 팀 수만큼 변환하고 교차 중 라벨 여유를 확보한다. / Rows are 90 SVG units apart and move over 1.2 s. Work scales with team count. Leave labels room to cross.
 
 ## 구현 / Implementation (GSAP)
 

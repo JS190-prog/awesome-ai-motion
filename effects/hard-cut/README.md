@@ -1,6 +1,8 @@
 # Nº 167 하드컷 · Hard Cut
 
-> 클립 렌더 예정 / Clip rendering planned.
+![하드컷 · Hard Cut](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **겹침 없이 바로 다음 화면으로 바꾸는 편집**
 
@@ -34,6 +36,12 @@ Switches straight to the next picture with no overlap.
 | 음악 정렬 | 비트 위 | 프레임 정확 | 컷은 비트에 맞춘다 |
 
 이징 / Ease: `none`
+
+## 원리 · How it works
+
+- 현장과 보고서를 하나의 의미 경계에서 즉시 바꾼다. / Cut straight from the site to the report at a semantic boundary.
+- 1.15초 전후의 두 상태 중 하나를 seek에서 선택한다. / Select one of two states on either side of the 1.15 s cue.
+- 큐와 다음 구도의 읽기 시간이 중요하다. 구도 두 개가 필요하며 컷 직전 정보의 판독을 확보한다. / Set the cue and reading time for the next shot. Prepare two shots and give the first time to read.
 
 ## 구현 / Implementation (GSAP)
 

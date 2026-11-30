@@ -1,6 +1,8 @@
 # Nº 171 점프 컷 · Jump Cut
 
-> 클립 렌더 예정 / Clip rendering planned.
+![점프 컷 · Jump Cut](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다**
 
@@ -34,6 +36,12 @@ The person or state jumps instantly within the same framing.
 | 오디오 | 연속 유지 |  | 영상만 끊는다 |
 
 이징 / Ease: `none (steps)`
+
+## 원리 · How it works
+
+- 같은 시점과 눈금 위에서 주행체의 중간 위치를 생략한다. / Skip the traveler’s intermediate position against a fixed viewpoint and scale.
+- 0.94초에서 수평 이동값을 즉시 바꾸고 이어지는 구간의 시작점으로 쓴다. / At 0.94 s jump to a fixed offset, which becomes the next segment’s starting position.
+- 도약 거리와 방향 연속성이 중요하다. 변환 한 개이며 필수 과정의 생략에는 설명을 붙인다. / Tune jump distance and preserve direction. One transform suffices. Label omissions when the skipped action is important.
 
 ## 구현 / Implementation (GSAP)
 

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>슬라이드 · Slide</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="054" data-cat="등장·퇴장 · ENTRANCE &amp; EXIT" data-ko="슬라이드" data-en="Slide" data-meta="수평 이동 410px · 밝기와 크기 유지" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">수면에 드는 부표</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="75" y1="240" x2="845" y2="240"/><line class="rule" x1="605" y1="110" x2="605" y2="268"/><text x="605" y="303">정박점</text><g id="buoy"><path class="verm" d="M166 219H224L212 240H178Z"/><path class="outline" d="M195 130V218 M196 136H235L196 162"/><circle class="ink" cx="195" cy="126" r="6"/></g></svg>
+    <div class="note lab">수평 이동 410px · 밝기와 크기 유지</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+tl.to('#buoy',{x:410,duration:1.35,ease:'power2.out'},.25);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

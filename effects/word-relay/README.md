@@ -1,6 +1,8 @@
 # Nº 117 단어 릴레이 · Word Relay
 
-> 클립 렌더 예정 / Clip rendering planned.
+![단어 릴레이 · Word Relay](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이**
 
@@ -31,6 +33,12 @@ One big word enters from the right, pauses at center, exits left, and the next w
 | 마지막 단어 | 유지 | 유지 또는 퇴장 | 결론 단어는 남긴다 |
 
 이징 / Ease: `power3.out (진입) / power2.in (퇴장)`
+
+## 원리 · How it works
+
+- 단어가 오른쪽에서 들어와 중앙에 머문 뒤 왼쪽으로 나가며 다음 단어에 자리를 넘긴다. / Bring each word in from the right, hold it in the middle and move it left to make way for the next.
+- 단어 순서와 시작 간격이 고정되어 seek마다 같은 단어가 열린다. / Fixed word order and cue spacing select the same words on each seek.
+- 간격 0.73초와 이동 310px을 조정한다. 단어당 transform과 opacity를 쓰며 긴 단어는 교대 시 겹침을 점검한다. / Tune the 0.73 s spacing and 310 px travel. Each word uses transform and opacity. Check overlap for long words.
 
 ## 구현 / Implementation (GSAP)
 

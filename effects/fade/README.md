@@ -1,6 +1,8 @@
 # Nº 039 페이드 · Fade
 
-> 클립 렌더 예정 / Clip rendering planned.
+![페이드 · Fade](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다.**
 
@@ -32,6 +34,12 @@ An element appears or disappears through opacity alone.
 | 끝 불투명도 | 1 | 0.8~1 | 읽을 수 있는 최종 상태 |
 
 이징 / Ease: `cubic-bezier(0.22, 1, 0.36, 1)`
+
+## 원리 · How it works
+
+- 별의 위치와 윤곽은 고정하고 한 그룹의 알파만 바꾼다. / Keep the star geometry fixed and change only group alpha.
+- 투명도를 0으로 초기화하고 seek에서 선형 보간한다. / Initialize alpha at zero and interpolate it linearly on seek.
+- 1.35초와 시작 알파를 조정한다. 알파 합성 범위는 별 하나이며 낮은 투명도에서는 배경 대비를 확인한다. / Tune the 1.35 s interval and starting alpha. Blending covers one star. Check contrast at low alpha.
 
 ## 구현 / Implementation (GSAP)
 

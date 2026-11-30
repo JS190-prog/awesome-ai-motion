@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스케일 · Scale</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="023" data-cat="기본기 · PRINCIPLES" data-ko="스케일" data-en="Scale" data-meta="크기 0.35 → 1.00 · 중심점 고정" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">지도에서 항구 찾기</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="160" y1="175" x2="760" y2="175"/><line class="rule" x1="460" y1="35" x2="460" y2="285"/><g id="mark"><path class="outline" d="M460 66 A110 110 0 1 1 459.9 66"/><circle class="verm" cx="460" cy="175" r="58"/><circle class="paper" cx="460" cy="175" r="12"/></g></svg>
+    <div class="note lab">크기 0.35 → 1.00 · 중심점 고정</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+gsap.set('#mark', { svgOrigin:'460 175', scale:.35 });
+tl.to('#mark', {scale:1,duration:1.25,ease:'power2.out'}, .3);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

@@ -1,6 +1,8 @@
 # Nº 304 개별 단위와 집계 면 전환 · Unit-to-aggregate Transition
 
-> 클립 렌더 예정 / Clip rendering planned.
+![개별 단위와 집계 면 전환 · Unit-to-aggregate Transition](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다.**
 
@@ -31,6 +33,12 @@ Individual units gather into bins and form the outline of an aggregate bar or ar
 | 점 이동 | 900ms | 600~1200ms | 단위 면적 고정 |
 | 집계 면 공개 | 400ms | 250~600ms | 점 이동 뒤 시작 |
 | 이징 | power2.inOut | power2.inOut | none은 선형 진행 |
+
+## 원리 · How it works
+
+- 같은 크기 칸 여덟 개를 간격 없이 붙여 막대 면적으로 집계한다. / Join eight equal-area cells edge to edge to form an aggregate bar.
+- 모든 칸에 최종 위치를 미리 할당하고 타임라인에서 좌표를 보간한다. / Assign terminal coordinates ahead of time and interpolate them on the timeline.
+- 단위 면적과 도착 간격이 핵심이다. 칸마다 한 번 변환하며 축척이 바뀌면 단위를 다시 표시한다. / Preserve unit area and terminal pitch. Work scales with cell count. Relabel units whenever the scale changes.
 
 ## 구현 / Implementation (GSAP)
 

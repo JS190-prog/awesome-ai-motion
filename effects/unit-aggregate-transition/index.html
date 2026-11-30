@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개별 단위와 집계 면 전환 · Unit-to-aggregate Transition</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="304" data-cat="데이터 · DATA" data-ko="개별 단위와 집계 면 전환" data-en="Unit-to-aggregate Transition" data-meta="한 칸 = 1건 · 막대 면적으로 집계" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">개별 관측 8개에서 막대 하나로</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="180" y1="229" x2="740" y2="229"/><rect class="unit verm" x="194" y="79" width="48" height="48"/><rect class="unit verm" x="263" y="113" width="48" height="48"/><rect class="unit verm" x="332" y="79" width="48" height="48"/><rect class="unit verm" x="401" y="113" width="48" height="48"/><rect class="unit verm" x="470" y="79" width="48" height="48"/><rect class="unit ink" x="539" y="113" width="48" height="48"/><rect class="unit ink" x="608" y="79" width="48" height="48"/><rect class="unit ink" x="677" y="113" width="48" height="48"/><g id="aggregate"><text x="460" y="268">8건</text></g></svg>
+    <div class="note lab">한 칸 = 1건 · 막대 면적으로 집계</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+document.querySelectorAll('.unit').forEach((unit,i)=>tl.to(unit,{x:-i*21,y:i%2?68:102,duration:1.15,ease:'power2.inOut'},.35)); tl.fromTo('#aggregate',{opacity:0},{opacity:1,duration:.3},1.52);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

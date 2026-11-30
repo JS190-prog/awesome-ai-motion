@@ -1,6 +1,8 @@
 # Nº 246 집계 분할과 합치기 · Aggregate Split and Merge
 
-> 클립 렌더 예정 / Clip rendering planned.
+![집계 분할과 합치기 · Aggregate Split and Merge](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다.**
 
@@ -31,6 +33,12 @@ An aggregate mark splits into detailed marks, or detailed marks merge into one a
 | 면적 합계 | 100% | 100% | 자식 면적 합계는 부모와 같다 |
 | 자식 간격 | 8px | 4~16px | 부모 ID로 대응 |
 | 이징 | power2.inOut | power2.inOut | none은 선형 진행 |
+
+## 원리 · How it works
+
+- 관측소 두 곳의 점을 합계 행으로 옮기면서 개별 표본을 유지한다. / Move both sites into a total row while preserving each observation.
+- 각 점에 고정 출발점과 도착 칸을 지정해 seek 순서와 무관하게 이동한다. / Assign each point a fixed origin and destination so movement is independent of seek order.
+- 그룹 수·도착 간격·합계 보임 시점을 조정한다. 표본만큼 변환되므로 큰 표본은 그룹화한다. / Tune group count, spacing and the total label cue. Transform cost scales with sample count, so group large samples.
 
 ## 구현 / Implementation (GSAP)
 

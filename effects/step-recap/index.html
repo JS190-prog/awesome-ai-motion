@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단계 요약 재구성 · Step Recap Reconstruction</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="400" data-cat="원리 도해 · EXPLAINER" data-ko="단계 요약 재구성" data-en="Step Recap Reconstruction" data-meta="화면의 세 단계가 한 줄 순서도로 모인다" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">물 시료 채취 다시 보기</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="180" y1="227" x2="740" y2="227"/><g id="capture"><circle class="ink" cx="280" cy="100" r="16"/><text x="280" y="139">1 / 채취</text></g><g id="measure"><circle class="ink" cx="460" cy="124" r="16"/><text x="460" y="163">2 / 측정</text></g><g id="log"><circle class="verm" cx="640" cy="85" r="16"/><text x="640" y="124">3 / 기록</text></g></svg>
+    <div class="note lab">화면의 세 단계가 한 줄 순서도로 모인다</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+tl.to('#capture',{y:127,duration:.65},.55).to('#measure',{y:103,duration:.65},.72).to('#log',{y:142,duration:.65},.89);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

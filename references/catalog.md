@@ -1,6 +1,6 @@
 # 모션 기법 모음집
 
-효과 637개(클립 128개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
+효과 637개(클립 152개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
 
 ## 차례
 
@@ -38,18 +38,18 @@
 | 010 | [타이밍과 간격 · Timing & Spacing](../effects/timing-spacing/) | 같은 이동 시간 안에서 프레임 사이 위치 간격으로 속도 변화를 드러내는 움직임 | 예정 |
 | 011 | [모션 블렌드 · Motion Blending](../effects/motion-blend/) | 두 동작을 가중치로 섞어 한 동작에서 다음 동작으로 끊김 없이 넘어가는 전환 | 예정 |
 | 012 | [스미어 프레임 · Smear Frame](../effects/smear-frame/) | 빠른 이동 중 대상이 이동 방향으로 길게 늘어나거나 여러 윤곽으로 퍼졌다 돌아오는 표현 | 예정 |
-| 013 | [순차 동작 · Action Sequence](../effects/action-sequence/) | 한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결 | 예정 |
+| 013 | [순차 동작 · Action Sequence](../effects/action-sequence/) | 한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결 | 있음 |
 | 014 | [가산 모션 · Additive Motion](../effects/additive-motion/) | 큰 경로를 따라 움직이는 대상에 작은 흔들림이나 회전이 동시에 더해진다 | 예정 |
 | 015 | [비트 싱크 · Beat Synchronization](../effects/beat-sync/) | 요소의 도착, 크기 변화, 화면 컷이 음악의 특정 박자에 정확히 맞아떨어진다 | 예정 |
 | 016 | [바운스 착지 · Bounce Landing](../effects/bounce-landing/) | 물체가 아래로 가속해 떨어진 뒤 점점 낮게 튀며 멈춘다 | 예정 |
 | 017 | [동시 동작 · Concurrent Motion](../effects/concurrent-motion/) | 여러 대상이나 속성이 같은 시간대에 함께 움직이는 합성 | 예정 |
 | 018 | [연속 이동 · Continuous Motion](../effects/continuous-motion/) | 여러 정거장이나 장면을 지나면서 요소가 중간에 멈추지 않고 같은 흐름을 이어 간다 | 예정 |
-| 019 | [그룹 이동 · Group Motion](../effects/group-motion/) | 같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현 | 예정 |
+| 019 | [그룹 이동 · Group Motion](../effects/group-motion/) | 같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현 | 있음 |
 | 020 | [관성 이동 · Inertial Glide](../effects/inertial-glide/) | 놓인 물체가 이동 방향을 유지하다가 서서히 감속하며 멈춘다 | 예정 |
 | 021 | [진행 중 목표 변경 · Motion Retargeting](../effects/retarget-motion/) | 이동 도중 목표가 바뀌어도 현재 위치에서 새 방향으로 자연스럽게 가감속한다 | 예정 |
 | 022 | [회전 · Rotation](../effects/rotate/) | 중심점 둘레로 방향을 바꾸는 기본 회전 | 예정 |
-| 023 | [스케일 · Scale](../effects/scale/) | 기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | 예정 |
-| 024 | [상태 보간 · State Tween](../effects/state-tween/) | 위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간 | 예정 |
+| 023 | [스케일 · Scale](../effects/scale/) | 기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | 있음 |
+| 024 | [상태 보간 · State Tween](../effects/state-tween/) | 위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간 | 있음 |
 | 025 | [계단식 모션 · Stepped Motion](../effects/stepped-motion/) | 값이나 자세가 중간 보간 없이 한 단계씩 순간적으로 바뀐다 | 예정 |
 | 026 | [동작 중첩 · Temporal Overlap](../effects/temporal-overlap/) | 첫 요소가 멈추기 전에 다음 요소의 움직임이 시작되어 동작이 물결처럼 이어지는 순서 | 예정 |
 
@@ -1084,6 +1084,8 @@ Codex
 
 ### Nº 013 순차 동작 · Action Sequence
 
+[클립](../effects/action-sequence/preview.gif) · [README](../effects/action-sequence/)
+
 **한 동작이 끝난 뒤 다음 동작이 시작해 단계를 차례로 보여 주는 연결**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -1562,6 +1564,8 @@ Codex
 
 ### Nº 019 그룹 이동 · Group Motion
 
+[클립](../effects/group-motion/preview.gif) · [README](../effects/group-motion/)
+
 **같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -1877,6 +1881,8 @@ Codex
 
 ### Nº 023 스케일 · Scale
 
+[클립](../effects/scale/preview.gif) · [README](../effects/scale/)
+
 **기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -1953,6 +1959,8 @@ Codex
 
 
 ### Nº 024 상태 보간 · State Tween
+
+[클립](../effects/state-tween/preview.gif) · [README](../effects/state-tween/)
 
 **위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간**
 
@@ -2208,7 +2216,7 @@ Codex
 | 036 | [디픽셀 리빌 · Depixelate Reveal](../effects/depixelate-reveal/) | 큰 색 블록으로 가려진 이미지가 작은 블록으로 풀리며 선명해진다. | 예정 |
 | 037 | [타원 궤도 등장 · Elliptic Entrance](../effects/elliptic-entrance/) | 요소가 3D로 기울고 찌그러진 상태에서 타원 곡선을 따라 정면으로 들어온다. | 예정 |
 | 038 | [페이드 슬라이드 · Fade Slide](../effects/fade-slide/) | 요소가 가장자리나 조금 낮은 위치에서 이동하며 선명하게 나타난다. | 있음 |
-| 039 | [페이드 · Fade](../effects/fade/) | 요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다. | 예정 |
+| 039 | [페이드 · Fade](../effects/fade/) | 요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다. | 있음 |
 | 040 | [플리커 리빌 · Flicker Reveal](../effects/flicker-reveal/) | 요소가 불규칙하게 켜졌다 꺼졌다 하다가 완전히 나타나거나 사라진다. | 예정 |
 | 041 | [플립 등장 · Flip Reveal](../effects/flip-reveal/) | 얇은 옆면으로 보이던 요소가 3D 축을 돌아 정면으로 나타난다. | 있음 |
 | 042 | [풀리시 리빌 · Foolish Reveal](../effects/foolish-reveal/) | 요소가 크기를 바꾸며 여러 모서리를 축으로 차례로 회전해 정착한다. | 예정 |
@@ -2223,7 +2231,7 @@ Codex
 | 051 | [롤 등장 · Roll Reveal](../effects/roll-reveal/) | 요소가 옆으로 이동하면서 평면 회전해 굴러 들어오거나 나간다. | 예정 |
 | 052 | [회전 등장 · Rotate Reveal](../effects/rotate-reveal/) | 요소가 평면에서 회전하며 나타나거나 회전하며 사라진다. | 예정 |
 | 053 | [스케일 팝 · Scale Pop](../effects/scale-pop/) | 요소가 작은 크기에서 제 크기로 커져 멈춘다. 반대로 축소되어 사라질 수 있다. | 있음 |
-| 054 | [슬라이드 · Slide](../effects/slide/) | 요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다. | 예정 |
+| 054 | [슬라이드 · Slide](../effects/slide/) | 요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다. | 있음 |
 | 055 | [스왑 등장 · Swap Entrance](../effects/swap-entrance/) | 큰 크기로 화면 밖에 있던 요소가 넓게 돌아 작아지며 제자리에 들어온다. | 예정 |
 | 056 | [스월 리빌 · Swirl Reveal](../effects/swirl-reveal/) | 요소가 여러 바퀴 회전하며 축소 또는 확대되어 나타난다. | 예정 |
 | 057 | [틸트 등장 · Tilt Entrance](../effects/tilt-entrance/) | 요소가 비스듬한 평면에서 들어오며 기울기와 비틀림을 풀어 정렬된다. | 예정 |
@@ -3187,6 +3195,8 @@ Codex
 
 
 ### Nº 039 페이드 · Fade
+
+[클립](../effects/fade/preview.gif) · [README](../effects/fade/)
 
 **요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다.**
 
@@ -4389,6 +4399,8 @@ Codex
 
 ### Nº 054 슬라이드 · Slide
 
+[클립](../effects/slide/preview.gif) · [README](../effects/slide/)
+
 **요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다.**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -5275,7 +5287,7 @@ Codex
 | 074 | [점멸 · Blink](../effects/blink/) | 요소의 밝기나 투명도가 켜지고 꺼지며 반복된다 | 예정 |
 | 075 | [통통 튀기 · Bounce Attention](../effects/bounce-attention/) | 요소가 제자리에서 위아래로 튀다가 원래 위치로 돌아온다 | 예정 |
 | 076 | [둘레선 강조 · Circumscribe](../effects/circumscribe/) | 대상 바깥에 원이나 사각 테두리가 그려졌다가 지워지는 임시 강조 | 있음 |
-| 077 | [색 전환 · Color Transition](../effects/color-transition/) | 대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환 | 예정 |
+| 077 | [색 전환 · Color Transition](../effects/color-transition/) | 대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환 | 있음 |
 | 078 | [초점 원판 축소 · Focus Contraction](../effects/focus-contraction/) | 넓고 반투명한 원판이 목표 위치로 줄어들며 사라져 정확한 지점을 알려 주는 신호 | 예정 |
 | 079 | [강조점 순회 · Focus Handoff](../effects/focus-handoff/) | 이미 배치된 여러 항목 중 하나씩 색이나 빛이 켜졌다가 다음 항목으로 옮겨 간다 | 있음 |
 | 080 | [윤곽 펄스 · Outline Pulse](../effects/outline-pulse/) | 이미지나 물체의 경계선이 나타나고 두께와 밝기가 잠깐 커졌다 줄어드는 맥동 | 예정 |
@@ -6245,6 +6257,8 @@ Codex
 
 ### Nº 077 색 전환 · Color Transition
 
+[클립](../effects/color-transition/preview.gif) · [README](../effects/color-transition/)
+
 **대상의 색이 기존 색에서 다음 색으로 부드럽게 바뀌는 전환**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -7085,7 +7099,7 @@ Codex
 | 114 | [자간 공개 · Tracking Reveal](../effects/tracking-reveal/) | 넓게 벌어져 있던 글자 사이 간격이 줄어들며 제목이 한 덩어리로 정돈되는 효과 | 예정 |
 | 115 | [가변 글꼴 축 변형 · Variable Font Axis Morph](../effects/variable-font-axis-morph/) | 한 단어의 굵기와 너비가 연속으로 변하며 강도와 성격을 바꾸는 가변 폰트 변형 | 예정 |
 | 116 | [가변 글꼴 두께 파동 · Variable Font Weight Wave](../effects/variable-font-weight-wave/) | 굵기와 기울기의 봉우리가 글자를 차례로 지나가는 가변 폰트 파동 | 예정 |
-| 117 | [단어 릴레이 · Word Relay](../effects/word-relay/) | 큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이 | 예정 |
+| 117 | [단어 릴레이 · Word Relay](../effects/word-relay/) | 큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이 | 있음 |
 | 118 | [단어 떠오르기 · Word Rise Fade](../effects/word-rise-fade/) | 단어가 흐림을 벗으며 조금씩 위로 올라와 제자리에 자리 잡는 순차 공개 | 예정 |
 | 119 | [고정 슬롯 단어 순환 · Word Slot Cycle](../effects/word-slot-cycle/) | 문장의 고정 부분은 그대로 두고 한 단어 자리만 다른 단어로 순환해 바뀌는 효과 | 예정 |
 
@@ -9592,6 +9606,8 @@ Codex
 
 ### Nº 117 단어 릴레이 · Word Relay
 
+[클립](../effects/word-relay/preview.gif) · [README](../effects/word-relay/)
+
 **큰 단어 하나가 오른쪽에서 들어와 중앙에서 멈췄다가 왼쪽으로 나가고 다음 단어가 이어받는 릴레이**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -9880,7 +9896,7 @@ Codex
 | 151 | [타일 월 와이프 · Clone Wall Wipe](../effects/clone-wall-wipe/) | 같은 단어의 타일 벽이 화면을 채우고 반전된 뒤 걷히는 전환 | 예정 |
 | 152 | [색차 디졸브 · Color Distance Dissolve](../effects/color-distance-dissolve/) | 두 장면의 색 차이가 큰 부분과 작은 부분이 서로 다른 속도로 교체되는 전환 | 예정 |
 | 153 | [교차 편집 · Cross Cutting](../effects/cross-cutting/) | 두 장소나 두 행동의 장면을 번갈아 보여준다 | 예정 |
-| 154 | [컷어웨이 · Cutaway](../effects/cutaway/) | 주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다 | 예정 |
+| 154 | [컷어웨이 · Cutaway](../effects/cutaway/) | 주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다 | 있음 |
 | 155 | [데이터모시 전환 · Datamosh Transition](../effects/datamosh-transition/) | 가로 띠와 세로 틈이 찢기고 이전 영상 잔해가 늘어 붙으며 다음 화면으로 바뀐다 | 예정 |
 | 156 | [윤곽 추출 스타일 전환 · Edge Trace Stylization](../effects/edge-trace-transition/) | 사진의 면이 사라지고 경계선만 남은 선화로 바뀌는 윤곽 추출 전환 | 예정 |
 | 157 | [퇴장 후 등장 · Exit Before Enter](../effects/exit-before-enter/) | 이전 요소가 완전히 사라진 다음에야 새 요소가 나타나는 순차 교체 | 예정 |
@@ -9893,11 +9909,11 @@ Codex
 | 164 | [중력 렌즈 전환 · Gravitational Lens Transition](../effects/gravitational-lens/) | 중심 주변 화면이 휘고 빛이 고리로 모였다 새 화면으로 풀리는 전환 | 예정 |
 | 165 | [흑백 디졸브 · Grayscale Dissolve](../effects/grayscale-dissolve/) | 두 장면의 채도가 중간에 사라져 흑백으로 섞인 뒤 새 장면의 색이 돌아오는 전환 | 예정 |
 | 166 | [그리드 플립 · Grid Flip](../effects/grid-flip/) | 장면을 나눈 사각 타일이 순차로 뒤집혀 뒷면의 다음 장면을 보여주는 전환 | 있음 |
-| 167 | [하드컷 · Hard Cut](../effects/hard-cut/) | 겹침 없이 바로 다음 화면으로 바꾸는 편집 | 예정 |
+| 167 | [하드컷 · Hard Cut](../effects/hard-cut/) | 겹침 없이 바로 다음 화면으로 바꾸는 편집 | 있음 |
 | 168 | [이전 장면 유지 전환 · Held Scene Overlap](../effects/held-scene-overlap/) | 다음 장면이 시작되는 동안 이전 장면의 움직임을 잠시 유지하고 지연 구간 끝에서 새 장면을 공개한다 | 예정 |
 | 169 | [HSV 디졸브 · HSV Dissolve](../effects/hsv-dissolve/) | 장면을 섞는 동안 색상이 색상환을 따라 변하고 채도와 밝기가 함께 바뀌는 전환 | 예정 |
-| 170 | [인서트 컷 · Insert Shot](../effects/insert-shot/) | 전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다 | 예정 |
-| 171 | [점프 컷 · Jump Cut](../effects/jump-cut/) | 같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다 | 예정 |
+| 170 | [인서트 컷 · Insert Shot](../effects/insert-shot/) | 전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다 | 있음 |
+| 171 | [점프 컷 · Jump Cut](../effects/jump-cut/) | 같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다 | 있음 |
 | 172 | [칼레이도스코프 전환 · Kaleidoscope Transition](../effects/kaleidoscope-transition/) | 영상이 대칭 조각으로 접히고 회전하며 다음 장면으로 섞인 뒤 원래 화면으로 돌아오는 전환 | 예정 |
 | 173 | [렌즈 플레어 전환 · Lens Flare Transition](../effects/lens-flare-transition/) | 강한 광점과 광학 링이 화면을 가로질러 컷을 덮은 뒤 사라진다 | 예정 |
 | 174 | [라이트 리크 전환 · Light Leak Transition](../effects/light-leak-transition/) | 넓고 불규칙한 유색 빛 얼룩이 화면에 번져 컷을 가리고 사라지는 전환 | 예정 |
@@ -9906,7 +9922,7 @@ Codex
 | 177 | [루미넌스 멜트 · Luminance Melt](../effects/luminance-melt/) | 장면의 밝기와 노이즈를 따라 영역이 위나 아래로 녹아내리듯 새 장면으로 바뀌는 전환 | 예정 |
 | 178 | [동작 연결 컷 · Match on Action](../effects/match-on-action/) | 컷 앞뒤의 물체나 카메라가 같은 화면 방향과 속도 흐름으로 이어져, 다른 장면이 하나의 동작처럼 보인다 | 예정 |
 | 179 | [미러 전환 · Mirror Transition](../effects/mirror-transition/) | 영상이 대칭 반사되거나 복제되어 중앙으로 접힌 뒤 다음 영상으로 풀린다 | 예정 |
-| 180 | [몽타주 · Montage](../effects/montage/) | 여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다 | 예정 |
+| 180 | [몽타주 · Montage](../effects/montage/) | 여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다 | 있음 |
 | 181 | [매치컷 모프 · Morph Match Cut](../effects/morph-match-cut/) | 주홍 원이 같은 자리·같은 크기의 글자 O로 한 프레임에 컷되고, 그 O가 도넛 차트로 모프된다. | 있음 |
 | 182 | [모자이크 이동 전환 · Mosaic Traversal](../effects/mosaic-traverse/) | 영상이 여러 복제 타일로 펼쳐지고 타일 좌표를 따라 이동하며 새 장면으로 들어가는 전환 | 예정 |
 | 183 | [멀티플라이 디졸브 · Multiply Dissolve](../effects/multiply-dissolve/) | 두 장면이 중간에서 곱셈 합성으로 어두워졌다가 다음 장면의 밝기로 돌아오는 전환 | 예정 |
@@ -9923,14 +9939,14 @@ Codex
 | 194 | [셰이더 와이프 · Shader Directional Warp Wipe](../effects/shader-wipe/) | 휘어진 부드러운 대각 경계가 화면을 쓸고 지나가며, 경계 근처의 두 도판이 진행 방향으로 늘어나 번진다 | 있음 |
 | 195 | [샤터 전환 · Shatter Transition](../effects/shatter-transition/) | 화면이나 물체가 작은 조각으로 갈라져 흩어지며 다음 장면을 드러내는 전환 | 예정 |
 | 196 | [숏 리버스 숏 · Shot Reverse Shot](../effects/shot-reverse-shot/) | 대화하는 두 사람의 반대 방향 시점이 발언과 반응에 맞춰 번갈아 나타난다 | 예정 |
-| 197 | [스매시 컷 · Smash Cut](../effects/smash-cut/) | 강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다 | 예정 |
+| 197 | [스매시 컷 · Smash Cut](../effects/smash-cut/) | 강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다 | 있음 |
 | 198 | [솔라리제이션 디졸브 · Solarized Dissolve](../effects/solarized-dissolve/) | 색과 밝기의 일부가 반전된 고대비 상태를 지나 다음 장면으로 바뀐다 | 예정 |
 | 199 | [스피드 램프 · Speed Ramp](../effects/speed-ramp/) | 이미 진행 중인 동작이나 영상의 재생 속도가 느려졌다 빨라지며 중요한 순간에 다시 감속한다. | 예정 |
 | 200 | [J컷과 L컷 · J-cut and L-cut](../effects/split-edit/) | 장면 경계에서 소리가 먼저 바뀌고 화면이 뒤따르거나(J컷), 화면이 바뀐 뒤 이전 소리가 이어지는(L컷) 편집 | 예정 |
 | 201 | [분할 패널 전환 · Split Panel Handoff](../effects/split-panel-handoff/) | 제목이 위아래로 갈라져 나가고 생긴 빈 공간에서 패널이 커져 화면을 차지하는 전환 | 예정 |
 | 202 | [노이즈 띠 와이프 · Static Band Wipe](../effects/static-band-wipe/) | 가로 잡음 띠가 위아래로 지나가며 띠 뒤쪽이 다음 장면으로 바뀐다 | 예정 |
 | 203 | [스월 전환 · Swirl Transition](../effects/swirl-transition/) | 화면이 한 지점을 중심으로 소용돌이처럼 비틀려 들어가고 다음 장면에서 풀리는 전환 | 예정 |
-| 204 | [시간 압축 · Time Compression](../effects/time-compression/) | 긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현 | 예정 |
+| 204 | [시간 압축 · Time Compression](../effects/time-compression/) | 긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현 | 있음 |
 | 205 | [색조 번 디졸브 · Tinted Burn Dissolve](../effects/tinted-burn-dissolve/) | 이전 장면의 색이 뜨거운 색조로 바뀌면서 다음 장면으로 섞이는 전환 | 예정 |
 | 206 | [이동 교차 페이드 · Translate Fade](../effects/translate-fade/) | 이전 대상이 다음 위치로 이동하며 옅어지고 같은 이동 영역에서 새 대상이 선명해진다 | 예정 |
 | 207 | [TV 노이즈 전환 · TV Static Transition](../effects/tv-static-transition/) | 무채색 잡음이 화면을 잠깐 덮거나 장면과 섞인 뒤 다음 장면이 나타난다 | 예정 |
@@ -12749,6 +12765,8 @@ Codex
 
 ### Nº 154 컷어웨이 · Cutaway
 
+[클립](../effects/cutaway/preview.gif) · [README](../effects/cutaway/)
+
 **주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -13797,6 +13815,8 @@ Codex
 
 ### Nº 167 하드컷 · Hard Cut
 
+[클립](../effects/hard-cut/preview.gif) · [README](../effects/hard-cut/)
+
 **겹침 없이 바로 다음 화면으로 바꾸는 편집**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -14032,6 +14052,8 @@ Codex
 
 ### Nº 170 인서트 컷 · Insert Shot
 
+[클립](../effects/insert-shot/preview.gif) · [README](../effects/insert-shot/)
+
 **전체 행동 사이에 같은 공간의 손이나 물건 같은 세부 화면이 짧게 들어간다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -14112,6 +14134,8 @@ Codex
 
 
 ### Nº 171 점프 컷 · Jump Cut
+
+[클립](../effects/jump-cut/preview.gif) · [README](../effects/jump-cut/)
 
 **같은 구도의 장면에서 인물 위치나 상태가 순간적으로 건너뛰어 바뀐다**
 
@@ -14832,6 +14856,8 @@ Codex
 
 
 ### Nº 180 몽타주 · Montage
+
+[클립](../effects/montage/preview.gif) · [README](../effects/montage/)
 
 **여러 짧은 이미지가 연달아 바뀌며 긴 과정이나 주제를 압축한다**
 
@@ -16213,6 +16239,8 @@ Codex
 
 ### Nº 197 스매시 컷 · Smash Cut
 
+[클립](../effects/smash-cut/preview.gif) · [README](../effects/smash-cut/)
+
 **강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -16771,6 +16799,8 @@ Codex
 
 
 ### Nº 204 시간 압축 · Time Compression
+
+[클립](../effects/time-compression/preview.gif) · [README](../effects/time-compression/)
 
 **긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현**
 
@@ -17925,7 +17955,7 @@ Codex
 | 234 | [무한 줌 스루 · Infinite Zoom](../effects/infinite-zoom/) | 작은 주홍 점 속의 다음 도판으로 세 번 연속 파고들며 2744배 확대한다 | 있음 |
 | 235 | [렌즈 왜곡 줌 · Lens Distortion Zoom](../effects/lens-distortion-zoom/) | 화면 중심이 확대되는 동안 주변 직선이 휘어졌다가 원래 모양으로 돌아온다. | 예정 |
 | 236 | [3D 원근 틸트 리빌 · Perspective Tilt Reveal](../effects/perspective-tilt/) | 편집 지면을 55도로 눕혀 전체 격자를 드러내고 한 도판으로 돌아오는 카메라 이동 | 있음 |
-| 237 | [화면 흔들림 · Screen Shake](../effects/screen-shake/) | 화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다 | 예정 |
+| 237 | [화면 흔들림 · Screen Shake](../effects/screen-shake/) | 화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다 | 있음 |
 | 238 | [스크롤 스크럽 시네마 · Scroll-scrub Cinema Scene](../effects/scroll-scrub-cinema/) | 고정된 장면 하나에서 스크롤 진행률 p 하나가 제목 마스크, 도해 조립, 배경 숫자 패럴랙스를 함께 움직인다. | 있음 |
 | 239 | [소실점 이동 · Vanishing Point Shift](../effects/vanishing-point-shift/) | 입체 요소의 소실점이 움직여 화면 중심이나 크기를 크게 바꾸지 않고도 바라보는 위치가 달라진다. | 예정 |
 
@@ -19504,6 +19534,8 @@ Codex
 
 ### Nº 237 화면 흔들림 · Screen Shake
 
+[클립](../effects/screen-shake/preview.gif) · [README](../effects/screen-shake/)
+
 **화면이나 단어가 짧게 좌우로 떨리다가 빠르게 안정된다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -19762,7 +19794,7 @@ Codex
 | 243 | [점 재배치 · Dot Regroup](../effects/dot-regroup/) | 흩어진 점이 분류별 규칙적인 무리로 이동하는 표현 | 있음 |
 | 244 | [선 그리기 · Line Draw](../effects/line-draw/) | 선의 시작부터 끝까지 경로를 순서대로 드러내는 표현 | 있음 |
 | 245 | [단위 격자 · Unit Grid Fill](../effects/unit-grid/) | 전체를 나타내는 격자에서 해당 개수만 순서대로 채우는 표현 | 있음 |
-| 246 | [집계 분할과 합치기 · Aggregate Split and Merge](../effects/aggregate-split-merge/) | 하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다. | 예정 |
+| 246 | [집계 분할과 합치기 · Aggregate Split and Merge](../effects/aggregate-split-merge/) | 하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다. | 있음 |
 | 247 | [오디오 스펙트럼 · Audio Spectrum Visualizer](../effects/audio-spectrum/) | 주파수 대역의 막대 또는 방사선 길이가 소리 세기에 따라 변화한다. | 예정 |
 | 248 | [오디오 파형 · Audio Waveform](../effects/audio-waveform/) | 소리의 진폭을 나타내는 선이 시간에 따라 변한다. | 예정 |
 | 249 | [축 범위 전환 · Axis Rescaling](../effects/axis-rescale/) | 눈금과 격자선이 새 범위의 위치로 이동하고 필요한 눈금이 나타나거나 사라진다. | 예정 |
@@ -19774,7 +19806,7 @@ Codex
 | 255 | [순위 곡선 전개 · Bump Chart Reveal](../effects/bump-rank-reveal/) | 항목들의 순위 선이 시간에 따라 위아래로 교차하며 새로운 구간이 드러난다. | 예정 |
 | 256 | [카토그램 재배열 · Cartogram Transition](../effects/cartogram-transition/) | 지역들이 지리적 위치에서 격자나 수치 면적의 위치로 이동하며 동일 지역의 색과 이름이 남는다. | 예정 |
 | 257 | [변화 방향 화살표 · Connected Change Arrows](../effects/change-arrows/) | 기준 위치에 남은 점에서 새 위치로 선이 늘어나고 화살촉이 끝을 따라 움직인다. | 예정 |
-| 258 | [차트 필터 페이드 · Chart Filter Fade](../effects/chart-filter-fade/) | 조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다. | 예정 |
+| 258 | [차트 필터 페이드 · Chart Filter Fade](../effects/chart-filter-fade/) | 조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다. | 있음 |
 | 259 | [차트 경로 모프 · Chart Path Morph](../effects/chart-path-morph/) | 같은 그래프의 선이나 면이 새로운 데이터 모양으로 부드럽게 변한다. | 예정 |
 | 260 | [차트 스크럽 · Chart Scrub](../effects/chart-scrub/) | 이미 그려진 차트 위를 추적선과 점이 이동하고 현재 위치의 날짜와 값이 함께 바뀐다. | 예정 |
 | 261 | [코로플레스 색상 전환 · Choropleth Transition](../effects/choropleth-transition/) | 지도 구역의 색이 데이터 값에 따라 순서대로 채워지거나 시점별 색으로 바뀐다. | 예정 |
@@ -19803,7 +19835,7 @@ Codex
 | 284 | [점에서 점으로 선 생성 · Point-to-point Construction](../effects/point-to-point-build/) | 이전 점에서 출발한 다음 점이 실제 값의 위치로 움직이며 선이 이어진다. | 예정 |
 | 285 | [원형 진행 게이지 · Progress Ring](../effects/progress-ring/) | 원형 선이 목표 비율까지 채워지고 끝점이나 숫자가 같이 움직인다. | 있음 |
 | 286 | [레이더 차트 모프 · Radar Chart Morph](../effects/radar-morph/) | 고정된 축을 따라 꼭짓점이 중심에서 목표값으로 이동하거나 새 값으로 바뀌며 다각형 윤곽을 만든다. | 있음 |
-| 287 | [순위 재배치 · Rank Transition](../effects/rank-transition/) | 길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다. | 예정 |
+| 287 | [순위 재배치 · Rank Transition](../effects/rank-transition/) | 길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다. | 있음 |
 | 288 | [흐름 리본과 입자 전환 · Ribbon-to-particle Transition](../effects/ribbon-particle-transition/) | 넓은 흐름 띠가 같은 경로를 따라 이동하는 여러 단위 점으로 분해된다. | 예정 |
 | 289 | [숫자 롤링 · Rolling Digits](../effects/rolling-digits/) | 각 자릿수가 세로 릴에서 돌아 다음 값에 멈춘다. | 예정 |
 | 290 | [생키 흐름 재배치 · Sankey Reflow](../effects/sankey-reflow/) | 흐름량이 바뀌면 리본 두께와 노드 높이가 변하고 연결 끝점이 함께 이동한다. | 예정 |
@@ -19820,7 +19852,7 @@ Codex
 | 301 | [트리 루트 재배치 · Tree Re-rooting](../effects/tree-reroot/) | 선택한 노드가 중심으로 이동하고 연결된 가지들이 새 방향과 위치로 펼쳐진다. | 예정 |
 | 302 | [트리맵 면적 갱신 · Treemap Resizing](../effects/treemap-resize/) | 직사각형들이 가급적 이웃 관계를 유지하면서 면적을 늘리거나 줄인다. | 예정 |
 | 303 | [불확실성 바늘 움직임 · Uncertainty Needle Motion](../effects/uncertainty-needle/) | 예측 바늘이 중심값 주변의 서로 다른 위치로 반복 움직인다. | 예정 |
-| 304 | [개별 단위와 집계 면 전환 · Unit-to-aggregate Transition](../effects/unit-aggregate-transition/) | 개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다. | 예정 |
+| 304 | [개별 단위와 집계 면 전환 · Unit-to-aggregate Transition](../effects/unit-aggregate-transition/) | 개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다. | 있음 |
 | 305 | [워터폴 순차 누적 · Waterfall Accumulation](../effects/waterfall-accumulation/) | 증감 막대가 앞선 누적 끝점에서 차례로 생겨 합계 막대에 도달한다. | 있음 |
 | 306 | [객체 유지 갱신 · Object-constant Update](../effects/object-constant-update/) | 같은 항목이 색과 이름을 유지한 채 이전 위치에서 새 위치로 움직이는 갱신 | 예정 |
 | 307 | [패널 통합 전환 · Facet-to-single Transition](../effects/facet-single-transition/) | 여러 작은 차트 패널의 데이터 마크가 한 공통 축으로 이동하거나 한 차트에서 여러 패널로 갈라진다 | 예정 |
@@ -20348,6 +20380,8 @@ Codex
 
 
 ### Nº 246 집계 분할과 합치기 · Aggregate Split and Merge
+
+[클립](../effects/aggregate-split-merge/preview.gif) · [README](../effects/aggregate-split-merge/)
 
 **하나의 집계 도형이 여러 세부 도형으로 갈라지거나 세부 도형들이 하나로 모인다.**
 
@@ -21318,6 +21352,8 @@ Codex
 
 
 ### Nº 258 차트 필터 페이드 · Chart Filter Fade
+
+[클립](../effects/chart-filter-fade/preview.gif) · [README](../effects/chart-filter-fade/)
 
 **조건을 벗어난 점과 선이 흐려지고 새 조건의 항목이 나타난다.**
 
@@ -23662,6 +23698,8 @@ Codex
 
 ### Nº 287 순위 재배치 · Rank Transition
 
+[클립](../effects/rank-transition/preview.gif) · [README](../effects/rank-transition/)
+
 **길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다.**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -25036,6 +25074,8 @@ Codex
 
 
 ### Nº 304 개별 단위와 집계 면 전환 · Unit-to-aggregate Transition
+
+[클립](../effects/unit-aggregate-transition/preview.gif) · [README](../effects/unit-aggregate-transition/)
 
 **개별 점들이 데이터 구간 안에 모여 연속적인 막대나 면의 윤곽을 이룬다.**
 
@@ -29759,8 +29799,8 @@ Codex
 | 396 | [원본과 변환 결과 연결 · Source-to-result Mapping](../effects/source-result-mapping/) | 원본 코드가 유지된 채 반대편에 변환된 코드가 나타나고 대응 부분이 연결된다. | 있음 |
 | 397 | [말풍선 생성과 접힘 · Speech Bubble Reveal](../effects/speech-bubble-reveal/) | 말풍선이 캐릭터 옆에서 커지고 문장이 나타난 뒤 말풍선과 문장이 함께 사라진다. | 예정 |
 | 398 | [상태 전이 순회 · State Transition Walk](../effects/state-transition-walk/) | 현재 노드가 켜지고 연결선을 따라 신호나 강조가 다음 노드로 이동한다. 도착한 노드가 새 활성 상태가 된다. | 있음 |
-| 399 | [단계와 패널 동기 진행 · Step-panel Walkthrough](../effects/step-panel-walkthrough/) | 단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다. | 예정 |
-| 400 | [단계 요약 재구성 · Step Recap Reconstruction](../effects/step-recap/) | 과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다. | 예정 |
+| 399 | [단계와 패널 동기 진행 · Step-panel Walkthrough](../effects/step-panel-walkthrough/) | 단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다. | 있음 |
+| 400 | [단계 요약 재구성 · Step Recap Reconstruction](../effects/step-recap/) | 과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다. | 있음 |
 | 401 | [타임라인 사건 전개 · Timeline Scrub](../effects/timeline-scrub/) | 시간축의 재생 표시가 이동하고 해당 시점의 사건 카드나 지도 상태가 나타난다. | 예정 |
 | 402 | [벡터장 방향 정렬 · Vector Field Alignment](../effects/vector-field-alignment/) | 격자의 작은 막대들이 이동하는 기준점을 향해 방향을 돌린다. | 예정 |
 | 403 | [벡터 끝잇기 · Vector Tip-to-tail Construction](../effects/vector-tip-to-tail/) | 두 성분 벡터를 차례로 늘리고 두 번째를 첫 번째의 끝으로 옮겨 합벡터를 만든다. | 있음 |
@@ -32852,6 +32892,8 @@ Codex
 
 ### Nº 399 단계와 패널 동기 진행 · Step-panel Walkthrough
 
+[클립](../effects/step-panel-walkthrough/preview.gif) · [README](../effects/step-panel-walkthrough/)
+
 **단계 목록의 활성 표시가 이동하고 옆 코드 패널의 대응 내용이 바뀐다.**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -32930,6 +32972,8 @@ Codex
 
 
 ### Nº 400 단계 요약 재구성 · Step Recap Reconstruction
+
+[클립](../effects/step-recap/preview.gif) · [README](../effects/step-recap/)
 
 **과정이 끝난 뒤 각 단계의 작은 그림이 차례로 모여 하나의 요약 흐름이 된다.**
 
@@ -36335,7 +36379,7 @@ Codex
 | 474 | [렌즈 플레어 · Lens Flare](../effects/lens-flare/) | 밝은 점에서 가로로 긴 청보라 빛줄기가 뻗고 작은 반사 원이 뒤따르는 렌즈 플레어 | 예정 |
 | 475 | [라이트 스윕 · Light Sweep](../effects/light-sweep/) | 기울어진 빛 띠가 큰 숫자와 제목 글자 안쪽만 한 번 훑고 지나가 인쇄된 금속 광택처럼 보이게 한다. | 있음 |
 | 476 | [라인 보일 · Line Boil](../effects/line-boil/) | 손그림 선이 낮은 프레임 레이트로 미세하게 떨려 살아 있는 듯 보이는 효과 | 예정 |
-| 477 | [모션 블러 · Motion Blur](../effects/motion-blur/) | 빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과 | 예정 |
+| 477 | [모션 블러 · Motion Blur](../effects/motion-blur/) | 빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과 | 있음 |
 | 478 | [이동 광원 · Moving Light](../effects/moving-light/) | 광원 위치가 이동하며 물체의 밝은 면과 그림자 방향이 함께 바뀌는 효과 | 예정 |
 | 479 | [네거티브 스페이스 반전 · Negative Space Inversion](../effects/negative-space-invert/) | 실루엣은 유지되고 밝은 면과 어두운 여백의 역할이 뒤바뀌는 전환 | 예정 |
 | 480 | [입자 붓질 · Particle Painting Advection](../effects/particle-painting/) | 이미지 색을 가진 짧은 붓 자국들이 흐름장을 따라 이동하며 그림을 회화처럼 흐트러뜨림 | 예정 |
@@ -39279,6 +39323,8 @@ Codex
 
 
 ### Nº 477 모션 블러 · Motion Blur
+
+[클립](../effects/motion-blur/preview.gif) · [README](../effects/motion-blur/)
 
 **빠르게 움직이는 물체의 이동 방향으로 여러 샘플을 겹쳐 흐림을 더하는 효과**
 
@@ -51401,7 +51447,7 @@ Codex
 | Nº | 효과 | 한 줄 정의 | 클립 |
 |---|---|---|---|
 | 624 | [분필과 붓 글자 · Analog Medium Text](../effects/analog-medium-text/) | 분필로 글자가 그려진 뒤 지우개 띠가 지나가며 흐린 흔적을 남기는 칠판 효과 | 예정 |
-| 625 | [자막 페이지 교체 · Caption Page Swap](../effects/caption-page-swap/) | 한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식 | 예정 |
+| 625 | [자막 페이지 교체 · Caption Page Swap](../effects/caption-page-swap/) | 한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식 | 있음 |
 | 626 | [자막 화면 점유 · Caption Takeover](../effects/caption-takeover/) | 평소 하단 자막이 한 순간 화면 전체를 채우는 큰 타이틀로 바뀌었다가 원래 자막으로 돌아오는 효과 | 있음 |
 | 627 | [조준선 자막 · Crosshair Caption](../effects/crosshair-caption/) | 가는 수평선과 수직선이 단어의 중심으로 모인 뒤 글자가 순간적으로 나타나는 조준형 자막 | 예정 |
 | 628 | [홀로그램 부팅 · Hologram Text Boot](../effects/hologram-text-boot/) | 아래 발광점에서 투영 광원이 켜지고 위로 훑는 빛이 글자판을 만들어 내는 홀로그램 부팅 | 예정 |
@@ -51494,6 +51540,8 @@ Codex
 
 
 ### Nº 625 자막 페이지 교체 · Caption Page Swap
+
+[클립](../effects/caption-page-swap/preview.gif) · [README](../effects/caption-page-swap/)
 
 **한두 줄짜리 자막이 화면 하단 고정 위치에서 발화 구간에 맞춰 통째로 교체되는 방식**
 

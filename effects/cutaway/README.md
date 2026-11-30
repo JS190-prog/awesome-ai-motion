@@ -1,6 +1,8 @@
 # Nº 154 컷어웨이 · Cutaway
 
-> 클립 렌더 예정 / Clip rendering planned.
+![컷어웨이 · Cutaway](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **주행동을 보여주다가 관련 대상이나 반응 장면을 잠깐 삽입하고 원래 행동으로 돌아온다**
 
@@ -34,6 +36,12 @@ The main action is interrupted by a brief related shot or reaction, then it retu
 | 작은 창 위치 | 우하단 여백 48px |  | 대체 형태 |
 
 이징 / Ease: `none`
+
+## 원리 · How it works
+
+- 작업대 구도에서 균열 상세로 벗어났다가 원래 구도로 돌아온다. / Leave the workbench for a contextual crack detail, then return.
+- 0.75초와 1.88초에 고정된 가시성 상태를 적용한다. / Apply fixed visibility states at 0.75 s and 1.88 s.
+- 상세 홀드와 복귀 시점이 핵심이다. 도판 두 개가 필요하며 복귀의 공간적 연속성을 지킨다. / Tune detail hold and return time. The two prepared compositions should preserve spatial continuity on return.
 
 ## 구현 / Implementation (GSAP)
 

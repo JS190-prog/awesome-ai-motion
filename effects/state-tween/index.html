@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>상태 보간 · State Tween</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="024" data-cat="기본기 · PRINCIPLES" data-ko="상태 보간" data-en="State Tween" data-meta="같은 수조 · 30% → 70%" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">수위의 상태 바꾸기</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><path class="outline" d="M300 69V286H620V69"/><line class="rule" x1="295" y1="217" x2="635" y2="217"/><line class="rule" x1="295" y1="134" x2="635" y2="134"/><rect id="water" x="303" y="73" width="314" height="210" class="verm"/><text x="692" y="140">70%</text><text x="692" y="223">30%</text></svg>
+    <div class="note lab">같은 수조 · 30% → 70%</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+gsap.set('#water',{scaleY:.3,svgOrigin:'303 283'}); tl.to('#water',{scaleY:.7,duration:1.35,ease:'power2.inOut'},.35);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

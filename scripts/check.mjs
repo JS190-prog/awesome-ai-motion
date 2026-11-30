@@ -26,6 +26,10 @@ for (const e of I.effects) {
   if (e.level && !I.levels.includes(e.level)) E(s, `level 어휘 밖: ${e.level}`);
   for (const p of e.pairsWith || []) if (!slugs.has(p)) W(s, `pairsWith 없는 slug: ${p}`);
   if (!e.prompts || !e.prompts.claude || !e.prompts.codex) E(s, '프롬프트 2종 필요');
+  if (e.principles !== undefined && (
+    !Array.isArray(e.principles) || e.principles.length < 3 || e.principles.length > 6 ||
+    e.principles.some(line => !['ko', 'en'].every(lang => typeof line?.[lang] === 'string' && line[lang].trim()))
+  )) E(s, '원리 설명은 한국어·영어가 짝을 이룬 3~6줄 필요');
   const txt = JSON.stringify(e);
   if (DASH.test(txt)) E(s, '줄표(— –) 사용');
   if (EMOJI.test(txt)) E(s, '이모지 사용');

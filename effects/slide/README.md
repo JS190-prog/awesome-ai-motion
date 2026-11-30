@@ -1,6 +1,8 @@
 # Nº 054 슬라이드 · Slide
 
-> 클립 렌더 예정 / Clip rendering planned.
+![슬라이드 · Slide](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다.**
 
@@ -32,6 +34,12 @@ An element slides in from an edge or moves out of view.
 | 방향 | 왼쪽 | 상하좌우 | 부모 overflow hidden |
 
 이징 / Ease: `cubic-bezier(0.22, 1, 0.36, 1)`
+
+## 원리 · How it works
+
+- 부표 전체를 수평으로 움직이고 수면과 정박 기준선을 고정한다. / Translate the buoy horizontally against a fixed waterline and mooring guide.
+- 초기 좌표와 410 SVG 단위의 변위에서 seek의 위치를 구한다. / Evaluate position from the initial geometry and a 410-unit SVG displacement.
+- 이동 거리와 1.35초 이징을 조정한다. 그룹 변환 하나이며 프레임 안에 깃발까지 들어와야 한다. / Tune distance and the 1.35 s ease. One group transform suffices. Keep the flag inside the frame.
 
 ## 구현 / Implementation (GSAP)
 

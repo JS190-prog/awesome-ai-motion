@@ -5,8 +5,8 @@ description: 영상·스크롤덱·웹 UI 장면의 목적에 맞는 모션을 �
 
 # awesome-ai-motion
 
-효과 637개 · 클립 128개 · 레시피 11개 · 루트 7개
-637 effects · 128 clips · 11 recipes · 7 routes
+효과 637개 · 클립 152개 · 레시피 11개 · 루트 7개
+637 effects · 152 clips · 11 recipes · 7 routes
 
 목적에 맞는 움직임을 고르고 카드의 기본값으로 시작한다. 상세 자료는 필요한 파일만 읽는다.
 Select motion by intent, start with card defaults, and load only the references needed for the scene.
@@ -84,7 +84,8 @@ Use a copy and separate output directory to preserve examples; the renderer reso
 2. 카드의 시간·이징 기본값부터 조정한다. Start from the card duration and easing defaults.
 3. 진입·홀드·퇴장 중 홀드를 확보해 완성 상태가 읽히게 한다. Hold the completed state long enough to read.
 4. `transform`·`opacity` 중심으로 움직이고 레이아웃 tween을 피한다. Prefer transforms and opacity over layout tweens.
-5. 시간은 seek 가능한 타임라인에 두고 난수는 시드를 고정한다. Use a seekable timeline and seeded randomness.
+5. 같은 시간은 이전 seek 순서와 무관하게 같은 프레임을 그린다. 타임라인 시간과 고정 시드를 쓰고 `npm run check:determinism`으로 확인한다.
+   The same time must draw the same frame in any seek order. Use timeline time and fixed seeds, then run `npm run check:determinism`.
 
 ## 렌더 환경과 경계 · Runtime and boundaries
 

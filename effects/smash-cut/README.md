@@ -1,6 +1,8 @@
 # Nº 197 스매시 컷 · Smash Cut
 
-> 클립 렌더 예정 / Clip rendering planned.
+![스매시 컷 · Smash Cut](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다**
 
@@ -34,6 +36,12 @@ Two strongly contrasting scenes swap instantly without warning.
 | 뒤 장면 홀드 | 1000ms | 600~1500ms | 반응 시간 |
 
 이징 / Ease: `none`
+
+## 원리 · How it works
+
+- 차분한 수평 구도와 날카로운 파형을 맞붙여 대비를 만든다. / Juxtapose a calm horizon with an angular waveform.
+- 1.15초를 경계로 두 그룹의 가시성을 동시에 전환한다. / Switch both groups at the same 1.15 s boundary.
+- 컷 시점과 앞뒤 대비가 핵심이다. 두 구도를 합성하며 순간 대비가 강하므로 연속 사용을 줄인다. / Choose the cut time and contrast between shots. The two prepared groups switch together. Use strong contrasts sparingly.
 
 ## 구현 / Implementation (GSAP)
 

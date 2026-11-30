@@ -1,6 +1,8 @@
 # Nº 019 그룹 이동 · Group Motion
 
-> 클립 렌더 예정 / Clip rendering planned.
+![그룹 이동 · Group Motion](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현**
 
@@ -32,6 +34,12 @@ Marks in one group move together in the same direction and speed so they read as
 | 그룹 내 지연 | 0ms | 0~20ms | 같은 그룹은 동일 시작 |
 | 그룹 간 지연 | 160ms | 100~300ms | 그룹 A 뒤에 그룹 B |
 | 이징 | power2.inOut | power2~power3.inOut | 그룹 전체에 동일 적용 |
+
+## 원리 · How it works
+
+- 세 표식을 하나의 SVG 그룹으로 옮겨 상대 간격을 유지한다. / Move the three markers as one SVG group so their spacing is preserved.
+- 고정 출발 좌표와 공통 이동량만으로 seek 상태를 복원한다. / Recover the pose from fixed starting coordinates and shared displacement.
+- 365 SVG 단위와 1.25초를 조정한다. 변환은 한 개이며 개별 표식 차이를 설명할 때는 따로 움직인다. / Tune the 365-unit displacement and 1.25 s interval. The group uses one transform. Move marks separately to explain individual differences.
 
 ## 구현 / Implementation (GSAP)
 

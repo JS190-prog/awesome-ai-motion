@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시간 압축 · Time Compression</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="204" data-cat="전환·컷 · TRANSITIONS" data-ko="시간 압축" data-en="Time Compression" data-meta="같은 대상을 유지 · 중간 대기 구간 생략" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">건조 시간 30분</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><path class="outline" d="M250 215H670M290 215V263M630 215V263"/><g id="wet"><path class="verm" d="M365 174Q460 86 555 174Q460 207 365 174Z"/><text x="460" y="325">00:00 / 도포</text></g><g id="dry"><path class="accent" d="M356 175Q460 129 564 175"/><text x="460" y="325">30:00 / 건조 완료</text></g></svg>
+    <div class="note lab">같은 대상을 유지 · 중간 대기 구간 생략</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+gsap.set('#dry',{opacity:0}); tl.set('#wet',{opacity:0},1.12).set('#dry',{opacity:1},1.12);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

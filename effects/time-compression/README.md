@@ -1,6 +1,8 @@
 # Nº 204 시간 압축 · Time Compression
 
-> 클립 렌더 예정 / Clip rendering planned.
+![시간 압축 · Time Compression](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **긴 대기나 반복 동작을 빠르게 진행하거나 중간 구간을 잘라 결과로 넘어가고 배속이나 생략 표식을 함께 띄우는 표현**
 
@@ -34,6 +36,12 @@ A long wait or repeated action is sped up or cut out so the piece jumps to the r
 | 생략 컷 | 0ms | 0 | 중간 구간 잘라내기 |
 
 이징 / Ease: `none`
+
+## 원리 · How it works
+
+- 같은 건조대의 도포·완료 상태를 대기 구간 없이 연결한다. / Cut from coating to dry result on the same stand, skipping the wait.
+- 가시성은 1.12초 한 경계에서 바뀌고 경과 시간은 고정 라벨로 표시한다. / Switch visibility at one 1.12 s boundary and label elapsed time explicitly.
+- 보존할 행동과 건너뛸 구간을 정한다. 두 상태만 그리며 핵심 증거는 컷 밖으로 잘라내지 않는다. / Choose which actions stay and which interval is omitted. Draw two states and preserve essential evidence.
 
 ## 구현 / Implementation (GSAP)
 
