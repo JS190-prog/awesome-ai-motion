@@ -6,7 +6,7 @@
 
 <p align="center"><b>AI 에이전트가 읽는 모션 기법 도감.</b></p>
 
-<p align="center">기법 637개 · 기준 클립 128개 · 레시피 11개 · 용도별 루트 7개</p>
+<p align="center">기법 637개 · 기준 클립 134개 · 레시피 11개 · 용도별 루트 7개</p>
 
 <p align="center">
 <a href="README.md">English</a> · <a href="https://gongnyang.github.io/awesome-ai-motion/">사이트</a> · <a href="SKILL.md">Agent skill</a> · <a href="docs/catalog.md">전체 목록</a>

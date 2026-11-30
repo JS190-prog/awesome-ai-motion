@@ -1,6 +1,8 @@
 # Nº 039 페이드 · Fade
 
-> 클립 렌더 예정 / Clip rendering planned.
+![페이드 · Fade](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다.**
 

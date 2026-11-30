@@ -1,6 +1,8 @@
 # Nº 287 순위 재배치 · Rank Transition
 
-> 클립 렌더 예정 / Clip rendering planned.
+![순위 재배치 · Rank Transition](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다.**
 

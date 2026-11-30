@@ -1,6 +1,8 @@
 # Nº 054 슬라이드 · Slide
 
-> 클립 렌더 예정 / Clip rendering planned.
+![슬라이드 · Slide](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다.**
 

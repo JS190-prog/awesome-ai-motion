@@ -5,8 +5,8 @@ description: 영상·스크롤덱·웹 UI 장면의 목적에 맞는 모션을 �
 
 # awesome-ai-motion
 
-효과 637개 · 클립 128개 · 레시피 11개 · 루트 7개
-637 effects · 128 clips · 11 recipes · 7 routes
+효과 637개 · 클립 134개 · 레시피 11개 · 루트 7개
+637 effects · 134 clips · 11 recipes · 7 routes
 
 목적에 맞는 움직임을 고르고 카드의 기본값으로 시작한다. 상세 자료는 필요한 파일만 읽는다.
 Select motion by intent, start with card defaults, and load only the references needed for the scene.

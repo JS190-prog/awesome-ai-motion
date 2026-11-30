@@ -1,6 +1,6 @@
 # 모션 기법 모음집
 
-효과 637개(클립 128개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
+효과 637개(클립 134개). 정본은 [index.json](../index.json), 이 파일은 거기서 생성된다.
 
 ## 차례
 
@@ -44,11 +44,11 @@
 | 016 | [바운스 착지 · Bounce Landing](../effects/bounce-landing/) | 물체가 아래로 가속해 떨어진 뒤 점점 낮게 튀며 멈춘다 | 예정 |
 | 017 | [동시 동작 · Concurrent Motion](../effects/concurrent-motion/) | 여러 대상이나 속성이 같은 시간대에 함께 움직이는 합성 | 예정 |
 | 018 | [연속 이동 · Continuous Motion](../effects/continuous-motion/) | 여러 정거장이나 장면을 지나면서 요소가 중간에 멈추지 않고 같은 흐름을 이어 간다 | 예정 |
-| 019 | [그룹 이동 · Group Motion](../effects/group-motion/) | 같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현 | 예정 |
+| 019 | [그룹 이동 · Group Motion](../effects/group-motion/) | 같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현 | 있음 |
 | 020 | [관성 이동 · Inertial Glide](../effects/inertial-glide/) | 놓인 물체가 이동 방향을 유지하다가 서서히 감속하며 멈춘다 | 예정 |
 | 021 | [진행 중 목표 변경 · Motion Retargeting](../effects/retarget-motion/) | 이동 도중 목표가 바뀌어도 현재 위치에서 새 방향으로 자연스럽게 가감속한다 | 예정 |
 | 022 | [회전 · Rotation](../effects/rotate/) | 중심점 둘레로 방향을 바꾸는 기본 회전 | 예정 |
-| 023 | [스케일 · Scale](../effects/scale/) | 기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | 예정 |
+| 023 | [스케일 · Scale](../effects/scale/) | 기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | 있음 |
 | 024 | [상태 보간 · State Tween](../effects/state-tween/) | 위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간 | 예정 |
 | 025 | [계단식 모션 · Stepped Motion](../effects/stepped-motion/) | 값이나 자세가 중간 보간 없이 한 단계씩 순간적으로 바뀐다 | 예정 |
 | 026 | [동작 중첩 · Temporal Overlap](../effects/temporal-overlap/) | 첫 요소가 멈추기 전에 다음 요소의 움직임이 시작되어 동작이 물결처럼 이어지는 순서 | 예정 |
@@ -1562,6 +1562,8 @@ Codex
 
 ### Nº 019 그룹 이동 · Group Motion
 
+[클립](../effects/group-motion/preview.gif) · [README](../effects/group-motion/)
+
 **같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -1876,6 +1878,8 @@ Codex
 
 
 ### Nº 023 스케일 · Scale
+
+[클립](../effects/scale/preview.gif) · [README](../effects/scale/)
 
 **기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작**
 
@@ -2208,7 +2212,7 @@ Codex
 | 036 | [디픽셀 리빌 · Depixelate Reveal](../effects/depixelate-reveal/) | 큰 색 블록으로 가려진 이미지가 작은 블록으로 풀리며 선명해진다. | 예정 |
 | 037 | [타원 궤도 등장 · Elliptic Entrance](../effects/elliptic-entrance/) | 요소가 3D로 기울고 찌그러진 상태에서 타원 곡선을 따라 정면으로 들어온다. | 예정 |
 | 038 | [페이드 슬라이드 · Fade Slide](../effects/fade-slide/) | 요소가 가장자리나 조금 낮은 위치에서 이동하며 선명하게 나타난다. | 있음 |
-| 039 | [페이드 · Fade](../effects/fade/) | 요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다. | 예정 |
+| 039 | [페이드 · Fade](../effects/fade/) | 요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다. | 있음 |
 | 040 | [플리커 리빌 · Flicker Reveal](../effects/flicker-reveal/) | 요소가 불규칙하게 켜졌다 꺼졌다 하다가 완전히 나타나거나 사라진다. | 예정 |
 | 041 | [플립 등장 · Flip Reveal](../effects/flip-reveal/) | 얇은 옆면으로 보이던 요소가 3D 축을 돌아 정면으로 나타난다. | 있음 |
 | 042 | [풀리시 리빌 · Foolish Reveal](../effects/foolish-reveal/) | 요소가 크기를 바꾸며 여러 모서리를 축으로 차례로 회전해 정착한다. | 예정 |
@@ -2223,7 +2227,7 @@ Codex
 | 051 | [롤 등장 · Roll Reveal](../effects/roll-reveal/) | 요소가 옆으로 이동하면서 평면 회전해 굴러 들어오거나 나간다. | 예정 |
 | 052 | [회전 등장 · Rotate Reveal](../effects/rotate-reveal/) | 요소가 평면에서 회전하며 나타나거나 회전하며 사라진다. | 예정 |
 | 053 | [스케일 팝 · Scale Pop](../effects/scale-pop/) | 요소가 작은 크기에서 제 크기로 커져 멈춘다. 반대로 축소되어 사라질 수 있다. | 있음 |
-| 054 | [슬라이드 · Slide](../effects/slide/) | 요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다. | 예정 |
+| 054 | [슬라이드 · Slide](../effects/slide/) | 요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다. | 있음 |
 | 055 | [스왑 등장 · Swap Entrance](../effects/swap-entrance/) | 큰 크기로 화면 밖에 있던 요소가 넓게 돌아 작아지며 제자리에 들어온다. | 예정 |
 | 056 | [스월 리빌 · Swirl Reveal](../effects/swirl-reveal/) | 요소가 여러 바퀴 회전하며 축소 또는 확대되어 나타난다. | 예정 |
 | 057 | [틸트 등장 · Tilt Entrance](../effects/tilt-entrance/) | 요소가 비스듬한 평면에서 들어오며 기울기와 비틀림을 풀어 정렬된다. | 예정 |
@@ -3187,6 +3191,8 @@ Codex
 
 
 ### Nº 039 페이드 · Fade
+
+[클립](../effects/fade/preview.gif) · [README](../effects/fade/)
 
 **요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다.**
 
@@ -4388,6 +4394,8 @@ Codex
 
 
 ### Nº 054 슬라이드 · Slide
+
+[클립](../effects/slide/preview.gif) · [README](../effects/slide/)
 
 **요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다.**
 
@@ -9923,7 +9931,7 @@ Codex
 | 194 | [셰이더 와이프 · Shader Directional Warp Wipe](../effects/shader-wipe/) | 휘어진 부드러운 대각 경계가 화면을 쓸고 지나가며, 경계 근처의 두 도판이 진행 방향으로 늘어나 번진다 | 있음 |
 | 195 | [샤터 전환 · Shatter Transition](../effects/shatter-transition/) | 화면이나 물체가 작은 조각으로 갈라져 흩어지며 다음 장면을 드러내는 전환 | 예정 |
 | 196 | [숏 리버스 숏 · Shot Reverse Shot](../effects/shot-reverse-shot/) | 대화하는 두 사람의 반대 방향 시점이 발언과 반응에 맞춰 번갈아 나타난다 | 예정 |
-| 197 | [스매시 컷 · Smash Cut](../effects/smash-cut/) | 강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다 | 예정 |
+| 197 | [스매시 컷 · Smash Cut](../effects/smash-cut/) | 강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다 | 있음 |
 | 198 | [솔라리제이션 디졸브 · Solarized Dissolve](../effects/solarized-dissolve/) | 색과 밝기의 일부가 반전된 고대비 상태를 지나 다음 장면으로 바뀐다 | 예정 |
 | 199 | [스피드 램프 · Speed Ramp](../effects/speed-ramp/) | 이미 진행 중인 동작이나 영상의 재생 속도가 느려졌다 빨라지며 중요한 순간에 다시 감속한다. | 예정 |
 | 200 | [J컷과 L컷 · J-cut and L-cut](../effects/split-edit/) | 장면 경계에서 소리가 먼저 바뀌고 화면이 뒤따르거나(J컷), 화면이 바뀐 뒤 이전 소리가 이어지는(L컷) 편집 | 예정 |
@@ -16213,6 +16221,8 @@ Codex
 
 ### Nº 197 스매시 컷 · Smash Cut
 
+[클립](../effects/smash-cut/preview.gif) · [README](../effects/smash-cut/)
+
 **강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다**
 
 | 분류 | 난이도 | 목적 | 매체 | 런타임 |
@@ -19803,7 +19813,7 @@ Codex
 | 284 | [점에서 점으로 선 생성 · Point-to-point Construction](../effects/point-to-point-build/) | 이전 점에서 출발한 다음 점이 실제 값의 위치로 움직이며 선이 이어진다. | 예정 |
 | 285 | [원형 진행 게이지 · Progress Ring](../effects/progress-ring/) | 원형 선이 목표 비율까지 채워지고 끝점이나 숫자가 같이 움직인다. | 있음 |
 | 286 | [레이더 차트 모프 · Radar Chart Morph](../effects/radar-morph/) | 고정된 축을 따라 꼭짓점이 중심에서 목표값으로 이동하거나 새 값으로 바뀌며 다각형 윤곽을 만든다. | 있음 |
-| 287 | [순위 재배치 · Rank Transition](../effects/rank-transition/) | 길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다. | 예정 |
+| 287 | [순위 재배치 · Rank Transition](../effects/rank-transition/) | 길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다. | 있음 |
 | 288 | [흐름 리본과 입자 전환 · Ribbon-to-particle Transition](../effects/ribbon-particle-transition/) | 넓은 흐름 띠가 같은 경로를 따라 이동하는 여러 단위 점으로 분해된다. | 예정 |
 | 289 | [숫자 롤링 · Rolling Digits](../effects/rolling-digits/) | 각 자릿수가 세로 릴에서 돌아 다음 값에 멈춘다. | 예정 |
 | 290 | [생키 흐름 재배치 · Sankey Reflow](../effects/sankey-reflow/) | 흐름량이 바뀌면 리본 두께와 노드 높이가 변하고 연결 끝점이 함께 이동한다. | 예정 |
@@ -23661,6 +23671,8 @@ Codex
 
 
 ### Nº 287 순위 재배치 · Rank Transition
+
+[클립](../effects/rank-transition/preview.gif) · [README](../effects/rank-transition/)
 
 **길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다.**
 

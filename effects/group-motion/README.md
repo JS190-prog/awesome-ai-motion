@@ -1,6 +1,8 @@
 # Nº 019 그룹 이동 · Group Motion
 
-> 클립 렌더 예정 / Clip rendering planned.
+![그룹 이동 · Group Motion](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현**
 

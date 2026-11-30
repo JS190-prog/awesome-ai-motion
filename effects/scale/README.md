@@ -1,6 +1,8 @@
 # Nº 023 스케일 · Scale
 
-> 클립 렌더 예정 / Clip rendering planned.
+![스케일 · Scale](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작**
 

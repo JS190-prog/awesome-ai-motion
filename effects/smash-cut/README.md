@@ -1,6 +1,8 @@
 # Nº 197 스매시 컷 · Smash Cut
 
-> 클립 렌더 예정 / Clip rendering planned.
+![스매시 컷 · Smash Cut](preview.gif)
+
+[MP4](clip.mp4) · [HTML](index.html)
 
 **강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다**
 

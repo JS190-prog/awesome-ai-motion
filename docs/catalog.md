@@ -1,6 +1,6 @@
 # Motion catalog · 모션 전체 목록
 
-Generated from [index.json](../index.json): 637 techniques · 128 clips. 정본에서 생성한 전체 목록이다.
+Generated from [index.json](../index.json): 637 techniques · 134 clips. 정본에서 생성한 전체 목록이다.
 
 [English entrance](../README.md) · [한국어 입구](../README.ko.md) · [Docs contents · 문서 목차](README.md)
 
@@ -46,11 +46,11 @@ Generated from [index.json](../index.json): 637 techniques · 128 clips. 정본�
 | 016 | [Bounce Landing · 바운스 착지](../effects/bounce-landing/) | An object accelerates down, then bounces lower each time until it rests.<br>물체가 아래로 가속해 떨어진 뒤 점점 낮게 튀며 멈춘다 | Pending · 준비 중 |
 | 017 | [Concurrent Motion · 동시 동작](../effects/concurrent-motion/) | Several targets or properties move in the same window of time.<br>여러 대상이나 속성이 같은 시간대에 함께 움직이는 합성 | Pending · 준비 중 |
 | 018 | [Continuous Motion · 연속 이동](../effects/continuous-motion/) | An element passes through several stops or scenes without pausing, keeping one flow.<br>여러 정거장이나 장면을 지나면서 요소가 중간에 멈추지 않고 같은 흐름을 이어 간다 | Pending · 준비 중 |
-| 019 | [Group Motion · 그룹 이동](../effects/group-motion/) | Marks in one group move together in the same direction and speed so they read as a unit.<br>같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현 | Pending · 준비 중 |
+| 019 | [Group Motion · 그룹 이동](../effects/group-motion/) | Marks in one group move together in the same direction and speed so they read as a unit.<br>같은 그룹의 마크들이 같은 방향과 속도로 동시에 움직여 한 묶음으로 보이게 하는 표현 | [MP4](../effects/group-motion/clip.mp4) |
 | 020 | [Inertial Glide · 관성 이동](../effects/inertial-glide/) | A released object keeps its direction of travel and gradually decelerates to a stop.<br>놓인 물체가 이동 방향을 유지하다가 서서히 감속하며 멈춘다 | Pending · 준비 중 |
 | 021 | [Motion Retargeting · 진행 중 목표 변경](../effects/retarget-motion/) | When the target changes mid-move, the element eases from its current position toward the new direction.<br>이동 도중 목표가 바뀌어도 현재 위치에서 새 방향으로 자연스럽게 가감속한다 | Pending · 준비 중 |
 | 022 | [Rotation · 회전](../effects/rotate/) | Turns an element around a center point to change its direction.<br>중심점 둘레로 방향을 바꾸는 기본 회전 | Pending · 준비 중 |
-| 023 | [Scale · 스케일](../effects/scale/) | Changes size proportionally from an anchor so growth direction and amount read clearly.<br>기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | Pending · 준비 중 |
+| 023 | [Scale · 스케일](../effects/scale/) | Changes size proportionally from an anchor so growth direction and amount read clearly.<br>기준점에서 크기를 비례로 바꿔 펼쳐지는 방향과 크기 변화를 보여 주는 기본 동작 | [MP4](../effects/scale/clip.mp4) |
 | 024 | [State Tween · 상태 보간](../effects/state-tween/) | Position, size, rotation and color change together toward a saved next state.<br>위치·크기·회전·색이 저장된 다음 상태로 동시에 바뀌는 보간 | Pending · 준비 중 |
 | 025 | [Stepped Motion · 계단식 모션](../effects/stepped-motion/) | Values or poses change instantly one step at a time without in-between interpolation.<br>값이나 자세가 중간 보간 없이 한 단계씩 순간적으로 바뀐다 | Pending · 준비 중 |
 | 026 | [Temporal Overlap · 동작 중첩](../effects/temporal-overlap/) | The next element starts moving before the first has stopped, so motion flows in a wave.<br>첫 요소가 멈추기 전에 다음 요소의 움직임이 시작되어 동작이 물결처럼 이어지는 순서 | Pending · 준비 중 |
@@ -73,7 +73,7 @@ Generated from [index.json](../index.json): 637 techniques · 128 clips. 정본�
 | 036 | [Depixelate Reveal · 디픽셀 리빌](../effects/depixelate-reveal/) | Large pixel blocks resolve into a sharp image.<br>큰 색 블록으로 가려진 이미지가 작은 블록으로 풀리며 선명해진다. | Pending · 준비 중 |
 | 037 | [Elliptic Entrance · 타원 궤도 등장](../effects/elliptic-entrance/) | A tilted scaled element follows an elliptical-style path into a front-facing position.<br>요소가 3D로 기울고 찌그러진 상태에서 타원 곡선을 따라 정면으로 들어온다. | Pending · 준비 중 |
 | 038 | [Fade Slide · 페이드 슬라이드](../effects/fade-slide/) | An element fades in while sliding into position.<br>요소가 가장자리나 조금 낮은 위치에서 이동하며 선명하게 나타난다. | [MP4](../effects/fade-slide/clip.mp4) |
-| 039 | [Fade · 페이드](../effects/fade/) | An element appears or disappears through opacity alone.<br>요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다. | Pending · 준비 중 |
+| 039 | [Fade · 페이드](../effects/fade/) | An element appears or disappears through opacity alone.<br>요소가 제자리에 머문 채 투명도만 바뀌어 나타나거나 사라진다. | [MP4](../effects/fade/clip.mp4) |
 | 040 | [Flicker Reveal · 플리커 리빌](../effects/flicker-reveal/) | An element switches on and off at uneven intervals before becoming fully visible.<br>요소가 불규칙하게 켜졌다 꺼졌다 하다가 완전히 나타나거나 사라진다. | Pending · 준비 중 |
 | 041 | [Flip Reveal · 플립 등장](../effects/flip-reveal/) | An edge-on element rotates around a 3D axis to face the viewer.<br>얇은 옆면으로 보이던 요소가 3D 축을 돌아 정면으로 나타난다. | [MP4](../effects/flip-reveal/clip.mp4) |
 | 042 | [Foolish Reveal · 풀리시 리빌](../effects/foolish-reveal/) | An element scales in while rotating around successive corner pivots.<br>요소가 크기를 바꾸며 여러 모서리를 축으로 차례로 회전해 정착한다. | Pending · 준비 중 |
@@ -88,7 +88,7 @@ Generated from [index.json](../index.json): 637 techniques · 128 clips. 정본�
 | 051 | [Roll Reveal · 롤 등장](../effects/roll-reveal/) | An element rolls in or out through sideways movement and planar rotation.<br>요소가 옆으로 이동하면서 평면 회전해 굴러 들어오거나 나간다. | Pending · 준비 중 |
 | 052 | [Rotate Reveal · 회전 등장](../effects/rotate-reveal/) | An element rotates in the plane while appearing or disappearing.<br>요소가 평면에서 회전하며 나타나거나 회전하며 사라진다. | Pending · 준비 중 |
 | 053 | [Scale Pop · 스케일 팝](../effects/scale-pop/) | An element grows from a small scale to its final size.<br>요소가 작은 크기에서 제 크기로 커져 멈춘다. 반대로 축소되어 사라질 수 있다. | [MP4](../effects/scale-pop/clip.mp4) |
-| 054 | [Slide · 슬라이드](../effects/slide/) | An element slides in from an edge or moves out of view.<br>요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다. | Pending · 준비 중 |
+| 054 | [Slide · 슬라이드](../effects/slide/) | An element slides in from an edge or moves out of view.<br>요소가 화면 가장자리 또는 일정 거리 밖에서 들어오거나 빠져나간다. | [MP4](../effects/slide/clip.mp4) |
 | 055 | [Swap Entrance · 스왑 등장](../effects/swap-entrance/) | An oversized off-screen element sweeps around and shrinks into position.<br>큰 크기로 화면 밖에 있던 요소가 넓게 돌아 작아지며 제자리에 들어온다. | Pending · 준비 중 |
 | 056 | [Swirl Reveal · 스월 리빌](../effects/swirl-reveal/) | An element spins through multiple turns while scaling into view.<br>요소가 여러 바퀴 회전하며 축소 또는 확대되어 나타난다. | Pending · 준비 중 |
 | 057 | [Tilt Entrance · 틸트 등장](../effects/tilt-entrance/) | An element arrives at an angle and removes its rotation and skew as it aligns.<br>요소가 비스듬한 평면에서 들어오며 기울기와 비틀림을 풀어 정렬된다. | Pending · 준비 중 |
@@ -252,7 +252,7 @@ Generated from [index.json](../index.json): 637 techniques · 128 clips. 정본�
 | 194 | [Shader Directional Warp Wipe · 셰이더 와이프](../effects/shader-wipe/) | A soft, bent diagonal edge sweeps across the frame while both plates near the edge stretch and smear along the direction of travel.<br>휘어진 부드러운 대각 경계가 화면을 쓸고 지나가며, 경계 근처의 두 도판이 진행 방향으로 늘어나 번진다 | [MP4](../effects/shader-wipe/clip.mp4) |
 | 195 | [Shatter Transition · 샤터 전환](../effects/shatter-transition/) | The frame or object splits into small fragments that scatter and reveal the next scene; in reverse, fragments gather into the new scene.<br>화면이나 물체가 작은 조각으로 갈라져 흩어지며 다음 장면을 드러내는 전환 | Pending · 준비 중 |
 | 196 | [Shot Reverse Shot · 숏 리버스 숏](../effects/shot-reverse-shot/) | Opposite viewpoints of two speaking people alternate with speech and reaction.<br>대화하는 두 사람의 반대 방향 시점이 발언과 반응에 맞춰 번갈아 나타난다 | Pending · 준비 중 |
-| 197 | [Smash Cut · 스매시 컷](../effects/smash-cut/) | Two strongly contrasting scenes swap instantly without warning.<br>강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다 | Pending · 준비 중 |
+| 197 | [Smash Cut · 스매시 컷](../effects/smash-cut/) | Two strongly contrasting scenes swap instantly without warning.<br>강하게 대비되는 밝기와 장소 또는 상황의 장면이 예고 없이 즉시 맞바뀐다 | [MP4](../effects/smash-cut/clip.mp4) |
 | 198 | [Solarized Dissolve · 솔라리제이션 디졸브](../effects/solarized-dissolve/) | The scene passes through a high-contrast state with part of the colors and brightness inverted, then changes to the next scene.<br>색과 밝기의 일부가 반전된 고대비 상태를 지나 다음 장면으로 바뀐다 | Pending · 준비 중 |
 | 199 | [Speed Ramp · 스피드 램프](../effects/speed-ramp/) | Vary playback speed to slow down the peak of an action and accelerate surrounding movement.<br>이미 진행 중인 동작이나 영상의 재생 속도가 느려졌다 빨라지며 중요한 순간에 다시 감속한다. | Pending · 준비 중 |
 | 200 | [J-cut and L-cut · J컷과 L컷](../effects/split-edit/) | Sound changes before the picture (J-cut) or the old sound continues after the picture changes (L-cut).<br>장면 경계에서 소리가 먼저 바뀌고 화면이 뒤따르거나(J컷), 화면이 바뀐 뒤 이전 소리가 이어지는(L컷) 편집 | Pending · 준비 중 |
@@ -356,7 +356,7 @@ Generated from [index.json](../index.json): 637 techniques · 128 clips. 정본�
 | 284 | [Point-to-point Construction · 점에서 점으로 선 생성](../effects/point-to-point-build/) | Each new point travels from the previous point to its data position, extending the line.<br>이전 점에서 출발한 다음 점이 실제 값의 위치로 움직이며 선이 이어진다. | Pending · 준비 중 |
 | 285 | [Progress Ring · 원형 진행 게이지](../effects/progress-ring/) | A circular stroke fills to a target ratio with a synchronized label.<br>원형 선이 목표 비율까지 채워지고 끝점이나 숫자가 같이 움직인다. | [MP4](../effects/progress-ring/clip.mp4) |
 | 286 | [Radar Chart Morph · 레이더 차트 모프](../effects/radar-morph/) | Vertices move along fixed radial axes to form or update a radar profile.<br>고정된 축을 따라 꼭짓점이 중심에서 목표값으로 이동하거나 새 값으로 바뀌며 다각형 윤곽을 만든다. | [MP4](../effects/radar-morph/clip.mp4) |
-| 287 | [Rank Transition · 순위 재배치](../effects/rank-transition/) | Items move to new ranked positions while retaining their identity and encoding.<br>길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다. | Pending · 준비 중 |
+| 287 | [Rank Transition · 순위 재배치](../effects/rank-transition/) | Items move to new ranked positions while retaining their identity and encoding.<br>길이와 색을 유지한 항목들이 서로 자리를 바꾸어 새 정렬 순서로 놓인다. | [MP4](../effects/rank-transition/clip.mp4) |
 | 288 | [Ribbon-to-particle Transition · 흐름 리본과 입자 전환](../effects/ribbon-particle-transition/) | An aggregate ribbon dissolves into unit particles that travel along the same flow paths.<br>넓은 흐름 띠가 같은 경로를 따라 이동하는 여러 단위 점으로 분해된다. | Pending · 준비 중 |
 | 289 | [Rolling Digits · 숫자 롤링](../effects/rolling-digits/) | Each digit rolls vertically inside a clipped number reel.<br>각 자릿수가 세로 릴에서 돌아 다음 값에 멈춘다. | Pending · 준비 중 |
 | 290 | [Sankey Reflow · 생키 흐름 재배치](../effects/sankey-reflow/) | Ribbon widths, node heights, and connected endpoints change together as flow values update.<br>흐름량이 바뀌면 리본 두께와 노드 높이가 변하고 연결 끝점이 함께 이동한다. | Pending · 준비 중 |

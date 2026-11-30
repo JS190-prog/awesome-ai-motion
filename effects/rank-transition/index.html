@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>순위 재배치 · Rank Transition</title>
+<link rel="stylesheet" href="../../lib/stage.css">
+<style>
+.plate{position:absolute;inset:32px 6%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;text-align:center;align-items:center}
+.heading{font-size:clamp(28px,5vw,56px);margin:0;white-space:nowrap}
+.art{width:100%;height:100%;max-height:365px}
+.art text{fill:var(--ink2);font:20px var(--sans);text-anchor:middle}
+.ink{fill:var(--ink)}.paper{fill:var(--paper)}.verm{fill:var(--verm)}
+.rule,.outline,.accent{fill:none;stroke:var(--rule);stroke-width:2}
+.outline{stroke:var(--ink);stroke-width:3}.accent{stroke:var(--verm);stroke-width:5}
+.note{font-size:16px;min-height:22px}
+
+</style>
+</head>
+<body data-no="287" data-cat="데이터 · DATA" data-ko="순위 재배치" data-en="Rank Transition" data-meta="팀 ID 유지 · 점과 이름 함께 이동" data-dur="3" data-poster="2.45">
+<main class="scene">
+  <div class="plate">
+    <h1 class="heading t-l" data-slot="text">탐사팀 순위 바뀌는 날</h1>
+    <svg class="art" viewBox="0 0 920 350" role="img"><line class="rule" x1="205" y1="75" x2="745" y2="75"/><text x="145" y="81">1</text><line class="rule" x1="205" y1="165" x2="745" y2="165"/><text x="145" y="171">2</text><line class="rule" x1="205" y1="255" x2="745" y2="255"/><text x="145" y="261">3</text><g id="alfa"><circle class="verm" cx="365" cy="75" r="17"/><text x="425" y="81">ALFA</text></g><g id="beta"><circle class="ink" cx="510" cy="165" r="17"/><text x="570" y="171">BETA</text></g><g id="gamma"><circle class="ink" cx="655" cy="255" r="17"/><text x="715" y="261">GAMMA</text></g></svg>
+    <div class="note lab">팀 ID 유지 · 점과 이름 함께 이동</div>
+  </div>
+</main>
+<script src="../../lib/gsap.min.js"></script>
+<script src="../../lib/stage.js"></script>
+<script>
+const tl = Motion.timeline();
+tl.to('#alfa',{y:180,duration:1.2,ease:'power2.inOut'},.35).to('#beta,#gamma',{y:-90,duration:1.2,ease:'power2.inOut'},.35);
+tl.to('.plate', {opacity:0,duration:.2,ease:'none'}, 2.8);
+Motion.ready();
+</script>
+</body>
+</html>

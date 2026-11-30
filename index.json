@@ -123,7 +123,7 @@
  ],
  "counts": {
   "effects": 637,
-  "rendered": 128,
+  "rendered": 134,
   "recipes": 11
  },
  "effects": [
@@ -2595,8 +2595,13 @@
     "claude": "Move the <target> dot groups as units with GSAP. Move all .grp-a dots x +240px at 0.3s over 0.7s with power2.inOut at the same moment, then .grp-b x -180px 0.16s later the same way. No stagger inside a group. One paused timeline.",
     "codex": "Apply group-motion to <target> in <file>. Selector .grp-a at position 0.3, x 240, 0.7s, power2.inOut; .grp-b at position 0.46, x -180. No stagger. Capture at 0.5s and 1.0s and check every dot in the same group has an identical x delta."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/group-motion/index.html",
+    "mp4": "effects/group-motion/clip.mp4",
+    "gif": "effects/group-motion/preview.gif",
+    "poster": "effects/group-motion/poster.jpg"
+   },
    "no": "019"
   },
   {
@@ -3036,8 +3041,13 @@
     "claude": "Add a scale entrance to <target> with GSAP. At 0.3s start at scale 0.96, opacity 0 and grow to scale 1, opacity 1 over 0.3s with power3.out. transformOrigin 50% 50%, or 50% 100% for bars. End scale exactly 1 and use a paused timeline.",
     "codex": "Apply scale to <target> in <file>. from({scale 0.96, opacity 0, transformOrigin '50% 50%'}, 0.3s, power3.out, position 0.3). Capture at 0.3s, 0.45s and 0.8s to check start scale 0.96, the midpoint, end scale 1.0 and text sharpness."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/scale/index.html",
+    "mp4": "effects/scale/clip.mp4",
+    "gif": "effects/scale/preview.gif",
+    "poster": "effects/scale/poster.jpg"
+   },
    "no": "023"
   },
   {
@@ -4875,8 +4885,13 @@
     "claude": "Apply Fade to <target> in <file>. Implement the provided keyframes with 600ms duration, initial opacity 0, final opacity 1, easing cubic-bezier(0.22, 1, 0.36, 1). Preserve the final state and show it immediately when reduced motion is enabled.",
     "codex": "Add Fade keyframes to the styles for <target> in <file> using 600ms duration, initial opacity 0, final opacity 1, easing cubic-bezier(0.22, 1, 0.36, 1). Capture at 0, 0.3, and 0.6 seconds to verify the initial state, intermediate motion, and settled state. Use fixed keyframes and verify reduced-motion behavior."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/fade/index.html",
+    "mp4": "effects/fade/clip.mp4",
+    "gif": "effects/fade/preview.gif",
+    "poster": "effects/fade/poster.jpg"
+   },
    "no": "039"
   },
   {
@@ -6632,8 +6647,13 @@
     "claude": "Apply Slide to <target> in <file>. Implement the provided keyframes with 600ms duration, travel distance 100%, direction left, easing cubic-bezier(0.22, 1, 0.36, 1). Preserve the final state and show it immediately when reduced motion is enabled.",
     "codex": "Add Slide keyframes to the styles for <target> in <file> using 600ms duration, travel distance 100%, direction left, easing cubic-bezier(0.22, 1, 0.36, 1). Capture at 0, 0.3, and 0.6 seconds to verify the initial state, intermediate motion, and settled state. Use fixed keyframes and verify reduced-motion behavior."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/slide/index.html",
+    "mp4": "effects/slide/clip.mp4",
+    "gif": "effects/slide/preview.gif",
+    "poster": "effects/slide/poster.jpg"
+   },
    "no": "054"
   },
   {
@@ -23416,8 +23436,13 @@
     "claude": "Add a Smash Cut at 1.0s in <target>. Hide .a (dark, quiet scene) with tl.set at 1.0s and show .b (bright scene) at the same time. Let .b settle from scale 1.05 to 1 over 0.18s with power3.out, once. Align the audio change to 1.0s.",
     "codex": "Implement Smash Cut in <file>. At 1.0s tl.set hides .a and shows .b; .b scale 1.05 to 1 over 0.18s with power3.out. Capture at 0.96s, 1.0s, 1.04s, and 1.3s to confirm no semi-transparent in-between state around 1.0s and that the audio starts on the same frame."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/smash-cut/index.html",
+    "mp4": "effects/smash-cut/clip.mp4",
+    "gif": "effects/smash-cut/preview.gif",
+    "poster": "effects/smash-cut/poster.jpg"
+   },
    "no": "197"
   },
   {
@@ -33790,8 +33815,13 @@
     "claude": "Implement Rank Transition for <target> in <file>. Items move to new ranked positions while retaining their identity and encoding. Use reorder duration: 750ms; row stagger: 25ms; row spacing: 28px; easing: power2.inOut in a single paused GSAP core timeline that supports seeking. Move labels and marks together while preserving item IDs and colors.",
     "codex": "Apply Rank Transition to the <target> scene in <file> using reorder duration: 750ms; row stagger: 25ms; row spacing: 28px; easing: power2.inOut. Items move to new ranked positions while retaining their identity and encoding. Use prepared data or geometry with GSAP core, no plugins, and no Math.random; capture at 0.23, 0.54, 0.9 seconds to verify continuous intermediate geometry, correct endpoints, and identical output after repeated seeks. Move labels and marks together while preserving item IDs and colors."
    },
-   "render": "planned",
-   "files": {},
+   "render": "done",
+   "files": {
+    "html": "effects/rank-transition/index.html",
+    "mp4": "effects/rank-transition/clip.mp4",
+    "gif": "effects/rank-transition/preview.gif",
+    "poster": "effects/rank-transition/poster.jpg"
+   },
    "no": "287"
   },
   {
