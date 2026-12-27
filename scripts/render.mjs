@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // HTML을 헤드리스 크로미움에서 seek 캡처하고 mp4·gif·포스터로 저장한다.
 import { createRequire } from 'node:module';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, execSync } from 'node:child_process';
 import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -41,7 +41,7 @@ Example / 예:
 
 export async function loadPlaywright() {
   try { return await import('playwright'); } catch {}
-  const gRoot = execFileSync('npm', ['root', '-g']).toString().trim();
+  const gRoot = execSync('npm root -g').toString().trim();
   return createRequire(path.join(gRoot, 'noop.js'))('playwright');
 }
 
@@ -221,7 +221,8 @@ async function renderOne(browser, target, url) {
     await page.evaluate(t => window.__seek(t), Number.isFinite(poster) ? poster : dur - 0.3);
     await page.screenshot({ path: path.join(out, 'poster.jpg'), type: 'jpeg', quality: 86 });
     const inp = ['-framerate', String(FPS), '-i', path.join(cache, 'f%04d.jpg')];
-    ff([...inp, '-c:v', 'libx264', '-preset', 'slow', '-crf', '24', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(out, 'clip.mp4')]);
+    // JPEG frames are full range; without the scale ffmpeg writes yuvj420p in spite of -pix_fmt
+    ff([...inp, '-vf', 'scale=out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '24', '-tune', 'animation', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', path.join(out, 'clip.mp4')]);
     ff([...inp, '-vf', `fps=15,scale=${vw >= vh ? '480:-1' : '-1:480'}:flags=lanczos,split[a][b];[a]palettegen=max_colors=48:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4`, path.join(out, 'preview.gif')]);
     const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
     if (kb('preview.gif') > 800) ff([...inp, '-vf', `fps=10,scale=${vw >= vh ? '400:-1' : '-1:400'}:flags=lanczos,split[a][b];[a]palettegen=max_colors=32:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=5`, path.join(out, 'preview.gif')]);

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // 사이트 페이지 스크린샷(헤드리스). 사용: node scripts/shot.mjs <url> <out.png> [width] [fullPage]
 import { createRequire } from 'node:module';
-import { execFileSync } from 'node:child_process';
+import { execSync } from 'node:child_process';
 import path from 'node:path';
-let pw; try { pw = await import('playwright'); } catch { const g = execFileSync('npm', ['root', '-g']).toString().trim(); pw = createRequire(path.join(g, 'x.js'))('playwright'); }
+let pw; try { pw = await import('playwright'); } catch { const g = execSync('npm root -g').toString().trim(); pw = createRequire(path.join(g, 'x.js'))('playwright'); }
 const [url, out, w = '1440', full = '1', y = '0'] = process.argv.slice(2);
 const b = await pw.chromium.launch({ headless: true });
 const p = await b.newPage({ viewport: { width: +w, height: 900 } });
